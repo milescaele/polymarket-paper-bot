@@ -1,0 +1,217 @@
+{
+ "generated": 1797963950.3957655,
+ "stake": 10.0,
+ "all": {
+  "late_fav|default": {
+   "trades": 5,
+   "settled": 4,
+   "wins": 4,
+   "pnl": 1.56,
+   "staked": 40.0,
+   "fees": 0.11,
+   "roi": 0.039,
+   "hit": 1.0
+  },
+  "late_fav|tuned": {
+   "trades": 5,
+   "settled": 4,
+   "wins": 4,
+   "pnl": 1.56,
+   "staked": 40.0,
+   "fees": 0.11,
+   "roi": 0.039,
+   "hit": 1.0
+  },
+  "maker_quote|default": {
+   "trades": 12,
+   "settled": 8,
+   "wins": 4,
+   "pnl": 1.49,
+   "staked": 80.0,
+   "fees": 0.0,
+   "roi": 0.0186,
+   "hit": 0.5
+  },
+  "maker_quote|tuned": {
+   "trades": 12,
+   "settled": 8,
+   "wins": 4,
+   "pnl": 1.49,
+   "staked": 80.0,
+   "fees": 0.0,
+   "roi": 0.0186,
+   "hit": 0.5
+  },
+  "fair_taker|default": {
+   "trades": 4,
+   "settled": 3,
+   "wins": 2,
+   "pnl": 10.2,
+   "staked": 30.0,
+   "fees": 0.91,
+   "roi": 0.34,
+   "hit": 0.6667
+  },
+  "fair_taker|tuned": {
+   "trades": 4,
+   "settled": 3,
+   "wins": 2,
+   "pnl": 10.2,
+   "staked": 30.0,
+   "fees": 0.91,
+   "roi": 0.34,
+   "hit": 0.6667
+  },
+  "tp5_1usd|rule": {
+   "trades": 4,
+   "settled": 4,
+   "wins": 4,
+   "pnl": 0.33,
+   "staked": 4.0,
+   "fees": 0.26,
+   "roi": 0.0828,
+   "hit": 1.0
+  }
+ },
+ "last24h": {
+  "late_fav|default": {
+   "trades": 5,
+   "settled": 4,
+   "wins": 4,
+   "pnl": 1.56,
+   "staked": 40.0,
+   "fees": 0.11,
+   "roi": 0.039,
+   "hit": 1.0
+  },
+  "late_fav|tuned": {
+   "trades": 5,
+   "settled": 4,
+   "wins": 4,
+   "pnl": 1.56,
+   "staked": 40.0,
+   "fees": 0.11,
+   "roi": 0.039,
+   "hit": 1.0
+  },
+  "maker_quote|default": {
+   "trades": 12,
+   "settled": 8,
+   "wins": 4,
+   "pnl": 1.49,
+   "staked": 80.0,
+   "fees": 0.0,
+   "roi": 0.0186,
+   "hit": 0.5
+  },
+  "maker_quote|tuned": {
+   "trades": 12,
+   "settled": 8,
+   "wins": 4,
+   "pnl": 1.49,
+   "staked": 80.0,
+   "fees": 0.0,
+   "roi": 0.0186,
+   "hit": 0.5
+  },
+  "fair_taker|default": {
+   "trades": 4,
+   "settled": 3,
+   "wins": 2,
+   "pnl": 10.2,
+   "staked": 30.0,
+   "fees": 0.91,
+   "roi": 0.34,
+   "hit": 0.6667
+  },
+  "fair_taker|tuned": {
+   "trades": 4,
+   "settled": 3,
+   "wins": 2,
+   "pnl": 10.2,
+   "staked": 30.0,
+   "fees": 0.91,
+   "roi": 0.34,
+   "hit": 0.6667
+  },
+  "tp5_1usd|rule": {
+   "trades": 4,
+   "settled": 4,
+   "wins": 4,
+   "pnl": 0.33,
+   "staked": 4.0,
+   "fees": 0.26,
+   "roi": 0.0828,
+   "hit": 1.0
+  }
+ },
+ "params": {
+  "fair_taker|default": {
+   "thr": 0.04,
+   "tmin": 20,
+   "tmax": 285,
+   "w_model": 0.5,
+   "w_mkt": 0.5,
+   "volk": 1.0
+  },
+  "fair_taker|tuned": {
+   "thr": 0.04,
+   "tmin": 20,
+   "tmax": 285,
+   "w_model": 0.5,
+   "w_mkt": 0.5,
+   "volk": 1.0
+  },
+  "late_fav|default": {
+   "lo": 0.95,
+   "hi": 0.98,
+   "tmin": 180,
+   "tmax": 270
+  },
+  "late_fav|tuned": {
+   "lo": 0.95,
+   "hi": 0.98,
+   "tmin": 180,
+   "tmax": 270
+  },
+  "maker_quote|default": {
+   "edge": 0.02,
+   "tmin": 10,
+   "tmax": 240,
+   "volk": 1.0,
+   "w_model": 0.5,
+   "w_mkt": 0.5
+  },
+  "maker_quote|tuned": {
+   "edge": 0.02,
+   "tmin": 10,
+   "tmax": 240,
+   "volk": 1.0,
+   "w_model": 0.5,
+   "w_mkt": 0.5
+  },
+  "tp5_1usd|rule": {
+   "thr": 0.04,
+   "tmin": 20,
+   "tmax": 240,
+   "w_model": 0.5,
+   "w_mkt": 0.5,
+   "volk": 1.0,
+   "stake": 1.0,
+   "tp": 0.05,
+   "stop": -5.0
+  }
+ },
+ "rule": {
+  "realised": 0.33,
+  "halted": false,
+  "open": 0
+ },
+ "tunes": [],
+ "health": {
+  "run_started": 1797962150.3844068,
+  "loops": 1799,
+  "errors": 0,
+  "last_error": ""
+ }
+}
