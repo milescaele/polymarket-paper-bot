@@ -1,66 +1,66 @@
 {
- "generated": 1797972957.346957,
+ "generated": 1797974758.8663278,
  "stake": 10.0,
  "all": {
   "late_fav|default": {
-   "trades": 23,
-   "settled": 23,
-   "wins": 21,
-   "pnl": -11.33,
-   "staked": 230.0,
-   "fees": 0.69,
-   "roi": -0.0493,
-   "hit": 0.913
+   "trades": 26,
+   "settled": 26,
+   "wins": 24,
+   "pnl": -9.96,
+   "staked": 260.0,
+   "fees": 0.79,
+   "roi": -0.0383,
+   "hit": 0.9231
   },
   "late_fav|tuned": {
-   "trades": 23,
-   "settled": 23,
-   "wins": 21,
-   "pnl": -11.33,
-   "staked": 230.0,
-   "fees": 0.69,
-   "roi": -0.0493,
-   "hit": 0.913
+   "trades": 26,
+   "settled": 26,
+   "wins": 24,
+   "pnl": -9.96,
+   "staked": 260.0,
+   "fees": 0.79,
+   "roi": -0.0383,
+   "hit": 0.9231
   },
   "maker_quote|default": {
-   "trades": 69,
-   "settled": 67,
-   "wins": 34,
-   "pnl": -18.2,
-   "staked": 670.0,
+   "trades": 80,
+   "settled": 77,
+   "wins": 38,
+   "pnl": -45.86,
+   "staked": 770.0,
    "fees": 0.0,
-   "roi": -0.0272,
-   "hit": 0.5075
+   "roi": -0.0596,
+   "hit": 0.4935
   },
   "maker_quote|tuned": {
-   "trades": 69,
-   "settled": 67,
-   "wins": 34,
-   "pnl": -18.2,
-   "staked": 670.0,
+   "trades": 80,
+   "settled": 77,
+   "wins": 38,
+   "pnl": -45.86,
+   "staked": 770.0,
    "fees": 0.0,
-   "roi": -0.0272,
-   "hit": 0.5075
+   "roi": -0.0596,
+   "hit": 0.4935
   },
   "fair_taker|default": {
-   "trades": 29,
-   "settled": 29,
+   "trades": 32,
+   "settled": 32,
    "wins": 14,
-   "pnl": 6.63,
-   "staked": 290.0,
-   "fees": 10.58,
-   "roi": 0.0228,
-   "hit": 0.4828
+   "pnl": -24.79,
+   "staked": 320.0,
+   "fees": 11.99,
+   "roi": -0.0775,
+   "hit": 0.4375
   },
   "fair_taker|tuned": {
-   "trades": 29,
-   "settled": 29,
+   "trades": 32,
+   "settled": 32,
    "wins": 14,
-   "pnl": 6.63,
-   "staked": 290.0,
-   "fees": 10.58,
-   "roi": 0.0228,
-   "hit": 0.4828
+   "pnl": -24.79,
+   "staked": 320.0,
+   "fees": 11.99,
+   "roi": -0.0775,
+   "hit": 0.4375
   },
   "tp5_1usd|rule": {
    "trades": 29,
@@ -75,64 +75,64 @@
  },
  "last24h": {
   "late_fav|default": {
-   "trades": 23,
-   "settled": 23,
-   "wins": 21,
-   "pnl": -11.33,
-   "staked": 230.0,
-   "fees": 0.69,
-   "roi": -0.0493,
-   "hit": 0.913
+   "trades": 26,
+   "settled": 26,
+   "wins": 24,
+   "pnl": -9.96,
+   "staked": 260.0,
+   "fees": 0.79,
+   "roi": -0.0383,
+   "hit": 0.9231
   },
   "late_fav|tuned": {
-   "trades": 23,
-   "settled": 23,
-   "wins": 21,
-   "pnl": -11.33,
-   "staked": 230.0,
-   "fees": 0.69,
-   "roi": -0.0493,
-   "hit": 0.913
+   "trades": 26,
+   "settled": 26,
+   "wins": 24,
+   "pnl": -9.96,
+   "staked": 260.0,
+   "fees": 0.79,
+   "roi": -0.0383,
+   "hit": 0.9231
   },
   "maker_quote|default": {
-   "trades": 69,
-   "settled": 67,
-   "wins": 34,
-   "pnl": -18.2,
-   "staked": 670.0,
+   "trades": 80,
+   "settled": 77,
+   "wins": 38,
+   "pnl": -45.86,
+   "staked": 770.0,
    "fees": 0.0,
-   "roi": -0.0272,
-   "hit": 0.5075
+   "roi": -0.0596,
+   "hit": 0.4935
   },
   "maker_quote|tuned": {
-   "trades": 69,
-   "settled": 67,
-   "wins": 34,
-   "pnl": -18.2,
-   "staked": 670.0,
+   "trades": 80,
+   "settled": 77,
+   "wins": 38,
+   "pnl": -45.86,
+   "staked": 770.0,
    "fees": 0.0,
-   "roi": -0.0272,
-   "hit": 0.5075
+   "roi": -0.0596,
+   "hit": 0.4935
   },
   "fair_taker|default": {
-   "trades": 29,
-   "settled": 29,
+   "trades": 32,
+   "settled": 32,
    "wins": 14,
-   "pnl": 6.63,
-   "staked": 290.0,
-   "fees": 10.58,
-   "roi": 0.0228,
-   "hit": 0.4828
+   "pnl": -24.79,
+   "staked": 320.0,
+   "fees": 11.99,
+   "roi": -0.0775,
+   "hit": 0.4375
   },
   "fair_taker|tuned": {
-   "trades": 29,
-   "settled": 29,
+   "trades": 32,
+   "settled": 32,
    "wins": 14,
-   "pnl": 6.63,
-   "staked": 290.0,
-   "fees": 10.58,
-   "roi": 0.0228,
-   "hit": 0.4828
+   "pnl": -24.79,
+   "staked": 320.0,
+   "fees": 11.99,
+   "roi": -0.0775,
+   "hit": 0.4375
   },
   "tp5_1usd|rule": {
    "trades": 29,
@@ -210,7 +210,7 @@
  "tunes": [],
  "health": {
   "run_started": 1797962150.3844068,
-  "loops": 10805,
+  "loops": 12607,
   "errors": 0,
   "last_error": ""
  }
