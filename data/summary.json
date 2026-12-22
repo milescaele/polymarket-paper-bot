@@ -1,66 +1,66 @@
 {
- "generated": 1797981965.1151626,
+ "generated": 1797982566.629726,
  "stake": 10.0,
  "all": {
   "late_fav|default": {
-   "trades": 44,
-   "settled": 43,
-   "wins": 41,
-   "pnl": -3.11,
-   "staked": 430.0,
-   "fees": 1.28,
-   "roi": -0.0072,
-   "hit": 0.9535
+   "trades": 46,
+   "settled": 45,
+   "wins": 43,
+   "pnl": -2.23,
+   "staked": 450.0,
+   "fees": 1.34,
+   "roi": -0.005,
+   "hit": 0.9556
   },
   "late_fav|tuned": {
-   "trades": 44,
-   "settled": 43,
-   "wins": 41,
-   "pnl": -3.11,
-   "staked": 430.0,
-   "fees": 1.28,
-   "roi": -0.0072,
-   "hit": 0.9535
+   "trades": 46,
+   "settled": 45,
+   "wins": 43,
+   "pnl": -2.23,
+   "staked": 450.0,
+   "fees": 1.34,
+   "roi": -0.005,
+   "hit": 0.9556
   },
   "maker_quote|default": {
-   "trades": 126,
-   "settled": 122,
-   "wins": 59,
-   "pnl": -136.2,
-   "staked": 1220.0,
+   "trades": 130,
+   "settled": 126,
+   "wins": 61,
+   "pnl": -123.64,
+   "staked": 1260.0,
    "fees": 0.0,
-   "roi": -0.1116,
-   "hit": 0.4836
+   "roi": -0.0981,
+   "hit": 0.4841
   },
   "maker_quote|tuned": {
-   "trades": 126,
-   "settled": 122,
-   "wins": 59,
-   "pnl": -136.2,
-   "staked": 1220.0,
+   "trades": 130,
+   "settled": 126,
+   "wins": 61,
+   "pnl": -123.64,
+   "staked": 1260.0,
    "fees": 0.0,
-   "roi": -0.1116,
-   "hit": 0.4836
+   "roi": -0.0981,
+   "hit": 0.4841
   },
   "fair_taker|default": {
-   "trades": 49,
-   "settled": 48,
-   "wins": 16,
-   "pnl": -126.8,
-   "staked": 480.0,
-   "fees": 21.03,
-   "roi": -0.2642,
-   "hit": 0.3333
+   "trades": 51,
+   "settled": 50,
+   "wins": 17,
+   "pnl": -123.41,
+   "staked": 500.0,
+   "fees": 22.04,
+   "roi": -0.2468,
+   "hit": 0.34
   },
   "fair_taker|tuned": {
-   "trades": 49,
-   "settled": 48,
-   "wins": 16,
-   "pnl": -126.8,
-   "staked": 480.0,
-   "fees": 21.03,
-   "roi": -0.2642,
-   "hit": 0.3333
+   "trades": 51,
+   "settled": 50,
+   "wins": 17,
+   "pnl": -123.41,
+   "staked": 500.0,
+   "fees": 22.04,
+   "roi": -0.2468,
+   "hit": 0.34
   },
   "tp5_1usd|rule": {
    "trades": 29,
@@ -75,64 +75,64 @@
  },
  "last24h": {
   "late_fav|default": {
-   "trades": 44,
-   "settled": 43,
-   "wins": 41,
-   "pnl": -3.11,
-   "staked": 430.0,
-   "fees": 1.28,
-   "roi": -0.0072,
-   "hit": 0.9535
+   "trades": 46,
+   "settled": 45,
+   "wins": 43,
+   "pnl": -2.23,
+   "staked": 450.0,
+   "fees": 1.34,
+   "roi": -0.005,
+   "hit": 0.9556
   },
   "late_fav|tuned": {
-   "trades": 44,
-   "settled": 43,
-   "wins": 41,
-   "pnl": -3.11,
-   "staked": 430.0,
-   "fees": 1.28,
-   "roi": -0.0072,
-   "hit": 0.9535
+   "trades": 46,
+   "settled": 45,
+   "wins": 43,
+   "pnl": -2.23,
+   "staked": 450.0,
+   "fees": 1.34,
+   "roi": -0.005,
+   "hit": 0.9556
   },
   "maker_quote|default": {
-   "trades": 126,
-   "settled": 122,
-   "wins": 59,
-   "pnl": -136.2,
-   "staked": 1220.0,
+   "trades": 130,
+   "settled": 126,
+   "wins": 61,
+   "pnl": -123.64,
+   "staked": 1260.0,
    "fees": 0.0,
-   "roi": -0.1116,
-   "hit": 0.4836
+   "roi": -0.0981,
+   "hit": 0.4841
   },
   "maker_quote|tuned": {
-   "trades": 126,
-   "settled": 122,
-   "wins": 59,
-   "pnl": -136.2,
-   "staked": 1220.0,
+   "trades": 130,
+   "settled": 126,
+   "wins": 61,
+   "pnl": -123.64,
+   "staked": 1260.0,
    "fees": 0.0,
-   "roi": -0.1116,
-   "hit": 0.4836
+   "roi": -0.0981,
+   "hit": 0.4841
   },
   "fair_taker|default": {
-   "trades": 49,
-   "settled": 48,
-   "wins": 16,
-   "pnl": -126.8,
-   "staked": 480.0,
-   "fees": 21.03,
-   "roi": -0.2642,
-   "hit": 0.3333
+   "trades": 51,
+   "settled": 50,
+   "wins": 17,
+   "pnl": -123.41,
+   "staked": 500.0,
+   "fees": 22.04,
+   "roi": -0.2468,
+   "hit": 0.34
   },
   "fair_taker|tuned": {
-   "trades": 49,
-   "settled": 48,
-   "wins": 16,
-   "pnl": -126.8,
-   "staked": 480.0,
-   "fees": 21.03,
-   "roi": -0.2642,
-   "hit": 0.3333
+   "trades": 51,
+   "settled": 50,
+   "wins": 17,
+   "pnl": -123.41,
+   "staked": 500.0,
+   "fees": 22.04,
+   "roi": -0.2468,
+   "hit": 0.34
   },
   "tp5_1usd|rule": {
    "trades": 29,
@@ -210,7 +210,7 @@
  "tunes": [],
  "health": {
   "run_started": 1797962150.3844068,
-  "loops": 19811,
+  "loops": 20413,
   "errors": 0,
   "last_error": ""
  }
