@@ -1,16 +1,16 @@
 {
- "generated": 1798056727.6130908,
+ "generated": 1798058538.3368914,
  "started": 1798025239.7721448,
- "days": 0.364,
- "rewards": 58.97,
+ "days": 0.385,
+ "rewards": 62.1,
  "realised": -60.6,
- "unrealised": 12.75,
- "total": 11.12,
+ "unrealised": 8.65,
+ "total": 10.15,
  "capital": 1600.0,
- "perDay": 30.51,
- "fills": 14,
+ "perDay": 26.35,
+ "fills": 15,
  "rewardsByDay": {
-  "2026-12-23": 58.97
+  "2026-12-23": 62.1
  },
  "markets": [
   {
@@ -18,7 +18,7 @@
    "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
    "rate": 100,
    "mid": 0.395,
-   "earned": 0.43,
+   "earned": 0.44,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -31,19 +31,9 @@
    "q": "Cloudflare warning finding revealed as OpenAI's by March 31?",
    "slug": "cloudflare-warning-finding-revealed-as-openais-by-march-31",
    "rate": 30,
-   "mid": 0.635,
+   "mid": 0.665,
    "earned": 1.37,
    "yesPos": 100,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $3",
-   "slug": "will-the-total-domestic-gross-for-the-hunger-games-sunrise-on-the-reaping-be-between-300m-and-320m-by-december-31",
-   "rate": 54,
-   "mid": 0.532,
-   "earned": 2.2,
-   "yesPos": 0,
    "noPos": 0,
    "quotes": null
   },
@@ -51,113 +41,23 @@
    "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
    "slug": "next-gemini-neon-4pt1-released-by-december-31-2026",
    "rate": 25,
-   "mid": 0.127,
-   "earned": 0.51,
+   "mid": 0.091,
+   "earned": 0.68,
    "yesPos": 100,
    "noPos": 0,
-   "quotes": {
-    "bid": null,
-    "ask": 0.159,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will Alex Pereira fight Ciryl Gane next?",
    "slug": "will-alex-pereira-fight-ciryl-gane-next",
    "rate": 44,
    "mid": 0.515,
-   "earned": 0.31,
+   "earned": 0.38,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
     "ask": 0.54,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will \"Dr. Seuss' The Grinch\" be the #2 US Netflix movie this week?",
-   "slug": "will-dr-seuss-the-grinch-be-the-2-us-netflix-movie-this-week-20261229",
-   "rate": 56,
-   "mid": 0.46,
-   "earned": 0.04,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
-   "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
-   "rate": 285,
-   "mid": 0.225,
-   "earned": 3.26,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Will India\u2019s Unemployment Rate decrease in December?",
-   "slug": "will-indias-unemployment-rate-decrease-in-december",
-   "rate": 62,
-   "mid": 0.293,
-   "earned": 0.28,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French president",
-   "slug": "will-jean-luc-melenchon-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-val-de-marne",
-   "rate": 61,
-   "mid": 0.715,
-   "earned": 0.13,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.68,
-    "ask": 0.75,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will the US federal government take a stake in NVIDIA Corporation by December 31, 2027?",
-   "slug": "will-the-us-federal-government-take-a-stake-in-nvidia-corporation-by-december-31-2027",
-   "rate": 50,
-   "mid": 0.225,
-   "earned": 0.14,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.19,
-    "ask": 0.26,
-    "n": 100
-   }
-  },
-  {
-   "q": "Cuba leader Miguel Diaz-Canel in US custody by March 31, 2027?",
-   "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-march-31-2027",
-   "rate": 300,
-   "mid": 0.235,
-   "earned": 0.18,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.21,
-    "ask": 0.26,
-    "n": 100
-   }
-  },
-  {
-   "q": "Bitcoin quantum-resistant upgrade activated by December 31, 2027?",
-   "slug": "bitcoin-quantum-resistant-upgrade-activated-by-december-31-2027",
-   "rate": 25,
-   "mid": 0.58,
-   "earned": 0.15,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.55,
-    "ask": 0.61,
     "n": 100
    }
   },
@@ -165,37 +65,149 @@
    "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
    "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt7-and-2pt9",
    "rate": 124,
-   "mid": 0.622,
-   "earned": 0.85,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.599,
-    "ask": 0.645,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will David Lisnard win the most votes in the first round of the 2027 French presidential e",
-   "slug": "will-david-lisnard-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-aveyron",
-   "rate": 28,
-   "mid": 0.195,
-   "earned": 0.09,
-   "yesPos": 0,
+   "mid": 0.564,
+   "earned": 1.41,
+   "yesPos": 100,
    "noPos": 0,
    "quotes": null
   },
   {
-   "q": "Will India\u2019s Unemployment Rate increase in December?",
-   "slug": "will-indias-unemployment-rate-increase-in-december",
-   "rate": 110,
-   "mid": 0.515,
-   "earned": 0.35,
+   "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+   "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
+   "rate": 285,
+   "mid": 0.21,
+   "earned": 0.05,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.49,
-    "ask": 0.54,
+    "bid": 0.18,
+    "ask": 0.24,
+    "n": 200
+   }
+  },
+  {
+   "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
+   "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20261229",
+   "rate": 100,
+   "mid": 0.69,
+   "earned": 0.03,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.65,
+    "ask": 0.73,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will \"Dr. Seuss' The Grinch\" be the #2 US Netflix movie this week?",
+   "slug": "will-dr-seuss-the-grinch-be-the-2-us-netflix-movie-this-week-20261229",
+   "rate": 65,
+   "mid": 0.34,
+   "earned": 0.04,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.3,
+    "ask": 0.38,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will \"Dr. Seuss' The Grinch\" be the top global Netflix movie this week?",
+   "slug": "will-dr-seuss-the-grinch-be-the-top-global-netflix-movie-this-week-20261229",
+   "rate": 56,
+   "mid": 0.2,
+   "earned": 0.02,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.16,
+    "ask": 0.24,
+    "n": 100
+   }
+  },
+  {
+   "q": "Cuba leader Miguel Diaz-Canel in US custody by December 31, 2027?",
+   "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-december-31-2027",
+   "rate": 100,
+   "mid": 0.345,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.32,
+    "ask": 0.37,
+    "n": 100
+   }
+  },
+  {
+   "q": "Cuba leader Miguel Diaz-Canel in US custody by March 31, 2027?",
+   "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-march-31-2027",
+   "rate": 300,
+   "mid": 0.24,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.21,
+    "ask": 0.27,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will Brazil's Q4 2026 GDP growth rate (QoQ) be between 0.1% and 0.3%?",
+   "slug": "will-brazils-q4-2026-gdp-growth-rate-qoq-be-between-0pt1-and-0pt3",
+   "rate": 54,
+   "mid": 0.185,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.16,
+    "ask": 0.21,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will Ognjen Pribi\u0107evi\u0107 be the next Serbian Minister of Foreign Affairs?",
+   "slug": "will-ognjen-pribicevic-be-the-next-serbian-minister-of-foreign-affairs",
+   "rate": 85,
+   "mid": 0.535,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.5,
+    "ask": 0.57,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will there be at least 10400 measles cases in the U.S. in 2026?",
+   "slug": "will-there-be-at-least-10400-measles-cases-in-the-uptspt-in-2026",
+   "rate": 50,
+   "mid": 0.195,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.16,
+    "ask": 0.23,
+    "n": 100
+   }
+  },
+  {
+   "q": "Cuba leader Miguel Diaz-Canel in US custody by June 30, 2027?",
+   "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-june-30-2027",
+   "rate": 200,
+   "mid": 0.295,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.27,
+    "ask": 0.32,
     "n": 100
    }
   }
@@ -338,6 +350,16 @@
    "n": 100,
    "why": "best bid 0.506 >= our ask",
    "mid": 0.5355
+  },
+  {
+   "ts": 1798057567.5669682,
+   "cid": "0x73991c82042b5b751e3d398b8793b4454c405eb82f9d0964bf8ad7740cd48b39",
+   "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
+   "side": "YES",
+   "price": 0.599,
+   "n": 100,
+   "why": "best ask 0.576 <= our bid",
+   "mid": 0.564
   }
  ],
  "closed": [
