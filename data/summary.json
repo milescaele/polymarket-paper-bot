@@ -1,5 +1,5 @@
 {
- "generated": 1798050081.8036163,
+ "generated": 1798051884.2892528,
  "stake": 10.0,
  "resetAt": 1798020600,
  "active": [
@@ -7,45 +7,45 @@
  ],
  "all": {
   "late_fav|default": {
-   "trades": 55,
-   "settled": 54,
-   "wins": 53,
-   "pnl": 11.84,
-   "staked": 540.0,
-   "fees": 1.11,
-   "roi": 0.0219,
-   "hit": 0.9815
+   "trades": 60,
+   "settled": 59,
+   "wins": 58,
+   "pnl": 14.24,
+   "staked": 590.0,
+   "fees": 1.23,
+   "roi": 0.0241,
+   "hit": 0.9831
   },
   "late_fav|tuned": {
-   "trades": 39,
-   "settled": 38,
-   "wins": 38,
-   "pnl": 15.7,
-   "staked": 380.0,
-   "fees": 0.79,
-   "roi": 0.0413,
+   "trades": 44,
+   "settled": 43,
+   "wins": 43,
+   "pnl": 18.1,
+   "staked": 430.0,
+   "fees": 0.91,
+   "roi": 0.0421,
    "hit": 1.0
   }
  },
  "last24h": {
   "late_fav|default": {
-   "trades": 55,
-   "settled": 54,
-   "wins": 53,
-   "pnl": 11.84,
-   "staked": 540.0,
-   "fees": 1.11,
-   "roi": 0.0219,
-   "hit": 0.9815
+   "trades": 60,
+   "settled": 59,
+   "wins": 58,
+   "pnl": 14.24,
+   "staked": 590.0,
+   "fees": 1.23,
+   "roi": 0.0241,
+   "hit": 0.9831
   },
   "late_fav|tuned": {
-   "trades": 39,
-   "settled": 38,
-   "wins": 38,
-   "pnl": 15.7,
-   "staked": 380.0,
-   "fees": 0.79,
-   "roi": 0.0413,
+   "trades": 44,
+   "settled": 43,
+   "wins": 43,
+   "pnl": 18.1,
+   "staked": 430.0,
+   "fees": 0.91,
+   "roi": 0.0421,
    "hit": 1.0
   }
  },
@@ -280,7 +280,7 @@
  ],
  "health": {
   "run_started": 1798041054.3618362,
-  "loops": 9026,
+  "loops": 10828,
   "errors": 0,
   "last_error": ""
  }
