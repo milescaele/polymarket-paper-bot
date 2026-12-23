@@ -17,7 +17,7 @@ START = time.time()
 lock = threading.RLock()
 state = dict(errors=0, last_error='', loops=0, last_snap=None)
 
-def fee(p): return FEE * p * (1 - p)
+def fee(p, r=None): return (FEE if r is None else r) * p * (1 - p)
 def Phi(x): return 0.5 * (1 + math.erf(x / math.sqrt(2)))
 def logit(p): p = min(max(p, 1e-4), 1 - 1e-4); return math.log(p / (1 - p))
 def sig(x): return 1 / (1 + math.exp(-x))
@@ -30,7 +30,8 @@ def market(t0):
     try:
         e = S.get(G + '/events', params={'slug': f'btc-updown-5m-{t0}'}, timeout=10).json()
         if e:
-            mk = e[0]['markets'][0]; m = dict(tokens=json.loads(mk['clobTokenIds']), outcome=None, cid=mk['conditionId'])
+            mk = e[0]['markets'][0]; fs = mk.get('feeSchedule') or {}
+            m = dict(tokens=json.loads(mk['clobTokenIds']), outcome=None, cid=mk['conditionId'], fr=float(fs.get('rate', FEE)) if fs.get('exponent', 1) == 1 else FEE)
             markets[t0] = m; return m
     except Exception as ex: note(ex)
     return None
@@ -91,11 +92,13 @@ DEFAULTS = {
     'late_fav':    dict(lo=0.95, hi=0.98, tmin=180, tmax=270),
     'maker_quote': dict(edge=0.02, tmin=10, tmax=240, volk=1.0, w_model=0.5, w_mkt=0.5),
     # the user's rule: $1 a trade, sell once 5 cents up, stop for good once losses pass $5 (entry signal = fair_taker's)
+    'maker_fav':   dict(lo=0.9, hi=0.98, tmin=240, tmax=290, off=0.0),
     'tp5_1usd':    dict(thr=0.04, tmin=20, tmax=240, w_model=0.5, w_mkt=0.5, volk=1.0, stake=1.0, tp=0.05, stop=-5.0),
 }
 GRID = {
     'fair_taker':  dict(thr=[0.02, 0.04, 0.06, 0.1], tmin=[20, 120, 200], tmax=[240, 285], w_model=[0.3, 0.6, 1.0], w_mkt=[0.4, 0.7, 1.0], volk=[0.8, 1.0, 1.3]),
     'late_fav':    dict(lo=[0.85, 0.9, 0.95], hi=[0.95, 0.98, 0.99], tmin=[120, 180, 240], tmax=[240, 270, 290]),
+    'maker_fav':   dict(lo=[0.8, 0.9, 0.95], hi=[0.95, 0.98, 0.99], tmin=[120, 180, 240], tmax=[240, 270, 290], off=[0.0, 0.01, 0.02]),
     'maker_quote': dict(edge=[0.01, 0.02, 0.03, 0.05], tmin=[10, 60], tmax=[180, 240, 270], volk=[0.8, 1.0, 1.3], w_model=[0.3, 0.6, 1.0], w_mkt=[0.4, 0.7, 1.0]),
 }
 def qhat(q0, mid, P):
@@ -110,14 +113,27 @@ class Book:
     def step(self, snap, outbox):
         t0, tau = snap['t0'], snap['tau']; P = self.P
         if P.get('paused'): return
-        ub, ua, db, da = snap['ub'], snap['ua'], snap['db'], snap['da']
+        ub, ua, db, da = snap['ub'], snap['ua'], snap['db'], snap['da']; fr = snap.get('fr', FEE); self.fr = fr
         if self.name == 'tp5_1usd':
             for t0p, t in list(self.pos.items()):      # take profit: sell at the bid once it is 5c above the entry price
                 bid = ub if t['side'] == 'Up' else db
                 if t0p == t0 and bid >= t['price'] + P['tp'] - 1e-9:
-                    sf = t['shares'] * fee(bid); t.update(exit=bid, exit_tau=tau, pnl=round(t['shares'] * bid - P['stake'] - t['fee'] - sf, 4), outcome='sold')
+                    sf = t['shares'] * fee(bid, fr); t.update(exit=bid, exit_tau=tau, pnl=round(t['shares'] * bid - P['stake'] - t['fee'] - sf, 4), outcome='sold')
                     t['fee'] = round(t['fee'] + sf, 4); self.realised += t['pnl']; del self.pos[t0p]
             if self.halted or self.realised <= P['stop']: self.halted = True; return
+        if self.name == 'maker_fav':
+            k = (t0, 'f'); qp = self.quotes.get(k)
+            if qp is not None:
+                side, price = qp; ask = ua if side == 1 else da
+                if ask <= price - 1e-9:
+                    del self.quotes[k]; self.done.add((t0, 'x')); outbox.append(self.trade(snap, side, price, taker=False)); return
+            if (t0, 'x') in self.done: return
+            if P['tmin'] <= tau <= P['tmax']:
+                side, bid = (1, ub) if ub >= db else (0, db); price = round(bid - P['off'], 2)
+                if P['lo'] <= price < P['hi']: self.quotes[k] = (side, price)
+                else: self.quotes.pop(k, None)
+            else: self.quotes.pop(k, None)
+            return
         if self.name == 'late_fav':
             if not (P['tmin'] <= tau <= P['tmax']): return
             for side, ask in ((1, ua), (0, da)):
@@ -131,7 +147,7 @@ class Book:
         q = qhat(q0, mid, P)
         if self.name in ('fair_taker', 'tp5_1usd'):
             if not (P['tmin'] <= tau <= P['tmax']) or (t0, 'x') in self.done: return
-            eu = q - ua - fee(ua); ed = (1 - q) - da - fee(da)
+            eu = q - ua - fee(ua, fr); ed = (1 - q) - da - fee(da, fr)
             if max(eu, ed) > P['thr']:
                 side, ask = (1, ua) if eu >= ed else (0, da)
                 self.done.add((t0, 'x')); t = self.trade(snap, side, ask, taker=True); outbox.append(t)
@@ -154,7 +170,7 @@ class Book:
     def trade(self, snap, side, price, taker):
         price = min(max(price, 0.01), 0.99); stake = self.P.get('stake', STAKE); sh = stake / price
         return dict(id=f"{self.name}-{self.variant}-{snap['t0']}-{side}-{snap['tau']}", strat=self.name, variant=self.variant, t0=snap['t0'], tau=snap['tau'],
-                    side='Up' if side == 1 else 'Down', price=round(price, 4), shares=round(sh, 4), fee=round(sh * fee(price) if taker else 0.0, 4),
+                    side='Up' if side == 1 else 'Down', price=round(price, 4), shares=round(sh, 4), fee=round(sh * fee(price, getattr(self, 'fr', FEE)) if taker else 0.0, 4),
                     taker=taker, params=dict(self.P), ts=snap['ts'], outcome=None, pnl=None, stake=stake)
 
 books_live = {}
@@ -201,7 +217,7 @@ def tick():
     if not m or not m.get('tokens'): return
     (ubid, uask), (dbid, dask) = books(m['tokens'])
     s0, n0 = twap(t0 - 60, t0); sg = vol()
-    snap = dict(ts=round(ts, 2), t0=t0, tau=tau, btc=s, s0=s0, sig=sg, ub=ubid[0], ubs=ubid[1], ua=uask[0], uas=uask[1], db=dbid[0], dbs=dbid[1], da=dask[0], das=dask[1])
+    snap = dict(fr=m.get('fr', FEE), ts=round(ts, 2), t0=t0, tau=tau, btc=s, s0=s0, sig=sg, ub=ubid[0], ubs=ubid[1], ua=uask[0], uas=uask[1], db=dbid[0], dbs=dbid[1], da=dask[0], das=dask[1])
     write_snap(snap)
     if s0 is not None and n0 >= 40 and sg:
         snap['q0'] = fair(t0, tau, s, s0, sg, dict(volk=1.0))
@@ -243,7 +259,7 @@ def replay(D, name, P):
         if o is None: continue
         hist = g.sort_values('ts')
         for r in hist.itertuples(index=False):
-            snap = dict(ts=r.ts, t0=int(t0), tau=int(r.tau), ub=r.ub, ua=r.ua, db=r.db, da=r.da)
+            snap = dict(ts=r.ts, t0=int(t0), tau=int(r.tau), ub=r.ub, ua=r.ua, db=r.db, da=r.da, fr=markets.get(int(t0), {}).get('fr', FEE))
             if r.q0 == r.q0:
                 snap['q0'] = r.q0; snap['qk'] = {0.8: r.q08, 1.3: r.q13}
             before = len(out); b.step(snap, out)
@@ -280,19 +296,23 @@ def tune():
         if markets.get(int(t0), {}).get('outcome') is None and t0 + 300 < time.time() - 60: market(int(t0)); outcome(int(t0))
     D = add_fair_cols(D.reindex(columns=COLS).dropna(subset=['ub', 'ua']))
     best = {}; report = {}
+    T0 = np.sort(D.t0.unique()); cut = T0[int(len(T0) * 2 / 3)]
+    fit, val = D[D.t0 < cut], D[D.t0 >= cut]
+    score = lambda n, pnl, st: pnl / (st + 20 * STAKE)          # shrinks small samples toward zero
     for name, grid in GRID.items():
-        cands = [DEFAULTS[name]] + combos(grid, 40)
         scored = []
-        for P in cands:
-            P = {**DEFAULTS[name], **P}; n, pnl, st = replay(D, name, P)
-            if n == 0: continue
-            # shrink ROI toward zero for small samples so a lucky handful of trades doesn't win
-            score = pnl / (st + 20 * STAKE)
-            scored.append((score, n, pnl / st, P))
+        for P in [DEFAULTS[name]] + combos(grid, 40):
+            P = {**DEFAULTS[name], **P}; n, pnl, st = replay(fit, name, P)
+            if n: scored.append((score(n, pnl, st), P))
         if not scored: continue
-        scored.sort(key=lambda x: -x[0]); s, n, roi, P = scored[0]
-        if s <= 0: P = {**P, 'paused': True}     # nothing made money on the last 48h: the tuned variant sits out
-        best[name] = P; report[name] = dict(trades=n, roi=round(roi, 4), score=round(s, 4), params=P)
+        scored.sort(key=lambda x: -x[0]); top = [P for _, P in scored[:3]]
+        dv = replay(val, name, DEFAULTS[name]); dscore = score(*dv) if dv[0] else 0.0
+        vals = [(score(*replay(val, name, P)), P) for P in top]
+        vals.sort(key=lambda x: -x[0]); vs, P = vals[0]
+        if vs <= max(dscore, 0.0):                                 # no setting beat the default (and zero) on unseen markets
+            P = {**DEFAULTS[name], 'paused': dscore <= 0}
+        best[name] = P
+        report[name] = dict(fit_best=round(scored[0][0], 4), val_best=round(vs, 4), val_default=round(dscore, 4), adopted=P)
     entry = dict(ts=time.time(), markets=int(D.t0.nunique()), params=best, report=report, outcomes={str(k): v['outcome'] for k, v in markets.items() if v.get('outcome') is not None})
     return entry
 def apply_tune(entry):
