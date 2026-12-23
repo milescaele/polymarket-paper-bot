@@ -1,5 +1,5 @@
 {
- "generated": 1798061462.9538891,
+ "generated": 1798068111.3738089,
  "stake": 10.0,
  "resetAt": 1798020600,
  "active": [
@@ -7,17 +7,17 @@
  ],
  "all": {
   "late_fav|default": {
-   "trades": 86,
-   "settled": 85,
-   "wins": 83,
-   "pnl": 14.04,
-   "staked": 850.0,
-   "fees": 1.75,
-   "roi": 0.0165,
-   "hit": 0.9765
+   "trades": 90,
+   "settled": 89,
+   "wins": 87,
+   "pnl": 15.54,
+   "staked": 890.0,
+   "fees": 1.83,
+   "roi": 0.0175,
+   "hit": 0.9775
   },
   "late_fav|tuned": {
-   "trades": 50,
+   "trades": 51,
    "settled": 50,
    "wins": 49,
    "pnl": 11.17,
@@ -29,17 +29,17 @@
  },
  "last24h": {
   "late_fav|default": {
-   "trades": 86,
-   "settled": 85,
-   "wins": 83,
-   "pnl": 14.04,
-   "staked": 850.0,
-   "fees": 1.75,
-   "roi": 0.0165,
-   "hit": 0.9765
+   "trades": 90,
+   "settled": 89,
+   "wins": 87,
+   "pnl": 15.54,
+   "staked": 890.0,
+   "fees": 1.83,
+   "roi": 0.0175,
+   "hit": 0.9775
   },
   "late_fav|tuned": {
-   "trades": 50,
+   "trades": 51,
    "settled": 50,
    "wins": 49,
    "pnl": 11.17,
@@ -57,10 +57,10 @@
    "tmax": 270
   },
   "late_fav|tuned": {
-   "lo": 0.85,
+   "lo": 0.95,
    "hi": 0.98,
    "tmin": 240,
-   "tmax": 240
+   "tmax": 290
   }
  },
  "rule": null,
@@ -292,12 +292,29 @@
      }
     }
    }
+  },
+  {
+   "ts": 1798066926.706392,
+   "markets": 288,
+   "report": {
+    "late_fav": {
+     "fit_best": 0.0302,
+     "val_best": 0.0241,
+     "val_default": 0.0103,
+     "adopted": {
+      "lo": 0.95,
+      "hi": 0.98,
+      "tmin": 240,
+      "tmax": 290
+     }
+    }
+   }
   }
  ],
  "health": {
-  "run_started": 1798041054.3618362,
-  "loops": 20396,
+  "run_started": 1798066311.3111546,
+  "loops": 1788,
   "errors": 1,
-  "last_error": "19:05:10 ReadTimeout: HTTPSConnectionPool(host='gamma-api.polymarket.com', port=443): Read timed out. (read timeout=10)"
+  "last_error": "23:05:10 ReadTimeout: HTTPSConnectionPool(host='gamma-api.polymarket.com', port=443): Read timed out. (read timeout=10)"
  }
 }
