@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BTC 5-minute paper bot</title>
+<style>
+  :root { --ink:#111; --sub:#6b6b6b; --line:#e4e4e4; --bg:#fafaf8; --red:#e4002b; --green:#0a7d3b; }
+  * { box-sizing:border-box }
+  body { margin:0; font:15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg) }
+  .wrap { max-width:1080px; margin:0 auto; padding:28px 20px 60px }
+  h1 { font-size:26px; margin:0 0 4px; letter-spacing:-.01em }
+  h2 { font-size:17px; margin:34px 0 10px }
+  .sub { color:var(--sub); font-size:13px }
+  .note { background:#fff; border:1px solid var(--line); border-left:3px solid var(--red); padding:10px 14px; margin:16px 0; font-size:14px }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px; margin-top:18px }
+  .kpi { background:#fff; border:1px solid var(--line); padding:12px 14px }
+  .kpi .v { font-size:24px; font-weight:700 }
+  .kpi .t { color:var(--sub); font-size:12.5px }
+  .pos { color:var(--green) } .neg { color:var(--red) }
+  .scroll { overflow-x:auto; background:#fff; border:1px solid var(--line) }
+  table { border-collapse:collapse; width:100%; font-size:14px }
+  th, td { padding:8px 10px; text-align:right; border-bottom:1px solid var(--line); white-space:nowrap }
+  th:first-child, td:first-child { text-align:left }
+  th { font-size:12px; color:var(--sub); font-weight:600; text-transform:uppercase; letter-spacing:.03em }
+  .tag { display:inline-block; font-size:11px; padding:1px 6px; border:1px solid var(--line); border-radius:9px; color:var(--sub); margin-left:6px }
+  .seg button { font:inherit; font-size:13px; border:1px solid var(--line); background:#fff; padding:5px 10px; cursor:pointer }
+  .seg button.on { background:var(--ink); color:#fff; border-color:var(--ink) }
+  svg text { font:11px system-ui, sans-serif; fill:var(--sub) }
+  .legend { display:flex; flex-wrap:wrap; gap:12px; font-size:12.5px; color:var(--sub); margin:6px 0 }
+  .legend i { display:inline-block; width:12px; height:3px; margin-right:5px; vertical-align:middle }
+</style>
+</head>
+<body><div class="wrap">
+  <h1>BTC 5-minute paper bot</h1>
+  <div class="sub" id="upd">Loading…</div>
+  <div class="note">Paper trading only: no real orders, no money. Prices are Polymarket's public order book for the BTC 5-minute Up/Down markets; fees use each market's own fee rate. The bot saves results every 30 minutes, so this page can be up to half an hour behind.</div>
+  <div class="kpis" id="kpis"></div>
+
+  <h2>Profit and loss over time</h2>
+  <div class="seg" id="win"><button data-h="24">24 hours</button><button data-h="72">3 days</button><button data-h="0" class="on">All</button></div>
+  <div class="legend" id="legend"></div>
+  <div class="scroll"><svg id="chart" viewBox="0 0 1000 300" width="100%" role="img" aria-label="Cumulative paper profit by strategy"></svg></div>
+
+  <h2>By strategy</h2>
+  <div class="scroll"><table id="strat"><thead><tr><th>Strategy</th><th>Trades</th><th>Win rate</th><th>Profit/loss</th><th>Return</th><th>Fees</th><th>Last 24h</th></tr></thead><tbody></tbody></table></div>
+  <p class="sub">"Default" keeps its starting settings. "Tuned" re-tunes every 3 hours on the last 48 hours, and only switches settings that also won on markets it wasn't tuned on; otherwise it sits out. Returns are per dollar staked ($10 a trade; your rule $1).</p>
+
+  <h2>Latest trades</h2>
+  <div class="scroll"><table id="trades"><thead><tr><th>Time (your clock)</th><th>Strategy</th><th>Side</th><th>Price</th><th>Result</th><th>Profit/loss</th></tr></thead><tbody></tbody></table></div>
+
+  <h2>Tuning log</h2>
+  <div class="scroll"><table id="tunes"><thead><tr><th>Time</th><th>Markets</th><th>Strategy</th><th>Best on tuning data</th><th>On unseen markets</th><th>Default on unseen</th><th>Decision</th></tr></thead><tbody></tbody></table></div>
+</div>
+<script>
+const NAMES = {fair_taker:'Fair-value buyer', late_fav:'Late favourite (buy)', maker_fav:'Late favourite (resting order)', maker_quote:'Resting orders both sides', tp5_1usd:'Your rule: $1, sell at +5¢, stop at −$5'};
+const COLORS = ['#e4002b','#111','#2b6cb0','#0a7d3b','#b7791f','#805ad5','#d53f8c','#319795','#718096'];
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const money = v => (v >= 0 ? '+' : '−') + '$' + Math.abs(v).toFixed(2);
+const pct = v => v == null ? '–' : (v * 100).toFixed(1) + '%';
+const label = k => { const [s, v] = k.split('|'); return (NAMES[s] || s) + (v && v !== 'rule' ? ` <span class="tag">${v}</span>` : ''); };
+let S, T, hours = 0;
+async function load() {
+  const bust = '?t=' + Date.now();
+  [S, T] = await Promise.all([fetch('data/summary.json' + bust).then(r => r.json()), fetch('data/trades.json' + bust).then(r => r.json())]);
+  render();
+}
+function render() {
+  $('#upd').textContent = 'Last saved ' + new Date(S.generated * 1000).toLocaleString() + ' · ' + T.length + ' paper trades';
+  const all = Object.values(S.all); const pnl = all.reduce((a, o) => a + o.pnl, 0), st = all.reduce((a, o) => a + o.staked, 0);
+  const best = Object.entries(S.all).filter(([, o]) => o.settled >= 20).sort((a, b) => b[1].roi - a[1].roi)[0];
+  const rule = S.rule || {};
+  $('#kpis').innerHTML = [
+    [`<span class="${pnl >= 0 ? 'pos' : 'neg'}">${money(pnl)}</span>`, `All strategies together, on $${st.toFixed(0)} staked`],
+    [best ? `<span class="${best[1].roi >= 0 ? 'pos' : 'neg'}">${pct(best[1].roi)}</span>` : '–', best ? 'Best return: ' + label(best[0]).replace(/<[^>]+>/g, ' ') : 'Best return'],
+    [`<span class="${(rule.realised || 0) >= 0 ? 'pos' : 'neg'}">${money(rule.realised || 0)}</span>`, `Your rule ${rule.halted ? '(stopped: losses passed $5)' : '(running)'}`],
+    [String(T.filter(t => t.pnl != null).length), 'Trades settled']
+  ].map(([v, t]) => `<div class="kpi"><div class="v">${v}</div><div class="t">${t}</div></div>`).join('');
+  const r24 = S.last24h || {};
+  $('#strat tbody').innerHTML = Object.entries(S.all).sort((a, b) => (b[1].roi ?? -9) - (a[1].roi ?? -9)).map(([k, o]) => {
+    const d = r24[k]; return `<tr><td>${label(k)}</td><td>${o.settled}</td><td>${pct(o.hit)}</td><td class="${o.pnl >= 0 ? 'pos' : 'neg'}">${money(o.pnl)}</td><td>${pct(o.roi)}</td><td>$${o.fees.toFixed(2)}</td><td class="${d && d.pnl >= 0 ? 'pos' : 'neg'}">${d ? money(d.pnl) + ' <span class="sub">(' + d.settled + ')</span>' : '–'}</td></tr>`; }).join('');
+  const done = T.filter(t => t.pnl != null).sort((a, b) => b.ts - a.ts).slice(0, 40);
+  $('#trades tbody').innerHTML = done.map(t => `<tr><td>${new Date(t.ts * 1000).toLocaleString([], {month:'short', day:'numeric', hour:'2-digit', minute:'2-digit'})}</td><td>${label(t.strat + '|' + t.variant)}</td><td>${esc(t.side)}</td><td>${Math.round(t.price * 100)}¢</td><td>${t.outcome === 'sold' ? 'sold at ' + Math.round(t.exit * 100) + '¢' : (t.outcome === t.side ? 'won' : 'lost')}</td><td class="${t.pnl >= 0 ? 'pos' : 'neg'}">${money(t.pnl)}</td></tr>`).join('');
+  $('#tunes tbody').innerHTML = (S.tunes || []).slice().reverse().flatMap(e => Object.entries(e.report).map(([k, r]) => {
+    const adopted = r.adopted || r.params || {}; const dec = adopted.paused ? 'sit out' : (r.val_best != null && r.val_best > Math.max(r.val_default ?? 0, 0) ? 'new settings' : 'keep default');
+    return `<tr><td>${new Date(e.ts * 1000).toLocaleString([], {month:'short', day:'numeric', hour:'2-digit', minute:'2-digit'})}</td><td>${e.markets}</td><td>${NAMES[k] || k}</td><td>${r.fit_best != null ? (r.fit_best * 100).toFixed(1) + '%' : pct(r.roi)}</td><td>${r.val_best != null ? (r.val_best * 100).toFixed(1) + '%' : '–'}</td><td>${r.val_default != null ? (r.val_default * 100).toFixed(1) + '%' : '–'}</td><td>${dec}</td></tr>`; })).join('');
+  chart();
+}
+function chart() {
+  const svg = $('#chart'), W = 1000, H = 300, m = {l: 54, r: 12, t: 12, b: 26};
+  const from = hours ? Date.now() / 1000 - hours * 3600 : 0;
+  const series = {};
+  T.filter(t => t.pnl != null && t.ts >= from).sort((a, b) => a.ts - b.ts).forEach(t => { const k = t.strat + '|' + t.variant; (series[k] = series[k] || []).push(t); });
+  const keys = Object.keys(series); if (!keys.length) { svg.innerHTML = `<text x="20" y="40">No settled trades in this period yet.</text>`; $('#legend').innerHTML = ''; return; }
+  const lines = keys.map(k => { let c = 0; return [k, series[k].map(t => [t.ts, c += t.pnl])]; });
+  const xs = lines.flatMap(([, p]) => p.map(q => q[0])), ys = lines.flatMap(([, p]) => p.map(q => q[1])).concat([0]);
+  const x0 = Math.min(...xs), x1 = Math.max(...xs) || x0 + 1, y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const X = v => m.l + (v - x0) / Math.max(x1 - x0, 1) * (W - m.l - m.r), Y = v => H - m.b - (v - y0) / Math.max(y1 - y0, 1) * (H - m.t - m.b);
+  let g = `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="#bbb" stroke-dasharray="3 3"/>`;
+  for (let i = 0; i <= 4; i++) { const v = y0 + (y1 - y0) * i / 4; g += `<text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${money(v)}</text>`; }
+  for (let i = 0; i <= 4; i++) { const v = x0 + (x1 - x0) * i / 4; g += `<text x="${X(v)}" y="${H - 6}" text-anchor="middle">${new Date(v * 1000).toLocaleString([], {month:'short', day:'numeric', hour:'2-digit'})}</text>`; }
+  lines.forEach(([k, p], i) => { g += `<polyline fill="none" stroke="${COLORS[i % COLORS.length]}" stroke-width="2" points="${p.map(q => X(q[0]).toFixed(1) + ',' + Y(q[1]).toFixed(1)).join(' ')}"/>`; });
+  svg.innerHTML = g;
+  $('#legend').innerHTML = lines.map(([k], i) => `<span><i style="background:${COLORS[i % COLORS.length]}"></i>${label(k).replace(/<[^>]+>/g, ' ')}</span>`).join('');
+}
+$('#win').onclick = e => { const b = e.target.closest('button'); if (!b) return; hours = +b.dataset.h; document.querySelectorAll('#win button').forEach(x => x.classList.toggle('on', x === b)); chart(); };
+load().catch(e => { $('#upd').textContent = 'Could not load results yet: ' + e.message; });
+setInterval(load, 5 * 60 * 1000);
+</script>
+</body>
+</html>
