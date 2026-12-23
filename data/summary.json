@@ -155,11 +155,11 @@
    "volk": 1.0
   },
   "fair_taker|tuned": {
-   "thr": 0.04,
-   "tmin": 20,
+   "thr": 0.06,
+   "tmin": 200,
    "tmax": 285,
-   "w_model": 0.5,
-   "w_mkt": 0.5,
+   "w_model": 1.0,
+   "w_mkt": 0.4,
    "volk": 1.0
   },
   "late_fav|default": {
@@ -171,8 +171,8 @@
   "late_fav|tuned": {
    "lo": 0.95,
    "hi": 0.98,
-   "tmin": 180,
-   "tmax": 270
+   "tmin": 240,
+   "tmax": 290
   },
   "maker_quote|default": {
    "edge": 0.02,
@@ -183,12 +183,13 @@
    "w_mkt": 0.5
   },
   "maker_quote|tuned": {
-   "edge": 0.02,
-   "tmin": 10,
+   "edge": 0.05,
+   "tmin": 60,
    "tmax": 240,
    "volk": 1.0,
-   "w_model": 0.5,
-   "w_mkt": 0.5
+   "w_model": 0.6,
+   "w_mkt": 1.0,
+   "paused": true
   },
   "tp5_1usd|rule": {
    "thr": 0.04,
@@ -207,7 +208,52 @@
   "halted": true,
   "open": 0
  },
- "tunes": [],
+ "tunes": [
+  {
+   "ts": 1797983252.4108338,
+   "markets": 64,
+   "report": {
+    "fair_taker": {
+     "trades": 20,
+     "roi": 0.2634,
+     "score": 0.1317,
+     "params": {
+      "thr": 0.06,
+      "tmin": 200,
+      "tmax": 285,
+      "w_model": 1.0,
+      "w_mkt": 0.4,
+      "volk": 1.0
+     }
+    },
+    "late_fav": {
+     "trades": 20,
+     "roi": 0.0377,
+     "score": 0.0189,
+     "params": {
+      "lo": 0.95,
+      "hi": 0.98,
+      "tmin": 240,
+      "tmax": 290
+     }
+    },
+    "maker_quote": {
+     "trades": 88,
+     "roi": -0.0057,
+     "score": -0.0046,
+     "params": {
+      "edge": 0.05,
+      "tmin": 60,
+      "tmax": 240,
+      "volk": 1.0,
+      "w_model": 0.6,
+      "w_mkt": 1.0,
+      "paused": true
+     }
+    }
+   }
+  }
+ ],
  "health": {
   "run_started": 1797962150.3844068,
   "loops": 20413,
