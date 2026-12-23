@@ -1,36 +1,36 @@
 {
- "generated": 1797993454.366207,
+ "generated": 1797995256.3616343,
  "stake": 10.0,
  "all": {
   "late_fav|default": {
-   "trades": 68,
-   "settled": 67,
-   "wins": 65,
-   "pnl": 6.8,
-   "staked": 670.0,
-   "fees": 1.99,
-   "roi": 0.0102,
-   "hit": 0.9701
+   "trades": 72,
+   "settled": 71,
+   "wins": 69,
+   "pnl": 8.67,
+   "staked": 710.0,
+   "fees": 2.12,
+   "roi": 0.0122,
+   "hit": 0.9718
   },
   "late_fav|tuned": {
-   "trades": 51,
-   "settled": 50,
-   "wins": 48,
-   "pnl": 0.21,
-   "staked": 500.0,
-   "fees": 1.51,
-   "roi": 0.0004,
-   "hit": 0.96
+   "trades": 54,
+   "settled": 53,
+   "wins": 51,
+   "pnl": 1.37,
+   "staked": 530.0,
+   "fees": 1.6,
+   "roi": 0.0026,
+   "hit": 0.9623
   },
   "maker_quote|default": {
-   "trades": 185,
-   "settled": 181,
-   "wins": 89,
-   "pnl": -182.83,
-   "staked": 1810.0,
+   "trades": 197,
+   "settled": 193,
+   "wins": 95,
+   "pnl": -160.4,
+   "staked": 1930.0,
    "fees": 0.0,
-   "roi": -0.101,
-   "hit": 0.4917
+   "roi": -0.0831,
+   "hit": 0.4922
   },
   "maker_quote|tuned": {
    "trades": 119,
@@ -43,24 +43,24 @@
    "hit": 0.4874
   },
   "fair_taker|default": {
-   "trades": 68,
-   "settled": 66,
-   "wins": 26,
-   "pnl": -93.61,
-   "staked": 660.0,
-   "fees": 27.77,
-   "roi": -0.1418,
-   "hit": 0.3939
+   "trades": 71,
+   "settled": 70,
+   "wins": 27,
+   "pnl": -108.05,
+   "staked": 700.0,
+   "fees": 29.24,
+   "roi": -0.1544,
+   "hit": 0.3857
   },
   "fair_taker|tuned": {
-   "trades": 64,
-   "settled": 63,
-   "wins": 30,
-   "pnl": -96.55,
-   "staked": 630.0,
-   "fees": 23.23,
-   "roi": -0.1533,
-   "hit": 0.4762
+   "trades": 66,
+   "settled": 65,
+   "wins": 31,
+   "pnl": -102.21,
+   "staked": 650.0,
+   "fees": 23.59,
+   "roi": -0.1572,
+   "hit": 0.4769
   },
   "tp5_1usd|rule": {
    "trades": 29,
@@ -75,34 +75,34 @@
  },
  "last24h": {
   "late_fav|default": {
-   "trades": 68,
-   "settled": 67,
-   "wins": 65,
-   "pnl": 6.8,
-   "staked": 670.0,
-   "fees": 1.99,
-   "roi": 0.0102,
-   "hit": 0.9701
+   "trades": 72,
+   "settled": 71,
+   "wins": 69,
+   "pnl": 8.67,
+   "staked": 710.0,
+   "fees": 2.12,
+   "roi": 0.0122,
+   "hit": 0.9718
   },
   "late_fav|tuned": {
-   "trades": 51,
-   "settled": 50,
-   "wins": 48,
-   "pnl": 0.21,
-   "staked": 500.0,
-   "fees": 1.51,
-   "roi": 0.0004,
-   "hit": 0.96
+   "trades": 54,
+   "settled": 53,
+   "wins": 51,
+   "pnl": 1.37,
+   "staked": 530.0,
+   "fees": 1.6,
+   "roi": 0.0026,
+   "hit": 0.9623
   },
   "maker_quote|default": {
-   "trades": 185,
-   "settled": 181,
-   "wins": 89,
-   "pnl": -182.83,
-   "staked": 1810.0,
+   "trades": 197,
+   "settled": 193,
+   "wins": 95,
+   "pnl": -160.4,
+   "staked": 1930.0,
    "fees": 0.0,
-   "roi": -0.101,
-   "hit": 0.4917
+   "roi": -0.0831,
+   "hit": 0.4922
   },
   "maker_quote|tuned": {
    "trades": 119,
@@ -115,24 +115,24 @@
    "hit": 0.4874
   },
   "fair_taker|default": {
-   "trades": 68,
-   "settled": 66,
-   "wins": 26,
-   "pnl": -93.61,
-   "staked": 660.0,
-   "fees": 27.77,
-   "roi": -0.1418,
-   "hit": 0.3939
+   "trades": 71,
+   "settled": 70,
+   "wins": 27,
+   "pnl": -108.05,
+   "staked": 700.0,
+   "fees": 29.24,
+   "roi": -0.1544,
+   "hit": 0.3857
   },
   "fair_taker|tuned": {
-   "trades": 64,
-   "settled": 63,
-   "wins": 30,
-   "pnl": -96.55,
-   "staked": 630.0,
-   "fees": 23.23,
-   "roi": -0.1533,
-   "hit": 0.4762
+   "trades": 66,
+   "settled": 65,
+   "wins": 31,
+   "pnl": -102.21,
+   "staked": 650.0,
+   "fees": 23.59,
+   "roi": -0.1572,
+   "hit": 0.4769
   },
   "tp5_1usd|rule": {
    "trades": 29,
@@ -183,12 +183,12 @@
    "w_mkt": 0.5
   },
   "maker_quote|tuned": {
-   "edge": 0.05,
+   "edge": 0.03,
    "tmin": 60,
-   "tmax": 240,
+   "tmax": 270,
    "volk": 1.0,
    "w_model": 0.6,
-   "w_mkt": 1.0,
+   "w_mkt": 0.7,
    "paused": true
   },
   "tp5_1usd|rule": {
@@ -252,12 +252,56 @@
      }
     }
    }
+  },
+  {
+   "ts": 1797994070.375109,
+   "markets": 100,
+   "report": {
+    "fair_taker": {
+     "trades": 37,
+     "roi": 0.2074,
+     "score": 0.1347,
+     "params": {
+      "thr": 0.06,
+      "tmin": 200,
+      "tmax": 285,
+      "w_model": 1.0,
+      "w_mkt": 0.4,
+      "volk": 1.0
+     }
+    },
+    "late_fav": {
+     "trades": 30,
+     "roi": 0.0391,
+     "score": 0.0234,
+     "params": {
+      "lo": 0.95,
+      "hi": 0.98,
+      "tmin": 240,
+      "tmax": 290
+     }
+    },
+    "maker_quote": {
+     "trades": 159,
+     "roi": -0.0097,
+     "score": -0.0086,
+     "params": {
+      "edge": 0.03,
+      "tmin": 60,
+      "tmax": 270,
+      "volk": 1.0,
+      "w_model": 0.6,
+      "w_mkt": 0.7,
+      "paused": true
+     }
+    }
+   }
   }
  ],
  "health": {
   "run_started": 1797982640.6406782,
-  "loops": 10800,
-  "errors": 1,
-  "last_error": "23:50:10 ReadTimeout: HTTPSConnectionPool(host='gamma-api.polymarket.com', port=443): Read timed out. (read timeout=10)"
+  "loops": 12592,
+  "errors": 2,
+  "last_error": "02:50:10 ReadTimeout: HTTPSConnectionPool(host='gamma-api.polymarket.com', port=443): Read timed out. (read timeout=10)"
  }
 }
