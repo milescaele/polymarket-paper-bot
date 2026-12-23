@@ -1,16 +1,16 @@
 {
- "generated": 1798039890.1395216,
+ "generated": 1798041740.0771632,
  "started": 1798025239.7721448,
- "days": 0.17,
- "rewards": 38.9,
+ "days": 0.191,
+ "rewards": 42.29,
  "realised": -20.0,
- "unrealised": -6.6,
- "total": 12.3,
+ "unrealised": -19.8,
+ "total": 2.49,
  "capital": 1700.0,
- "perDay": 72.51,
- "fills": 9,
+ "perDay": 13.06,
+ "fills": 10,
  "rewardsByDay": {
-  "2026-12-23": 38.9
+  "2026-12-23": 42.29
  },
  "markets": [
   {
@@ -18,7 +18,7 @@
    "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
    "rate": 100,
    "mid": 0.39,
-   "earned": 0.39,
+   "earned": 0.4,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -45,13 +45,13 @@
    "q": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $3",
    "slug": "will-the-total-domestic-gross-for-the-hunger-games-sunrise-on-the-reaping-be-between-300m-and-320m-by-december-31",
    "rate": 54,
-   "mid": 0.541,
-   "earned": 1.11,
+   "mid": 0.418,
+   "earned": 1.53,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.583,
+    "ask": 0.451,
     "n": 100
    }
   },
@@ -59,12 +59,12 @@
    "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
    "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
    "rate": 285,
-   "mid": 0.67,
-   "earned": 1.81,
+   "mid": 0.672,
+   "earned": 2.19,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.648,
+    "bid": 0.65,
     "ask": null,
     "n": 100
    }
@@ -73,13 +73,13 @@
    "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
    "slug": "b300-average-rental-price-in-december-2026-above-10pt50",
    "rate": 285,
-   "mid": 0.42,
-   "earned": 1.49,
+   "mid": 0.415,
+   "earned": 1.87,
    "yesPos": 200,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.45,
+    "ask": 0.44,
     "n": 200
    }
   },
@@ -87,13 +87,13 @@
    "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
    "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
    "rate": 285,
-   "mid": 0.165,
-   "earned": 0.06,
+   "mid": 0.125,
+   "earned": 0.68,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.14,
-    "ask": 0.19,
+    "bid": 0.1,
+    "ask": 0.15,
     "n": 200
    }
   },
@@ -102,7 +102,7 @@
    "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-june-30-2027",
    "rate": 200,
    "mid": 0.26,
-   "earned": 0.01,
+   "earned": 0.29,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -115,13 +115,13 @@
    "q": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
    "slug": "will-anthropics-valuation-hit-high-2pt25t-by-december-31",
    "rate": 100,
-   "mid": 0.253,
-   "earned": 0.02,
+   "mid": 0.232,
+   "earned": 0.16,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.22,
-    "ask": 0.286,
+    "bid": 0.199,
+    "ask": 0.265,
     "n": 100
    }
   },
@@ -129,13 +129,13 @@
    "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
    "slug": "next-gemini-neon-4pt1-released-by-december-31-2026",
    "rate": 25,
-   "mid": 0.167,
-   "earned": 0.01,
-   "yesPos": 0,
+   "mid": 0.097,
+   "earned": 0.07,
+   "yesPos": 100,
    "noPos": 0,
    "quotes": {
-    "bid": 0.129,
-    "ask": 0.205,
+    "bid": null,
+    "ask": 0.13,
     "n": 100
    }
   },
@@ -144,7 +144,7 @@
    "slug": "will-vipers-worlds-2026-skin-be-ezreal",
    "rate": 24,
    "mid": 0.735,
-   "earned": 0.01,
+   "earned": 0.29,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -158,7 +158,7 @@
    "slug": "will-waymo-launch-in-seattle-wa-by-december-31-2027",
    "rate": 30,
    "mid": 0.17,
-   "earned": 0.01,
+   "earned": 0.32,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -172,7 +172,7 @@
    "slug": "will-the-ornn-h100-index-be-between-2pt75-and-3pt00-on-december-31-2026",
    "rate": 65,
    "mid": 0.33,
-   "earned": 0.01,
+   "earned": 0.07,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -186,7 +186,7 @@
    "slug": "us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
    "rate": 250,
    "mid": 0.735,
-   "earned": 0.01,
+   "earned": 0.15,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -200,7 +200,7 @@
    "slug": "will-the-houthis-successfully-target-shipping-by-january-31-2027",
    "rate": 50,
    "mid": 0.75,
-   "earned": 0.01,
+   "earned": 0.14,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -213,13 +213,13 @@
    "q": "Will ISM Manufacturing PMI be between 55.0 and 55.9 in December?",
    "slug": "will-ism-manufacturing-pmi-be-between-55pt0-and-55pt9-in-december",
    "rate": 51,
-   "mid": 0.215,
-   "earned": 0.01,
+   "mid": 0.15,
+   "earned": 0.2,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.19,
-    "ask": 0.24,
+    "bid": 0.04,
+    "ask": 0.26,
     "n": 100
    }
   }
@@ -305,6 +305,15 @@
    "price": 0.372,
    "n": 100,
    "why": "best bid 0.644 >= our ask"
+  },
+  {
+   "ts": 1798040300.081085,
+   "cid": "0xc15e7548d836a176ad5177c8910747b74f806d64805c10fc784aca80395bf9e4",
+   "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
+   "side": "YES",
+   "price": 0.094,
+   "n": 100,
+   "why": "best ask 0.094 <= our bid"
   }
  ],
  "closed": [
