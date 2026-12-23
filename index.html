@@ -37,7 +37,12 @@
   <div class="note">Paper trading only: no real orders, no money. Prices are Polymarket's public order book for the BTC 5-minute Up/Down markets; fees use each market's own fee rate. The bot saves results every 30 minutes, so this page can be up to half an hour behind.</div>
   <div class="kpis" id="kpis"></div>
 
-  <h2>Profit and loss over time</h2>
+  <h2>Liquidity-reward market maker (paper)</h2>
+  <p class="sub">Rests pretend bids on both sides of up to 15 reward-paying Polymarket markets, earns its share of each market's daily reward pool (Polymarket's scoring formula against everyone else's orders that minute), and is filled in full whenever the book trades through its price. Inventory is marked at the midpoint. No real orders.</p>
+  <div class="kpis" id="mmk"></div>
+  <div class="scroll"><table id="mmt"><thead><tr><th>Market</th><th>Pool/day</th><th>Mid</th><th>Earned</th><th>Holding</th></tr></thead><tbody></tbody></table></div>
+
+  <h2>BTC 5-minute: profit and loss over time</h2>
   <div class="seg" id="win"><button data-h="24">24 hours</button><button data-h="72">3 days</button><button data-h="0" class="on">All</button></div>
   <div class="legend" id="legend"></div>
   <div class="scroll"><svg id="chart" viewBox="0 0 1000 300" width="100%" role="img" aria-label="Cumulative paper profit by strategy"></svg></div>
@@ -106,6 +111,11 @@ function chart() {
   $('#legend').innerHTML = lines.map(([k], i) => `<span><i style="background:${COLORS[i % COLORS.length]}"></i>${label(k).replace(/<[^>]+>/g, ' ')}</span>`).join('');
 }
 $('#win').onclick = e => { const b = e.target.closest('button'); if (!b) return; hours = +b.dataset.h; document.querySelectorAll('#win button').forEach(x => x.classList.toggle('on', x === b)); chart(); };
+
+fetch('data/mm_summary.json?t='+Date.now()).then(r=>r.ok?r.json():null).then(M=>{if(!M)return;
+  const k=(v,t,c)=>`<div class="kpi"><div class="v ${c||''}">${v}</div><div class="t">${t}</div></div>`;
+  document.querySelector('#mmk').innerHTML=k(money(M.total),'Total paper profit since '+new Date(M.started*1000).toLocaleDateString(),M.total>=0?'pos':'neg')+k(money(M.rewards),'Rewards earned','pos')+k(money(M.realised+M.unrealised),'Inventory profit/loss (fills)',(M.realised+M.unrealised)>=0?'pos':'neg')+k(String(M.fills),'Fills')+k('$'+Math.round(M.capital),'Capital quoted');
+  document.querySelector('#mmt tbody').innerHTML=M.markets.map(m=>`<tr><td>${esc(m.q)}</td><td>$${m.rate}</td><td>${Math.round(m.mid*100)}¢</td><td class="pos">${money(m.earned)}</td><td>${m.yesPos?m.yesPos+' YES':''}${m.noPos?' '+m.noPos+' NO':''}</td></tr>`).join('')}).catch(()=>{});
 load().catch(e => { $('#upd').textContent = 'Could not load results yet: ' + e.message; });
 setInterval(load, 5 * 60 * 1000);
 </script>

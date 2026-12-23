@@ -1,0 +1,169 @@
+"""Paper market maker for Polymarket liquidity rewards. No real orders, no money.
+
+Every minute, for a basket of reward-paying markets, it pretends to rest a bid on YES and a bid on NO (= an ask on YES)
+around the midpoint, never better than the current best prices (so it sits behind the queue), and:
+  * earns its share of the market's daily reward pool, scored with Polymarket's formula
+    score = ((v - s) / v)^2 * size  (s = cents from midpoint, v = max spread), two-sided Q = max(min(Qb, Qa), max(Qb, Qa)/3)
+    inside 10-90c, both sides required outside; share = ourQ / (ourQ + everyone else's Q in the book that minute);
+  * gets filled (pessimistically, in full) whenever the book trades through its price: best ask <= our bid, or best bid >= our ask;
+  * holds what it bought, marks it at the midpoint, merges YES+NO pairs into $1, and settles anything left at resolution.
+Market selection (hourly): end date 4+ days away, midpoint 15-85c, spread within the reward band, min size <= 200,
+best expected reward per dollar of capital. Inventory is capped at one clip per side; it stops quoting a market
+3 days before its end date.
+Usage: python3 mm.py MINUTES
+"""
+import os, sys, json, time, math, subprocess, requests, datetime as dt, concurrent.futures as cf
+S = requests.Session(); C = 'https://clob.polymarket.com'; G = 'https://gamma-api.polymarket.com'
+DATA = 'data'; STATE = f'{DATA}/mm_state.json'
+CFG = dict(markets=15, clip=100, dfrac=0.5, minDays=4, stopDays=3, minRate=20, maxMinSize=200, bankroll=5000.0)
+now = time.time
+
+def load():
+    if os.path.exists(STATE): return json.load(open(STATE))
+    return dict(started=now(), cfg=CFG, markets={}, fills=[], rewards={}, closed=[], equity=[], log=[])
+st = load(); st['cfg'] = {**CFG, **st.get('cfg', {})}; cfg = st['cfg']
+
+def sampling():
+    out, cur = [], ''
+    while True:
+        r = S.get(f'{C}/sampling-markets', params=dict(next_cursor=cur) if cur else {}, timeout=60).json()
+        out += r['data']; cur = r.get('next_cursor')
+        if not cur or cur == 'LTE=': return out
+
+def book(tok):
+    try:
+        b = S.get(f'{C}/book', params=dict(token_id=tok), timeout=20).json()
+        bids = [(float(x['price']), float(x['size'])) for x in b.get('bids', [])]; asks = [(float(x['price']), float(x['size'])) for x in b.get('asks', [])]
+        if not bids or not asks: return None
+        return bids, asks, float(b.get('tick_size') or 0.01)
+    except Exception: return None
+
+def qscore(orders, mid, v, mn):
+    return sum(((v - abs(p - mid) * 100) / v) ** 2 * s for p, s in orders if abs(p - mid) * 100 <= v and s >= mn)
+
+def two_sided(qb, qa, mid):
+    return max(min(qb, qa), max(qb, qa) / 3) if 0.10 <= mid <= 0.90 else min(qb, qa)
+
+def end_ts(m):
+    try: return dt.datetime.fromisoformat(m['end_date_iso'].replace('Z', '+00:00')).timestamp()
+    except Exception: return None
+
+def select():
+    """Pick the basket: best expected reward per dollar among eligible markets (keeps markets we hold inventory in)."""
+    M = sampling(); cand = []
+    for m in M:
+        rw = m.get('rewards') or {}; rate = sum(r.get('rewards_daily_rate', 0) for r in rw.get('rates') or [])
+        e = end_ts(m)
+        if not m.get('accepting_orders') or rate < cfg['minRate'] or not e or e - now() < cfg['minDays'] * 86400: continue
+        if (rw.get('min_size') or 0) > cfg['maxMinSize'] or not m.get('tokens'): continue
+        cand.append((m, rate, e))
+    def ev(x):
+        m, rate, e = x; b = book(m['tokens'][0]['token_id'])
+        if not b: return None
+        bids, asks, tick = b; bb, ba = max(p for p, _ in bids), min(p for p, _ in asks); mid = (bb + ba) / 2; v = m['rewards']['max_spread']
+        if not (0.15 <= mid <= 0.85) or (ba - bb) * 100 > v: return None
+        their = two_sided(qscore(bids, mid, v, m['rewards']['min_size']), qscore(asks, mid, v, m['rewards']['min_size']), mid)
+        n = max(cfg['clip'], m['rewards']['min_size']); d = max(cfg['dfrac'] * v, (ba - bb) * 50)
+        ours = ((v - d) / v) ** 2 * n if d < v else 0
+        if not ours: return None
+        return dict(cid=m['condition_id'], q=m['question'], slug=m['market_slug'], yes=m['tokens'][0]['token_id'], rate=rate, v=v, minsize=m['rewards']['min_size'],
+                    end=e, n=n, est=ours / (ours + their) * rate / (n * 1.0))
+    with cf.ThreadPoolExecutor(12) as ex: R = [r for r in ex.map(ev, cand) if r]
+    R.sort(key=lambda r: -r['est'])
+    keep = {k: v for k, v in st['markets'].items() if v.get('yesPos', 0) or v.get('noPos', 0)}
+    for r in R:
+        if len(keep) >= cfg['markets']: break
+        if r['cid'] not in keep:
+            old = st['markets'].get(r['cid'], {})
+            keep[r['cid']] = {**r, 'yesPos': old.get('yesPos', 0), 'yesCost': old.get('yesCost', 0), 'noPos': old.get('noPos', 0), 'noCost': old.get('noCost', 0), 'quotes': None}
+        else: keep[r['cid']].update({k: r[k] for k in ('rate', 'v', 'minsize', 'end', 'n')})
+    st['markets'] = keep; st['log'].append(dict(ts=now(), text=f'basket: {len(keep)} markets, {len(R)} eligible'))
+
+def fill(m, side, px, n, why):
+    if side == 'YES': m['yesPos'] += n; m['yesCost'] += px * n
+    else: m['noPos'] += n; m['noCost'] += px * n
+    st['fills'].append(dict(ts=now(), cid=m['cid'], q=m['q'][:90], side=side, price=round(px, 4), n=n, why=why))
+    pair = min(m['yesPos'], m['noPos'])        # merge YES+NO pairs into $1
+    if pair > 0:
+        ay, an = m['yesCost'] / m['yesPos'], m['noCost'] / m['noPos']
+        st['closed'].append(dict(ts=now(), cid=m['cid'], q=m['q'][:90], n=pair, pnl=round(pair * (1 - ay - an), 4), how='merged YES+NO'))
+        m['yesPos'] -= pair; m['yesCost'] -= ay * pair; m['noPos'] -= pair; m['noCost'] -= an * pair
+
+def step():
+    t = now(); day = time.strftime('%Y-%m-%d', time.gmtime(t))
+    items = list(st['markets'].values())
+    with cf.ThreadPoolExecutor(12) as ex: books = list(ex.map(lambda m: book(m['yes']), items))
+    for m, b in zip(items, books):
+        if not b: continue
+        bids, asks, tick = b; bb, ba = max(p for p, _ in bids), min(p for p, _ in asks); mid = (bb + ba) / 2; m['mid'] = mid
+        q = m.get('quotes')
+        if q:                                  # fills against last minute's quotes: the book traded through our price
+            if q.get('bid') is not None and ba <= q['bid']: fill(m, 'YES', q['bid'], q['n'], f'best ask {ba} <= our bid')
+            if q.get('ask') is not None and bb >= q['ask']: fill(m, 'NO', 1 - q['ask'], q['n'], f'best bid {bb} >= our ask')
+        if m['end'] - t < cfg['stopDays'] * 86400: m['quotes'] = None; continue
+        v, n = m['v'], m['n']; d = cfg['dfrac'] * v / 100
+        bid = math.floor((mid - d) / tick) * tick; ask = math.ceil((mid + d) / tick) * tick
+        bid = min(bid, bb); ask = max(ask, ba)                  # never better than the best prices
+        bid = bid if m['yesPos'] < n and bid > 0 else None      # inventory cap: one clip each way
+        ask = ask if m['noPos'] < n and ask < 1 else None
+        m['quotes'] = dict(bid=round(bid, 4) if bid else None, ask=round(ask, 4) if ask else None, n=n)
+        # reward share this minute
+        qb = ((v - (mid - bid) * 100) / v) ** 2 * n if bid and (mid - bid) * 100 <= v else 0
+        qa = ((v - (ask - mid) * 100) / v) ** 2 * n if ask and (ask - mid) * 100 <= v else 0
+        ours = two_sided(qb, qa, mid)
+        their = two_sided(qscore(bids, mid, v, m['minsize']), qscore(asks, mid, v, m['minsize']), mid)
+        if ours > 0:
+            r = ours / (ours + their) * m['rate'] / 1440
+            st['rewards'][day] = st['rewards'].get(day, 0) + r; m['earned'] = m.get('earned', 0) + r
+
+def settle_closed():
+    for cid, m in list(st['markets'].items()):
+        if m['end'] > now() or not (m['yesPos'] or m['noPos']): continue
+        try:
+            r = S.get(f'{G}/markets', params=dict(condition_ids=cid), timeout=30).json()
+            if not r or not r[0].get('closed'): continue
+            op = json.loads(r[0]['outcomePrices']); y = float(op[0])
+            pnl = m['yesPos'] * y - m['yesCost'] + m['noPos'] * (1 - y) - m['noCost']
+            st['closed'].append(dict(ts=now(), cid=cid, q=m['q'][:90], n=m['yesPos'] + m['noPos'], pnl=round(pnl, 4), how='resolved'))
+            del st['markets'][cid]
+        except Exception: pass
+
+def summary():
+    rew = sum(st['rewards'].values()); realised = sum(c['pnl'] for c in st['closed'])
+    mtm = sum(m['yesPos'] * m.get('mid', 0) - m['yesCost'] + m['noPos'] * (1 - m.get('mid', 0)) - m['noCost'] for m in st['markets'].values())
+    cap = sum(m['n'] * 1.0 for m in st['markets'].values())
+    days = max((now() - st['started']) / 86400, 1e-9)
+    return dict(generated=now(), started=st['started'], days=round(days, 3), rewards=round(rew, 2), realised=round(realised, 2), unrealised=round(mtm, 2),
+                total=round(rew + realised + mtm, 2), capital=round(cap, 2), perDay=round((rew + realised + mtm) / days, 2), fills=len(st['fills']),
+                rewardsByDay={k: round(v, 2) for k, v in sorted(st['rewards'].items())},
+                markets=[dict(q=m['q'][:90], slug=m['slug'], rate=m['rate'], mid=round(m.get('mid', 0), 3), earned=round(m.get('earned', 0), 2), yesPos=m['yesPos'], noPos=m['noPos'],
+                              quotes=m.get('quotes')) for m in st['markets'].values()],
+                recentFills=st['fills'][-30:], closed=st['closed'][-30:], cfg=cfg)
+
+def save():
+    st['equity'].append([int(now()), summary()['total']]); st['equity'] = st['equity'][-5000:]; st['log'] = st['log'][-200:]
+    json.dump(st, open(STATE, 'w'), separators=(',', ':')); json.dump(summary(), open(f'{DATA}/mm_summary.json', 'w'), indent=1)
+
+def git(*a): return subprocess.run(['git', *a], capture_output=True, text=True)
+def checkpoint(msg):
+    save(); git('add', STATE, f'{DATA}/mm_summary.json')
+    if git('diff', '--cached', '--quiet').returncode == 0: return
+    git('commit', '-q', '-m', msg)
+    for _ in range(3):
+        if git('push', '-q').returncode == 0: return
+        git('pull', '-q', '--rebase', '-X', 'theirs'); time.sleep(5)
+
+if __name__ == '__main__':
+    minutes = float(sys.argv[1]) if len(sys.argv) > 1 else 340; end = now() + minutes * 60
+    commit = '--no-git' not in sys.argv
+    last_sel = last_ck = 0
+    while now() < end:
+        t0 = now()
+        try:
+            if now() - last_sel > 3600: select(); settle_closed(); last_sel = now()
+            step()
+        except Exception as e: st['log'].append(dict(ts=now(), text='error: ' + repr(e)[:200]))
+        if now() - last_ck > 1800:
+            checkpoint('mm checkpoint') if commit else save(); last_ck = now()
+        time.sleep(max(5, 60 - (now() - t0)))
+    checkpoint('mm run finished') if commit else save()

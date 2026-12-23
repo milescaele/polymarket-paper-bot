@@ -1,0 +1,24 @@
+name: rewards market maker (paper)
+on:
+  schedule:
+    - cron: '37 */6 * * *'
+  workflow_dispatch:
+concurrency:
+  group: mm-bot
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - run: |
+          git config user.name "paper-bot"
+          git config user.email "paper-bot@users.noreply.github.com"
+      - run: python3 -u mm.py 340
