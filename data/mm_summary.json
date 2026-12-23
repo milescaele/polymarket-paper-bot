@@ -1,28 +1,28 @@
 {
- "generated": 1798062198.3517735,
+ "generated": 1798064047.5781257,
  "started": 1798025239.7721448,
- "days": 0.428,
- "rewards": 70.53,
- "realised": -60.6,
- "unrealised": 21.1,
- "total": 31.03,
+ "days": 0.449,
+ "rewards": 76.43,
+ "realised": -44.6,
+ "unrealised": -0.45,
+ "total": 31.38,
  "capital": 1600.0,
- "perDay": 72.54,
- "fills": 15,
+ "perDay": 69.87,
+ "fills": 16,
  "rewardsByDay": {
-  "2026-12-23": 70.53
+  "2026-12-23": 76.43
  },
  "markets": [
   {
    "q": "US x Iran effective ceasefire continues through January 31, 2027?",
    "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
    "rate": 100,
-   "mid": 0.39,
+   "mid": 0.395,
    "earned": 0.47,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.36,
+    "bid": 0.37,
     "ask": null,
     "n": 100
    }
@@ -31,9 +31,9 @@
    "q": "Cloudflare warning finding revealed as OpenAI's by March 31?",
    "slug": "cloudflare-warning-finding-revealed-as-openais-by-march-31",
    "rate": 30,
-   "mid": 0.66,
-   "earned": 1.37,
-   "yesPos": 100,
+   "mid": 0.725,
+   "earned": 1.41,
+   "yesPos": 0,
    "noPos": 0,
    "quotes": null
   },
@@ -41,7 +41,7 @@
    "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
    "slug": "next-gemini-neon-4pt1-released-by-december-31-2026",
    "rate": 25,
-   "mid": 0.14,
+   "mid": 0.114,
    "earned": 0.68,
    "yesPos": 100,
    "noPos": 0,
@@ -51,7 +51,7 @@
    "q": "Will Alex Pereira fight Ciryl Gane next?",
    "slug": "will-alex-pereira-fight-ciryl-gane-next",
    "rate": 44,
-   "mid": 0.585,
+   "mid": 0.53,
    "earned": 0.48,
    "yesPos": 100,
    "noPos": 0,
@@ -62,7 +62,7 @@
    "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt7-and-2pt9",
    "rate": 124,
    "mid": 0.569,
-   "earned": 3.36,
+   "earned": 4.4,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -75,13 +75,13 @@
    "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
    "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
    "rate": 285,
-   "mid": 0.23,
-   "earned": 0.12,
+   "mid": 0.205,
+   "earned": 1.49,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.2,
-    "ask": 0.26,
+    "bid": 0.18,
+    "ask": 0.23,
     "n": 200
    }
   },
@@ -89,13 +89,13 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20261229",
    "rate": 133,
-   "mid": 0.75,
-   "earned": 0.04,
+   "mid": 0.76,
+   "earned": 1.11,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.71,
-    "ask": 0.79,
+    "bid": 0.72,
+    "ask": 0.8,
     "n": 100
    }
   },
@@ -103,36 +103,28 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-us-netflix-movie-this-week-20261229",
    "rate": 84,
-   "mid": 0.33,
-   "earned": 0.05,
+   "mid": 0.16,
+   "earned": 0.09,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": {
-    "bid": 0.29,
-    "ask": 0.37,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will Trump veto the chip export bill?",
    "slug": "will-trump-veto-the-chip-export-bill",
    "rate": 100,
-   "mid": 0.695,
-   "earned": 0.04,
+   "mid": 0.76,
+   "earned": 0.29,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": {
-    "bid": 0.66,
-    "ask": 0.73,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will \"Dr. Seuss' The Grinch\" be the top US Netflix movie this week?",
    "slug": "will-dr-seuss-the-grinch-be-the-top-us-netflix-movie-this-week-20261229",
    "rate": 101,
    "mid": 0.6,
-   "earned": 0.02,
+   "earned": 0.42,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -146,7 +138,7 @@
    "slug": "fy2027-ndaa-becomes-law-by-january-31-2027",
    "rate": 50,
    "mid": 0.2,
-   "earned": 0.02,
+   "earned": 0.17,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -159,13 +151,13 @@
    "q": "Will \"Probably Stolen - Cyberpunk Shopkeeper Sim\" win This Is My Job Now at the 2026 Steam",
    "slug": "will-probably-stolen-cyberpunk-shopkeeper-sim-win-this-is-my-job-now-steam-awards-20270102",
    "rate": 39,
-   "mid": 0.361,
-   "earned": 0.02,
+   "mid": 0.365,
+   "earned": 0.21,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.328,
-    "ask": 0.394,
+    "bid": 0.332,
+    "ask": 0.398,
     "n": 100
    }
   },
@@ -173,43 +165,31 @@
    "q": "Will \"Dr. Seuss' The Grinch\" be the #2 global Netflix movie this week?",
    "slug": "will-dr-seuss-the-grinch-be-the-2-global-netflix-movie-this-week-20261229",
    "rate": 85,
-   "mid": 0.37,
-   "earned": 0.01,
+   "mid": 0.43,
+   "earned": 0.19,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": {
-    "bid": 0.33,
-    "ask": 0.41,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French president",
    "slug": "will-jean-luc-melenchon-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-val-de-marne",
    "rate": 90,
-   "mid": 0.685,
-   "earned": 0.02,
+   "mid": 0.66,
+   "earned": 0.95,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": {
-    "bid": 0.65,
-    "ask": 0.72,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Next Grok Model (4.8+) released by December 31, 2026?",
    "slug": "next-grok-model-4pt8-released-by-december-31-2026",
    "rate": 50,
-   "mid": 0.665,
-   "earned": 0.01,
+   "mid": 0.685,
+   "earned": 0.23,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": {
-    "bid": 0.63,
-    "ask": 0.7,
-    "n": 100
-   }
+   "quotes": null
   }
  ],
  "markout1h": {
@@ -361,6 +341,16 @@
    "why": "best ask 0.576 <= our bid",
    "mid": 0.564,
    "markout": -0.03
+  },
+  {
+   "ts": 1798063327.6092224,
+   "cid": "0x013044e954f5bcbdd47220e11664cd7f4d000000000000000000000000000000",
+   "q": "Cloudflare warning finding revealed as OpenAI's by March 31?",
+   "side": "NO",
+   "price": 0.31,
+   "n": 100,
+   "why": "best bid 0.69 >= our ask",
+   "mid": 0.735
   }
  ],
  "closed": [
@@ -402,6 +392,14 @@
    "q": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $3",
    "n": 100,
    "pnl": -13.8,
+   "how": "merged YES+NO"
+  },
+  {
+   "ts": 1798063327.6092286,
+   "cid": "0x013044e954f5bcbdd47220e11664cd7f4d000000000000000000000000000000",
+   "q": "Cloudflare warning finding revealed as OpenAI's by March 31?",
+   "n": 100,
+   "pnl": 16.0,
    "how": "merged YES+NO"
   }
  ],
