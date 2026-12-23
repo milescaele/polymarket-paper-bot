@@ -1,28 +1,28 @@
 {
- "generated": 1798054878.8782952,
+ "generated": 1798056727.6130908,
  "started": 1798025239.7721448,
- "days": 0.343,
- "rewards": 53.35,
+ "days": 0.364,
+ "rewards": 58.97,
  "realised": -60.6,
- "unrealised": 17.2,
- "total": 9.95,
+ "unrealised": 12.75,
+ "total": 11.12,
  "capital": 1600.0,
- "perDay": 29.0,
+ "perDay": 30.51,
  "fills": 14,
  "rewardsByDay": {
-  "2026-12-23": 53.35
+  "2026-12-23": 58.97
  },
  "markets": [
   {
    "q": "US x Iran effective ceasefire continues through January 31, 2027?",
    "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
    "rate": 100,
-   "mid": 0.39,
-   "earned": 0.42,
+   "mid": 0.395,
+   "earned": 0.43,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.36,
+    "bid": 0.37,
     "ask": null,
     "n": 100
    }
@@ -31,7 +31,7 @@
    "q": "Cloudflare warning finding revealed as OpenAI's by March 31?",
    "slug": "cloudflare-warning-finding-revealed-as-openais-by-march-31",
    "rate": 30,
-   "mid": 0.675,
+   "mid": 0.635,
    "earned": 1.37,
    "yesPos": 100,
    "noPos": 0,
@@ -41,7 +41,7 @@
    "q": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $3",
    "slug": "will-the-total-domestic-gross-for-the-hunger-games-sunrise-on-the-reaping-be-between-300m-and-320m-by-december-31",
    "rate": 54,
-   "mid": 0.535,
+   "mid": 0.532,
    "earned": 2.2,
    "yesPos": 0,
    "noPos": 0,
@@ -51,8 +51,8 @@
    "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
    "slug": "next-gemini-neon-4pt1-released-by-december-31-2026",
    "rate": 25,
-   "mid": 0.126,
-   "earned": 0.28,
+   "mid": 0.127,
+   "earned": 0.51,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -66,7 +66,7 @@
    "slug": "will-alex-pereira-fight-ciryl-gane-next",
    "rate": 44,
    "mid": 0.515,
-   "earned": 0.29,
+   "earned": 0.31,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -79,55 +79,43 @@
    "q": "Will \"Dr. Seuss' The Grinch\" be the #2 US Netflix movie this week?",
    "slug": "will-dr-seuss-the-grinch-be-the-2-us-netflix-movie-this-week-20261229",
    "rate": 56,
-   "mid": 0.31,
-   "earned": 0.02,
+   "mid": 0.46,
+   "earned": 0.04,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": {
-    "bid": 0.27,
-    "ask": 0.35,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
    "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
    "rate": 285,
-   "mid": 0.235,
-   "earned": 0.03,
+   "mid": 0.225,
+   "earned": 3.26,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": {
-    "bid": 0.21,
-    "ask": 0.26,
-    "n": 200
-   }
+   "quotes": null
   },
   {
    "q": "Will India\u2019s Unemployment Rate decrease in December?",
    "slug": "will-indias-unemployment-rate-decrease-in-december",
    "rate": 62,
-   "mid": 0.287,
-   "earned": 0.01,
+   "mid": 0.293,
+   "earned": 0.28,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": {
-    "bid": 0.264,
-    "ask": 0.31,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French president",
    "slug": "will-jean-luc-melenchon-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-val-de-marne",
    "rate": 61,
-   "mid": 0.695,
-   "earned": 0.01,
+   "mid": 0.715,
+   "earned": 0.13,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.66,
-    "ask": 0.73,
+    "bid": 0.68,
+    "ask": 0.75,
     "n": 100
    }
   },
@@ -135,13 +123,13 @@
    "q": "Will the US federal government take a stake in NVIDIA Corporation by December 31, 2027?",
    "slug": "will-the-us-federal-government-take-a-stake-in-nvidia-corporation-by-december-31-2027",
    "rate": 50,
-   "mid": 0.24,
-   "earned": 0.01,
+   "mid": 0.225,
+   "earned": 0.14,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.2,
-    "ask": 0.28,
+    "bid": 0.19,
+    "ask": 0.26,
     "n": 100
    }
   },
@@ -149,13 +137,13 @@
    "q": "Cuba leader Miguel Diaz-Canel in US custody by March 31, 2027?",
    "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-march-31-2027",
    "rate": 300,
-   "mid": 0.245,
-   "earned": 0.01,
+   "mid": 0.235,
+   "earned": 0.18,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.22,
-    "ask": 0.27,
+    "bid": 0.21,
+    "ask": 0.26,
     "n": 100
    }
   },
@@ -163,12 +151,12 @@
    "q": "Bitcoin quantum-resistant upgrade activated by December 31, 2027?",
    "slug": "bitcoin-quantum-resistant-upgrade-activated-by-december-31-2027",
    "rate": 25,
-   "mid": 0.585,
-   "earned": 0.01,
+   "mid": 0.58,
+   "earned": 0.15,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.56,
+    "bid": 0.55,
     "ask": 0.61,
     "n": 100
    }
@@ -177,13 +165,13 @@
    "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
    "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt7-and-2pt9",
    "rate": 124,
-   "mid": 0.624,
-   "earned": 0.01,
+   "mid": 0.622,
+   "earned": 0.85,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.601,
-    "ask": 0.647,
+    "bid": 0.599,
+    "ask": 0.645,
     "n": 100
    }
   },
@@ -191,22 +179,18 @@
    "q": "Will David Lisnard win the most votes in the first round of the 2027 French presidential e",
    "slug": "will-david-lisnard-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-aveyron",
    "rate": 28,
-   "mid": 0.155,
-   "earned": 0.01,
+   "mid": 0.195,
+   "earned": 0.09,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": {
-    "bid": 0.12,
-    "ask": 0.19,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will India\u2019s Unemployment Rate increase in December?",
    "slug": "will-indias-unemployment-rate-increase-in-december",
    "rate": 110,
    "mid": 0.515,
-   "earned": 0.01,
+   "earned": 0.35,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
