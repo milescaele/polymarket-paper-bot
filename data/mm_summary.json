@@ -1,85 +1,29 @@
 {
- "generated": 1798030760.0507257,
+ "generated": 1798032569.2821102,
  "started": 1798025239.7721448,
- "days": 0.064,
- "rewards": 14.48,
+ "days": 0.085,
+ "rewards": 18.21,
  "realised": 0.0,
- "unrealised": -2.5,
- "total": 11.98,
- "capital": 1600.0,
- "perDay": 187.57,
- "fills": 4,
+ "unrealised": -4.5,
+ "total": 13.71,
+ "capital": 1700.0,
+ "perDay": 161.65,
+ "fills": 5,
  "rewardsByDay": {
-  "2026-12-23": 14.48
+  "2026-12-23": 18.21
  },
  "markets": [
   {
    "q": "US x Iran effective ceasefire continues through January 31, 2027?",
    "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
    "rate": 100,
-   "mid": 0.405,
-   "earned": 0.33,
+   "mid": 0.39,
+   "earned": 0.35,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.38,
+    "bid": 0.36,
     "ask": null,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential e",
-   "slug": "will-marine-le-pen-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-mayenne",
-   "rate": 68,
-   "mid": 0.61,
-   "earned": 0.73,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.57,
-    "ask": 0.65,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-   "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
-   "rate": 285,
-   "mid": 0.532,
-   "earned": 0.66,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.51,
-    "ask": 0.555,
-    "n": 100
-   }
-  },
-  {
-   "q": "Another Frontier Math Problem Solved by December 31, 2026?",
-   "slug": "another-frontier-math-problem-solved-by-december-31-2026-20261219",
-   "rate": 30,
-   "mid": 0.29,
-   "earned": 0.47,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.25,
-    "ask": 0.33,
-    "n": 100
-   }
-  },
-  {
-   "q": "US x Iran effective ceasefire continues through December 31, 2026?",
-   "slug": "us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
-   "rate": 250,
-   "mid": 0.75,
-   "earned": 0.16,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.72,
-    "ask": 0.78,
     "n": 100
    }
   },
@@ -87,8 +31,8 @@
    "q": "Cloudflare warning finding revealed as OpenAI's by March 31?",
    "slug": "cloudflare-warning-finding-revealed-as-openais-by-march-31",
    "rate": 30,
-   "mid": 0.51,
-   "earned": 0.23,
+   "mid": 0.515,
+   "earned": 0.61,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -98,128 +42,184 @@
    }
   },
   {
-   "q": "Will Jensen Huang say \"Agent\" or \"Agentic\" 8+ times during his CES 2027 keynote?",
-   "slug": "will-jensen-huang-say-agent-or-agentic-8-times-during-his-ces-2027-keynote",
-   "rate": 50,
-   "mid": 0.59,
-   "earned": 0.16,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.55,
-    "ask": 0.63,
-    "n": 100
-   }
-  },
-  {
    "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
    "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
    "rate": 285,
-   "mid": 0.355,
-   "earned": 0.51,
-   "yesPos": 0,
+   "mid": 0.31,
+   "earned": 0.8,
+   "yesPos": 200,
    "noPos": 0,
    "quotes": {
-    "bid": 0.33,
-    "ask": 0.38,
+    "bid": null,
+    "ask": 0.34,
     "n": 200
    }
   },
   {
-   "q": "Will the Bank of Canada make no change to the target for the overnight rate at the March i",
-   "slug": "will-the-bank-of-canada-make-no-change-to-the-target-for-the-overnight-rate-at-the-march-2027-interest-rate-announcement",
-   "rate": 107,
-   "mid": 0.715,
-   "earned": 0.53,
+   "q": "Will the median home value in the US be less than $403,000 on December 31?",
+   "slug": "will-the-median-home-value-in-the-us-be-less-than-403000-on-december-31-2026",
+   "rate": 102,
+   "mid": 0.734,
+   "earned": 0.04,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.69,
-    "ask": 0.74,
+    "bid": 0.711,
+    "ask": 0.757,
     "n": 100
    }
   },
   {
-   "q": "Will the Houthis successfully target shipping by January 31, 2027?",
-   "slug": "will-the-houthis-successfully-target-shipping-by-january-31-2027",
+   "q": "Will the median home value in the US be between $403,000 and $407,000 on December 31?",
+   "slug": "will-the-median-home-value-in-the-us-be-between-403000-and-407000-on-december-31-2026",
+   "rate": 98,
+   "mid": 0.265,
+   "earned": 0.04,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.24,
+    "ask": 0.29,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will fewer than 4 justices vote to remove Jo Hee-de?",
+   "slug": "will-fewer-than-4-justices-vote-to-remove-jo-hee-de",
+   "rate": 55,
+   "mid": 0.62,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.58,
+    "ask": 0.66,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will NVIDIA close above its Jensen-return close by February 26, 2027?",
+   "slug": "will-nvidia-close-above-its-jensen-return-close-by-february-26",
    "rate": 50,
-   "mid": 0.755,
-   "earned": 0.18,
+   "mid": 0.31,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.72,
-    "ask": 0.79,
+    "bid": 0.28,
+    "ask": 0.34,
     "n": 100
    }
   },
   {
-   "q": "Will US births in 2026 be between 3.56 million and 3.59 million?",
-   "slug": "will-us-births-in-2026-be-between-3pt56-million-and-3pt59-million",
-   "rate": 33,
-   "mid": 0.57,
-   "earned": 0.11,
+   "q": "Will the U.K.\u2019s September 2026\u2013November 2026 unemployment rate be 4.7%?",
+   "slug": "will-the-uks-september-2026november-2026-unemployment-rate-be-4pt7",
+   "rate": 60,
+   "mid": 0.285,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.54,
-    "ask": 0.6,
+    "bid": 0.26,
+    "ask": 0.31,
     "n": 100
    }
   },
   {
-   "q": "Will Waymo launch in New Orleans, LA by December 31, 2027?",
-   "slug": "will-waymo-launch-in-new-orleans-la-by-december-31-2027",
+   "q": "Will Japan Q4 GDP growth (annualized) be between 1.6% and 2.4%?",
+   "slug": "will-japan-q4-gdp-growth-annualized-be-between-1pt6-and-2pt4",
+   "rate": 63,
+   "mid": 0.249,
+   "earned": 0.02,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.227,
+    "ask": 0.272,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
+   "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
+   "rate": 285,
+   "mid": 0.536,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.513,
+    "ask": 0.558,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential e",
+   "slug": "will-marine-le-pen-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-maine-et-loire",
+   "rate": 59,
+   "mid": 0.505,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.47,
+    "ask": 0.54,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will Trump not sign the chip export bill by January 8?",
+   "slug": "will-trump-not-sign-the-chip-export-bill-by-january-8",
+   "rate": 63,
+   "mid": 0.705,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.68,
+    "ask": 0.73,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will Waymo launch in Pittsburgh, PA by December 31, 2027?",
+   "slug": "will-waymo-launch-in-pittsburgh-pa-by-december-31-2027",
    "rate": 30,
-   "mid": 0.37,
-   "earned": 0.18,
+   "mid": 0.495,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.33,
-    "ask": 0.41,
+    "bid": 0.46,
+    "ask": 0.53,
     "n": 100
    }
   },
   {
-   "q": "Will Artemis III launch by December 31, 2027?",
-   "slug": "will-artemis-iii-launch-by-december-31-2027",
+   "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+   "slug": "b300-average-rental-price-in-december-2026-above-10pt50",
+   "rate": 285,
+   "mid": 0.48,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.45,
+    "ask": 0.51,
+    "n": 200
+   }
+  },
+  {
+   "q": "Will NVIDIA close above its Jensen-return close by January 29, 2027?",
+   "slug": "will-nvidia-close-above-its-jensen-return-close-by-january-29",
    "rate": 50,
-   "mid": 0.44,
-   "earned": 0.13,
+   "mid": 0.235,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.41,
-    "ask": 0.47,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will OpenAI\u2019s valuation be between $850B and $1.00T at the end of December 2026?",
-   "slug": "will-openais-valuation-be-between-850b-and-1pt00t-at-the-end-of-december-2026",
-   "rate": 53,
-   "mid": 0.528,
-   "earned": 0.24,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.495,
-    "ask": 0.561,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will Anthropic (ANT) hit (LOW) $60 before 2028?",
-   "slug": "will-anthropic-ant-hit-low-60-before-2028",
-   "rate": 50,
-   "mid": 0.39,
-   "earned": 0.13,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.35,
-    "ask": 0.43,
+    "bid": 0.21,
+    "ask": 0.26,
     "n": 100
    }
   }
@@ -260,6 +260,15 @@
    "price": 0.53,
    "n": 100,
    "why": "best ask 0.52 <= our bid"
+  },
+  {
+   "ts": 1798031000.0580146,
+   "cid": "0x5c275b48d0530e1543d893a10ba14f8d9d1f07fe791f018e1b5fc7c49734f339",
+   "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+   "side": "YES",
+   "price": 0.33,
+   "n": 200,
+   "why": "best ask 0.32 <= our bid"
   }
  ],
  "closed": [
