@@ -13,6 +13,8 @@ G, C = 'https://gamma-api.polymarket.com', 'https://clob.polymarket.com'
 S = requests.Session(); S.headers['User-Agent'] = 'paper-research-bot'
 FEE = 0.07          # Polymarket crypto taker fee rate: fee = shares * 0.07 * p * (1 - p); makers pay none
 STAKE = 10.0        # paper dollars per trade
+ACTIVE = {'late_fav'}   # only the strategy that made money in the first run (Dec 22-23); the others are switched off
+RESET_AT = 1798020600   # 2026-12-23 10:10 UTC: profit/loss restarted from here; earlier trades are kept in data/archive_trades.json
 START = time.time()
 lock = threading.RLock()
 state = dict(errors=0, last_error='', loops=0, last_snap=None)
@@ -176,6 +178,7 @@ class Book:
 books_live = {}
 def make_books(tuned):
     for n, d in DEFAULTS.items():
+        if n not in ACTIVE: continue
         if n == 'tp5_1usd': books_live[(n, 'rule')] = Book(n, 'rule', d); continue
         books_live[(n, 'default')] = Book(n, 'default', d)
         books_live[(n, 'tuned')] = Book(n, 'tuned', tuned.get(n, d))
@@ -186,10 +189,13 @@ def load_state():
     except Exception: trades = []
     try: tune_log = json.load(open(f'{DATA}/tune_log.json'))
     except Exception: tune_log = []
+    old = [t for t in trades if t['ts'] < RESET_AT]
+    if old:                                   # one-off reset: move the earlier record to the archive
+        try: arch = json.load(open(f'{DATA}/archive_trades.json'))
+        except Exception: arch = []
+        json.dump(arch + old, open(f'{DATA}/archive_trades.json', 'w')); trades = [t for t in trades if t['ts'] >= RESET_AT]; save_trades()
     tuned = tune_log[-1]['params'] if tune_log else {}
     make_books(tuned)
-    b = books_live[('tp5_1usd', 'rule')]; b.realised = sum(t['pnl'] for t in trades if t['strat'] == 'tp5_1usd' and t['pnl'] is not None)
-    b.halted = b.realised <= b.P['stop']
 def save_trades():
     json.dump(trades, open(f'{DATA}/trades.json.tmp', 'w')); os.replace(f'{DATA}/trades.json.tmp', f'{DATA}/trades.json')
 
@@ -241,7 +247,7 @@ def settle():
                     win = (t['side'] == 'Up') == (o == 1); t['outcome'] = 'Up' if o == 1 else 'Down'
                     t['pnl'] = round(t['shares'] * (1 if win else 0) - t.get('stake', STAKE) - t['fee'], 4)
                     b = books_live.get((t['strat'], t['variant']))
-                    if b and b.name == 'tp5_1usd': b.pos.pop(t0, None); b.realised += t['pnl']
+                    if b and b.name == 'tp5_1usd': b.pos.pop(t0, None); b.realised += t['pnl']   # (rule switched off)
             save_trades()
 
 # ---------------- auto-tuning (walk-forward on recorded snapshots) ----------------
@@ -300,6 +306,7 @@ def tune():
     fit, val = D[D.t0 < cut], D[D.t0 >= cut]
     score = lambda n, pnl, st: pnl / (st + 20 * STAKE)          # shrinks small samples toward zero
     for name, grid in GRID.items():
+        if name not in ACTIVE: continue
         scored = []
         for P in [DEFAULTS[name]] + combos(grid, 40):
             P = {**DEFAULTS[name], **P}; n, pnl, st = replay(fit, name, P)
@@ -354,8 +361,8 @@ def summarise(ts_from=0):
 def summary():
     with lock:
         params = {f'{k[0]}|{k[1]}': b.P for k, b in books_live.items()}
-        rb = books_live[('tp5_1usd', 'rule')]; rule = dict(realised=round(rb.realised, 2), halted=rb.halted, open=len(rb.pos))
-    return dict(generated=time.time(), stake=STAKE, all=summarise(0), last24h=summarise(time.time() - 86400), params=params, rule=rule,
+        rule = None
+    return dict(generated=time.time(), stake=STAKE, resetAt=RESET_AT, active=sorted(ACTIVE), all=summarise(0), last24h=summarise(time.time() - 86400), params=params, rule=rule,
                 tunes=[dict(ts=e['ts'], markets=e['markets'], report=e['report']) for e in tune_log[-20:]],
                 health=dict(run_started=START, loops=state['loops'], errors=state['errors'], last_error=state['last_error']))
 
