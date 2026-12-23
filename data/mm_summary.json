@@ -1,16 +1,16 @@
 {
- "generated": 1798041740.0771632,
+ "generated": 1798043551.9620984,
  "started": 1798025239.7721448,
- "days": 0.191,
- "rewards": 42.29,
- "realised": -20.0,
- "unrealised": -19.8,
- "total": 2.49,
- "capital": 1700.0,
- "perDay": 13.06,
- "fills": 10,
+ "days": 0.212,
+ "rewards": 45.9,
+ "realised": -20.8,
+ "unrealised": -28.45,
+ "total": -3.35,
+ "capital": 1600.0,
+ "perDay": -15.79,
+ "fills": 11,
  "rewardsByDay": {
-  "2026-12-23": 42.29
+  "2026-12-23": 45.9
  },
  "markets": [
   {
@@ -18,7 +18,7 @@
    "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
    "rate": 100,
    "mid": 0.39,
-   "earned": 0.4,
+   "earned": 0.41,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -31,13 +31,13 @@
    "q": "Cloudflare warning finding revealed as OpenAI's by March 31?",
    "slug": "cloudflare-warning-finding-revealed-as-openais-by-march-31",
    "rate": 30,
-   "mid": 0.65,
+   "mid": 0.64,
    "earned": 1.31,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.75,
+    "ask": 0.73,
     "n": 100
    }
   },
@@ -45,27 +45,13 @@
    "q": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $3",
    "slug": "will-the-total-domestic-gross-for-the-hunger-games-sunrise-on-the-reaping-be-between-300m-and-320m-by-december-31",
    "rate": 54,
-   "mid": 0.418,
-   "earned": 1.53,
+   "mid": 0.363,
+   "earned": 1.85,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.451,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-   "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
-   "rate": 285,
-   "mid": 0.672,
-   "earned": 2.19,
-   "yesPos": 0,
-   "noPos": 100,
-   "quotes": {
-    "bid": 0.65,
-    "ask": null,
+    "ask": 0.4,
     "n": 100
    }
   },
@@ -73,153 +59,167 @@
    "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
    "slug": "b300-average-rental-price-in-december-2026-above-10pt50",
    "rate": 285,
-   "mid": 0.415,
-   "earned": 1.87,
+   "mid": 0.375,
+   "earned": 2.25,
    "yesPos": 200,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.44,
+    "ask": 0.4,
     "n": 200
-   }
-  },
-  {
-   "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
-   "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
-   "rate": 285,
-   "mid": 0.125,
-   "earned": 0.68,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.1,
-    "ask": 0.15,
-    "n": 200
-   }
-  },
-  {
-   "q": "Cuba leader Miguel Diaz-Canel in US custody by June 30, 2027?",
-   "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-june-30-2027",
-   "rate": 200,
-   "mid": 0.26,
-   "earned": 0.29,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.23,
-    "ask": 0.29,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
-   "slug": "will-anthropics-valuation-hit-high-2pt25t-by-december-31",
-   "rate": 100,
-   "mid": 0.232,
-   "earned": 0.16,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.199,
-    "ask": 0.265,
-    "n": 100
    }
   },
   {
    "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
    "slug": "next-gemini-neon-4pt1-released-by-december-31-2026",
    "rate": 25,
-   "mid": 0.097,
-   "earned": 0.07,
+   "mid": 0.111,
+   "earned": 0.08,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.13,
+    "ask": 0.15,
     "n": 100
    }
   },
   {
-   "q": "Will Viper's Worlds 2026 skin be Ezreal?",
-   "slug": "will-vipers-worlds-2026-skin-be-ezreal",
-   "rate": 24,
-   "mid": 0.735,
-   "earned": 0.29,
+   "q": "Will Trump veto the chip export bill?",
+   "slug": "will-trump-veto-the-chip-export-bill",
+   "rate": 100,
+   "mid": 0.66,
+   "earned": 0.06,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.71,
-    "ask": 0.76,
+    "bid": 0.62,
+    "ask": 0.7,
     "n": 100
    }
   },
   {
-   "q": "Will Waymo launch in Seattle, WA by December 31, 2027?",
-   "slug": "will-waymo-launch-in-seattle-wa-by-december-31-2027",
-   "rate": 30,
-   "mid": 0.17,
-   "earned": 0.32,
+   "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
+   "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
+   "rate": 285,
+   "mid": 0.595,
+   "earned": 0.02,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.13,
-    "ask": 0.21,
+    "bid": 0.572,
+    "ask": 0.618,
     "n": 100
    }
   },
   {
-   "q": "Will the Ornn H100 Index be between $2.75 and $3.00 on December 31, 2026?",
-   "slug": "will-the-ornn-h100-index-be-between-2pt75-and-3pt00-on-december-31-2026",
-   "rate": 65,
-   "mid": 0.33,
-   "earned": 0.07,
+   "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French president",
+   "slug": "will-jean-luc-melenchon-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-hauts-de-seine",
+   "rate": 41,
+   "mid": 0.26,
+   "earned": 0.02,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.29,
-    "ask": 0.37,
+    "bid": 0.227,
+    "ask": 0.293,
     "n": 100
    }
   },
   {
-   "q": "US x Iran effective ceasefire continues through December 31, 2026?",
-   "slug": "us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
-   "rate": 250,
-   "mid": 0.735,
-   "earned": 0.15,
+   "q": "Will Alex Pereira fight Ciryl Gane next?",
+   "slug": "will-alex-pereira-fight-ciryl-gane-next",
+   "rate": 44,
+   "mid": 0.555,
+   "earned": 0.02,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.71,
-    "ask": 0.76,
+    "bid": 0.53,
+    "ask": 0.58,
     "n": 100
    }
   },
   {
-   "q": "Will the Houthis successfully target shipping by January 31, 2027?",
-   "slug": "will-the-houthis-successfully-target-shipping-by-january-31-2027",
+   "q": "Cho Jung-tai announced resignation or removal by June 30, 2027?",
+   "slug": "cho-jung-tai-announced-resignation-or-removal-by-june-30-2027",
    "rate": 50,
-   "mid": 0.75,
-   "earned": 0.14,
+   "mid": 0.71,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.71,
-    "ask": 0.79,
+    "bid": 0.68,
+    "ask": 0.74,
     "n": 100
    }
   },
   {
-   "q": "Will ISM Manufacturing PMI be between 55.0 and 55.9 in December?",
-   "slug": "will-ism-manufacturing-pmi-be-between-55pt0-and-55pt9-in-december",
-   "rate": 51,
-   "mid": 0.15,
-   "earned": 0.2,
+   "q": "Will the median home value in Miami be between $830,000 and $851,000 on December 31?",
+   "slug": "will-the-median-home-value-in-miami-be-between-830000-and-851000-on-december-31-2026",
+   "rate": 104,
+   "mid": 0.568,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.04,
-    "ask": 0.26,
+    "bid": 0.545,
+    "ask": 0.591,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will \"Godzilla x Kong: Supernova\" Opening Weekend Box Office be between 50m and 60m?",
+   "slug": "will-godzilla-x-kong-supernova-opening-weekend-box-office-be-between-50m-and-60m",
+   "rate": 86,
+   "mid": 0.345,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.31,
+    "ask": 0.38,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will the median home value in Miami be between $851,000 and $870,000 on December 31?",
+   "slug": "will-the-median-home-value-in-miami-be-between-851000-and-870000-on-december-31-2026",
+   "rate": 96,
+   "mid": 0.397,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.374,
+    "ask": 0.42,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will there be no next GPT Sol model (6.3+) release by December 31, 2026?",
+   "slug": "will-there-be-no-next-gpt-sol-model-6pt3-release-by-december-31-2026",
+   "rate": 52,
+   "mid": 0.705,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.67,
+    "ask": 0.74,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will the 7-day average ship traffic through the Suez Canal be 46+ on January 31?",
+   "slug": "will-the-7-day-average-ship-traffic-through-the-suez-canal-be-46-on-january-31",
+   "rate": 40,
+   "mid": 0.21,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.17,
+    "ask": 0.25,
     "n": 100
    }
   }
@@ -314,6 +314,15 @@
    "price": 0.094,
    "n": 100,
    "why": "best ask 0.094 <= our bid"
+  },
+  {
+   "ts": 1798041980.116069,
+   "cid": "0xca11df505aed6755468d30e5277e4d8e3a20d53b17b75a400a7c470e0815c06a",
+   "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
+   "side": "YES",
+   "price": 0.636,
+   "n": 100,
+   "why": "best ask 0.617 <= our bid"
   }
  ],
  "closed": [
@@ -331,6 +340,14 @@
    "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
    "n": 200,
    "pnl": -20.0,
+   "how": "merged YES+NO"
+  },
+  {
+   "ts": 1798041980.1160738,
+   "cid": "0xca11df505aed6755468d30e5277e4d8e3a20d53b17b75a400a7c470e0815c06a",
+   "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
+   "n": 100,
+   "pnl": -0.8,
    "how": "merged YES+NO"
   }
  ],
