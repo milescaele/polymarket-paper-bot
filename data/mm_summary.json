@@ -1,28 +1,28 @@
 {
- "generated": 1798028908.573463,
+ "generated": 1798030760.0507257,
  "started": 1798025239.7721448,
- "days": 0.042,
- "rewards": 10.16,
- "realised": 0,
- "unrealised": 0.0,
- "total": 10.16,
+ "days": 0.064,
+ "rewards": 14.48,
+ "realised": 0.0,
+ "unrealised": -2.5,
+ "total": 11.98,
  "capital": 1600.0,
- "perDay": 239.32,
- "fills": 1,
+ "perDay": 187.57,
+ "fills": 4,
  "rewardsByDay": {
-  "2026-12-23": 10.16
+  "2026-12-23": 14.48
  },
  "markets": [
   {
    "q": "US x Iran effective ceasefire continues through January 31, 2027?",
    "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
    "rate": 100,
-   "mid": 0.4,
-   "earned": 0.29,
+   "mid": 0.405,
+   "earned": 0.33,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.37,
+    "bid": 0.38,
     "ask": null,
     "n": 100
    }
@@ -32,7 +32,7 @@
    "slug": "will-marine-le-pen-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-mayenne",
    "rate": 68,
    "mid": 0.61,
-   "earned": 0.03,
+   "earned": 0.73,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -45,13 +45,13 @@
    "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
    "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
    "rate": 285,
-   "mid": 0.533,
-   "earned": 0.02,
+   "mid": 0.532,
+   "earned": 0.66,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
     "bid": 0.51,
-    "ask": 0.556,
+    "ask": 0.555,
     "n": 100
    }
   },
@@ -59,13 +59,13 @@
    "q": "Another Frontier Math Problem Solved by December 31, 2026?",
    "slug": "another-frontier-math-problem-solved-by-december-31-2026-20261219",
    "rate": 30,
-   "mid": 0.27,
-   "earned": 0.01,
+   "mid": 0.29,
+   "earned": 0.47,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.23,
-    "ask": 0.31,
+    "bid": 0.25,
+    "ask": 0.33,
     "n": 100
    }
   },
@@ -73,13 +73,13 @@
    "q": "US x Iran effective ceasefire continues through December 31, 2026?",
    "slug": "us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
    "rate": 250,
-   "mid": 0.74,
-   "earned": 0.01,
+   "mid": 0.75,
+   "earned": 0.16,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.71,
-    "ask": 0.77,
+    "bid": 0.72,
+    "ask": 0.78,
     "n": 100
    }
   },
@@ -87,13 +87,13 @@
    "q": "Cloudflare warning finding revealed as OpenAI's by March 31?",
    "slug": "cloudflare-warning-finding-revealed-as-openais-by-march-31",
    "rate": 30,
-   "mid": 0.56,
-   "earned": 0.01,
-   "yesPos": 0,
+   "mid": 0.51,
+   "earned": 0.23,
+   "yesPos": 100,
    "noPos": 0,
    "quotes": {
-    "bid": 0.53,
-    "ask": 0.59,
+    "bid": null,
+    "ask": 0.54,
     "n": 100
    }
   },
@@ -102,7 +102,7 @@
    "slug": "will-jensen-huang-say-agent-or-agentic-8-times-during-his-ces-2027-keynote",
    "rate": 50,
    "mid": 0.59,
-   "earned": 0.01,
+   "earned": 0.16,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -116,7 +116,7 @@
    "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
    "rate": 285,
    "mid": 0.355,
-   "earned": 0.02,
+   "earned": 0.51,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -129,13 +129,13 @@
    "q": "Will the Bank of Canada make no change to the target for the overnight rate at the March i",
    "slug": "will-the-bank-of-canada-make-no-change-to-the-target-for-the-overnight-rate-at-the-march-2027-interest-rate-announcement",
    "rate": 107,
-   "mid": 0.725,
-   "earned": 0.01,
+   "mid": 0.715,
+   "earned": 0.53,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.7,
-    "ask": 0.75,
+    "bid": 0.69,
+    "ask": 0.74,
     "n": 100
    }
   },
@@ -144,7 +144,7 @@
    "slug": "will-the-houthis-successfully-target-shipping-by-january-31-2027",
    "rate": 50,
    "mid": 0.755,
-   "earned": 0.01,
+   "earned": 0.18,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -158,7 +158,7 @@
    "slug": "will-us-births-in-2026-be-between-3pt56-million-and-3pt59-million",
    "rate": 33,
    "mid": 0.57,
-   "earned": 0.0,
+   "earned": 0.11,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -172,7 +172,7 @@
    "slug": "will-waymo-launch-in-new-orleans-la-by-december-31-2027",
    "rate": 30,
    "mid": 0.37,
-   "earned": 0.01,
+   "earned": 0.18,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -185,13 +185,13 @@
    "q": "Will Artemis III launch by December 31, 2027?",
    "slug": "will-artemis-iii-launch-by-december-31-2027",
    "rate": 50,
-   "mid": 0.435,
-   "earned": 0.01,
+   "mid": 0.44,
+   "earned": 0.13,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
     "bid": 0.41,
-    "ask": 0.46,
+    "ask": 0.47,
     "n": 100
    }
   },
@@ -200,7 +200,7 @@
    "slug": "will-openais-valuation-be-between-850b-and-1pt00t-at-the-end-of-december-2026",
    "rate": 53,
    "mid": 0.528,
-   "earned": 0.01,
+   "earned": 0.24,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -213,12 +213,12 @@
    "q": "Will Anthropic (ANT) hit (LOW) $60 before 2028?",
    "slug": "will-anthropic-ant-hit-low-60-before-2028",
    "rate": 50,
-   "mid": 0.395,
-   "earned": 0.01,
+   "mid": 0.39,
+   "earned": 0.13,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.36,
+    "bid": 0.35,
     "ask": 0.43,
     "n": 100
    }
@@ -233,9 +233,45 @@
    "price": 0.6,
    "n": 100,
    "why": "best bid 0.41 >= our ask"
+  },
+  {
+   "ts": 1798029080.0374968,
+   "cid": "0x11c6fda647c3f176b5778d59f61a0d244b69ece6f7d00291e79e8f1982518d17",
+   "q": "Will the Bank of Canada make no change to the target for the overnight rate at the March i",
+   "side": "YES",
+   "price": 0.7,
+   "n": 100,
+   "why": "best ask 0.7 <= our bid"
+  },
+  {
+   "ts": 1798029140.0621727,
+   "cid": "0x11c6fda647c3f176b5778d59f61a0d244b69ece6f7d00291e79e8f1982518d17",
+   "q": "Will the Bank of Canada make no change to the target for the overnight rate at the March i",
+   "side": "NO",
+   "price": 0.3,
+   "n": 100,
+   "why": "best bid 0.71 >= our ask"
+  },
+  {
+   "ts": 1798030760.049585,
+   "cid": "0x013044e954f5bcbdd47220e11664cd7f4d000000000000000000000000000000",
+   "q": "Cloudflare warning finding revealed as OpenAI's by March 31?",
+   "side": "YES",
+   "price": 0.53,
+   "n": 100,
+   "why": "best ask 0.52 <= our bid"
   }
  ],
- "closed": [],
+ "closed": [
+  {
+   "ts": 1798029140.062179,
+   "cid": "0x11c6fda647c3f176b5778d59f61a0d244b69ece6f7d00291e79e8f1982518d17",
+   "q": "Will the Bank of Canada make no change to the target for the overnight rate at the March i",
+   "n": 100,
+   "pnl": 0.0,
+   "how": "merged YES+NO"
+  }
+ ],
  "cfg": {
   "markets": 15,
   "clip": 100,
