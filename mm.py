@@ -82,7 +82,7 @@ def select():
 def fill(m, side, px, n, why):
     if side == 'YES': m['yesPos'] += n; m['yesCost'] += px * n
     else: m['noPos'] += n; m['noCost'] += px * n
-    st['fills'].append(dict(ts=now(), cid=m['cid'], q=m['q'][:90], side=side, price=round(px, 4), n=n, why=why))
+    st['fills'].append(dict(ts=now(), cid=m['cid'], q=m['q'][:90], side=side, price=round(px, 4), n=n, why=why, mid=round(m.get('mid', 0), 4)))
     pair = min(m['yesPos'], m['noPos'])        # merge YES+NO pairs into $1
     if pair > 0:
         ay, an = m['yesCost'] / m['yesPos'], m['noCost'] / m['noPos']
@@ -100,7 +100,17 @@ def step():
         if q:                                  # fills against last minute's quotes: the book traded through our price
             if q.get('bid') is not None and ba <= q['bid']: fill(m, 'YES', q['bid'], q['n'], f'best ask {ba} <= our bid')
             if q.get('ask') is not None and bb >= q['ask']: fill(m, 'NO', 1 - q['ask'], q['n'], f'best bid {bb} >= our ask')
-        if m['end'] - t < cfg['stopDays'] * 86400: m['quotes'] = None; continue
+        # markout: how the midpoint moved against each fill one hour later (adverse selection, per the Glosten-Milgrom idea)
+        for f in st['fills']:
+            if f['cid'] == m['cid'] and f.get('markout') is None and t - f['ts'] >= 3600:
+                f['markout'] = round((mid - f['price']) if f['side'] == 'YES' else ((1 - mid) - f['price']), 4)
+        hist = m.setdefault('mids', []); hist.append([t, mid]); m['mids'] = hist[-15:]
+        old = [x for x in m['mids'] if t - x[0] >= 280]
+        moved = abs(mid - old[-1][1]) if old else 0
+        # stay out when the market looks informed: the midpoint jumped 2c+ in ~5 minutes or the spread blew past the reward band
+        if moved >= 0.02 or (ba - bb) * 100 > m['v']:
+            m['pauseUntil'] = t + 900; st['log'].append(dict(ts=t, text=f"paused {m['q'][:50]}: mid moved {moved*100:.1f}c, spread {(ba-bb)*100:.1f}c"))
+        if m['end'] - t < cfg['stopDays'] * 86400 or m.get('pauseUntil', 0) > t: m['quotes'] = None; continue
         v, n = m['v'], m['n']; d = cfg['dfrac'] * v / 100
         bid = math.floor((mid - d) / tick) * tick; ask = math.ceil((mid + d) / tick) * tick
         bid = min(bid, bb); ask = max(ask, ba)                  # never better than the best prices
@@ -138,6 +148,8 @@ def summary():
                 rewardsByDay={k: round(v, 2) for k, v in sorted(st['rewards'].items())},
                 markets=[dict(q=m['q'][:90], slug=m['slug'], rate=m['rate'], mid=round(m.get('mid', 0), 3), earned=round(m.get('earned', 0), 2), yesPos=m['yesPos'], noPos=m['noPos'],
                               quotes=m.get('quotes')) for m in st['markets'].values()],
+                markout1h=dict(n=len([f for f in st['fills'] if f.get('markout') is not None]),
+                               avg=round(sum(f['markout'] for f in st['fills'] if f.get('markout') is not None) / max(1, len([f for f in st['fills'] if f.get('markout') is not None])), 4)),
                 recentFills=st['fills'][-30:], closed=st['closed'][-30:], cfg=cfg)
 
 def save():
