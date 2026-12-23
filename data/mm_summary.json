@@ -1,16 +1,16 @@
 {
- "generated": 1798045639.8114326,
+ "generated": 1798054878.8782952,
  "started": 1798025239.7721448,
- "days": 0.236,
- "rewards": 53.22,
- "realised": -46.8,
- "unrealised": -10.9,
- "total": -4.48,
+ "days": 0.343,
+ "rewards": 53.35,
+ "realised": -60.6,
+ "unrealised": 17.2,
+ "total": 9.95,
  "capital": 1600.0,
- "perDay": -18.98,
- "fills": 13,
+ "perDay": 29.0,
+ "fills": 14,
  "rewardsByDay": {
-  "2026-12-23": 53.22
+  "2026-12-23": 53.35
  },
  "markets": [
   {
@@ -31,64 +31,98 @@
    "q": "Cloudflare warning finding revealed as OpenAI's by March 31?",
    "slug": "cloudflare-warning-finding-revealed-as-openais-by-march-31",
    "rate": 30,
-   "mid": 0.635,
+   "mid": 0.675,
    "earned": 1.37,
    "yesPos": 100,
    "noPos": 0,
-   "quotes": {
-    "bid": null,
-    "ask": 0.72,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $3",
    "slug": "will-the-total-domestic-gross-for-the-hunger-games-sunrise-on-the-reaping-be-between-300m-and-320m-by-december-31",
    "rate": 54,
-   "mid": 0.418,
+   "mid": 0.535,
    "earned": 2.2,
-   "yesPos": 100,
-   "noPos": 0,
-   "quotes": {
-    "bid": null,
-    "ask": 0.497,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
-   "slug": "b300-average-rental-price-in-december-2026-above-10pt50",
-   "rate": 285,
-   "mid": 0.31,
-   "earned": 3.83,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": {
-    "bid": 0.28,
-    "ask": 0.34,
-    "n": 200
-   }
+   "quotes": null
   },
   {
    "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
    "slug": "next-gemini-neon-4pt1-released-by-december-31-2026",
    "rate": 25,
-   "mid": 0.112,
-   "earned": 0.27,
+   "mid": 0.126,
+   "earned": 0.28,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.15,
+    "ask": 0.159,
     "n": 100
    }
   },
   {
-   "q": "Will Trump veto the chip export bill?",
-   "slug": "will-trump-veto-the-chip-export-bill",
-   "rate": 100,
+   "q": "Will Alex Pereira fight Ciryl Gane next?",
+   "slug": "will-alex-pereira-fight-ciryl-gane-next",
+   "rate": 44,
+   "mid": 0.515,
+   "earned": 0.29,
+   "yesPos": 100,
+   "noPos": 0,
+   "quotes": {
+    "bid": null,
+    "ask": 0.54,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will \"Dr. Seuss' The Grinch\" be the #2 US Netflix movie this week?",
+   "slug": "will-dr-seuss-the-grinch-be-the-2-us-netflix-movie-this-week-20261229",
+   "rate": 56,
+   "mid": 0.31,
+   "earned": 0.02,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.27,
+    "ask": 0.35,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+   "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
+   "rate": 285,
+   "mid": 0.235,
+   "earned": 0.03,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.21,
+    "ask": 0.26,
+    "n": 200
+   }
+  },
+  {
+   "q": "Will India\u2019s Unemployment Rate decrease in December?",
+   "slug": "will-indias-unemployment-rate-decrease-in-december",
+   "rate": 62,
+   "mid": 0.287,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.264,
+    "ask": 0.31,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French president",
+   "slug": "will-jean-luc-melenchon-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-val-de-marne",
+   "rate": 61,
    "mid": 0.695,
-   "earned": 1.98,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -98,132 +132,94 @@
    }
   },
   {
-   "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-   "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
-   "rate": 285,
-   "mid": 0.578,
-   "earned": 0.93,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.555,
-    "ask": 0.601,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French president",
-   "slug": "will-jean-luc-melenchon-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-hauts-de-seine",
-   "rate": 41,
-   "mid": 0.355,
-   "earned": 0.22,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.153,
-    "ask": 0.556,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will Alex Pereira fight Ciryl Gane next?",
-   "slug": "will-alex-pereira-fight-ciryl-gane-next",
-   "rate": 44,
-   "mid": 0.505,
-   "earned": 0.29,
-   "yesPos": 100,
-   "noPos": 0,
-   "quotes": {
-    "bid": null,
-    "ask": 0.53,
-    "n": 100
-   }
-  },
-  {
-   "q": "Cho Jung-tai announced resignation or removal by June 30, 2027?",
-   "slug": "cho-jung-tai-announced-resignation-or-removal-by-june-30-2027",
+   "q": "Will the US federal government take a stake in NVIDIA Corporation by December 31, 2027?",
+   "slug": "will-the-us-federal-government-take-a-stake-in-nvidia-corporation-by-december-31-2027",
    "rate": 50,
-   "mid": 0.71,
-   "earned": 0.15,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.68,
-    "ask": 0.74,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will the median home value in Miami be between $830,000 and $851,000 on December 31?",
-   "slug": "will-the-median-home-value-in-miami-be-between-830000-and-851000-on-december-31-2026",
-   "rate": 104,
-   "mid": 0.56,
-   "earned": 0.6,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.538,
-    "ask": 0.583,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will \"Godzilla x Kong: Supernova\" Opening Weekend Box Office be between 50m and 60m?",
-   "slug": "will-godzilla-x-kong-supernova-opening-weekend-box-office-be-between-50m-and-60m",
-   "rate": 86,
-   "mid": 0.405,
-   "earned": 0.41,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.31,
-    "ask": 0.5,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will the median home value in Miami be between $851,000 and $870,000 on December 31?",
-   "slug": "will-the-median-home-value-in-miami-be-between-851000-and-870000-on-december-31-2026",
-   "rate": 96,
-   "mid": 0.371,
-   "earned": 0.38,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.348,
-    "ask": 0.394,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will there be no next GPT Sol model (6.3+) release by December 31, 2026?",
-   "slug": "will-there-be-no-next-gpt-sol-model-6pt3-release-by-december-31-2026",
-   "rate": 52,
-   "mid": 0.735,
-   "earned": 0.12,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.7,
-    "ask": 0.77,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will the 7-day average ship traffic through the Suez Canal be 46+ on January 31?",
-   "slug": "will-the-7-day-average-ship-traffic-through-the-suez-canal-be-46-on-january-31",
-   "rate": 40,
-   "mid": 0.235,
-   "earned": 0.23,
+   "mid": 0.24,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
     "bid": 0.2,
+    "ask": 0.28,
+    "n": 100
+   }
+  },
+  {
+   "q": "Cuba leader Miguel Diaz-Canel in US custody by March 31, 2027?",
+   "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-march-31-2027",
+   "rate": 300,
+   "mid": 0.245,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.22,
     "ask": 0.27,
+    "n": 100
+   }
+  },
+  {
+   "q": "Bitcoin quantum-resistant upgrade activated by December 31, 2027?",
+   "slug": "bitcoin-quantum-resistant-upgrade-activated-by-december-31-2027",
+   "rate": 25,
+   "mid": 0.585,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.56,
+    "ask": 0.61,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
+   "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt7-and-2pt9",
+   "rate": 124,
+   "mid": 0.624,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.601,
+    "ask": 0.647,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will David Lisnard win the most votes in the first round of the 2027 French presidential e",
+   "slug": "will-david-lisnard-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-aveyron",
+   "rate": 28,
+   "mid": 0.155,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.12,
+    "ask": 0.19,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will India\u2019s Unemployment Rate increase in December?",
+   "slug": "will-indias-unemployment-rate-increase-in-december",
+   "rate": 110,
+   "mid": 0.515,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.49,
+    "ask": 0.54,
     "n": 100
    }
   }
  ],
+ "markout1h": {
+  "n": 7,
+  "avg": -0.0039
+ },
  "recentFills": [
   {
    "ts": 1798028000.0495548,
@@ -232,7 +228,8 @@
    "side": "NO",
    "price": 0.6,
    "n": 100,
-   "why": "best bid 0.41 >= our ask"
+   "why": "best bid 0.41 >= our ask",
+   "markout": 0.01
   },
   {
    "ts": 1798029080.0374968,
@@ -259,7 +256,8 @@
    "side": "YES",
    "price": 0.53,
    "n": 100,
-   "why": "best ask 0.52 <= our bid"
+   "why": "best ask 0.52 <= our bid",
+   "markout": 0.145
   },
   {
    "ts": 1798031000.0580146,
@@ -268,7 +266,8 @@
    "side": "YES",
    "price": 0.33,
    "n": 200,
-   "why": "best ask 0.32 <= our bid"
+   "why": "best ask 0.32 <= our bid",
+   "markout": -0.095
   },
   {
    "ts": 1798035680.064839,
@@ -277,7 +276,8 @@
    "side": "NO",
    "price": 0.77,
    "n": 200,
-   "why": "best bid 0.23 >= our ask"
+   "why": "best bid 0.23 >= our ask",
+   "markout": -0.005
   },
   {
    "ts": 1798038380.0708804,
@@ -286,7 +286,8 @@
    "side": "YES",
    "price": 0.635,
    "n": 100,
-   "why": "best ask 0.602 <= our bid"
+   "why": "best ask 0.602 <= our bid",
+   "markout": -0.0995
   },
   {
    "ts": 1798038440.0898325,
@@ -313,7 +314,8 @@
    "side": "YES",
    "price": 0.094,
    "n": 100,
-   "why": "best ask 0.094 <= our bid"
+   "why": "best ask 0.094 <= our bid",
+   "markout": 0.032
   },
   {
    "ts": 1798041980.116069,
@@ -331,7 +333,8 @@
    "side": "YES",
    "price": 0.53,
    "n": 100,
-   "why": "best ask 0.53 <= our bid"
+   "why": "best ask 0.53 <= our bid",
+   "markout": -0.015
   },
   {
    "ts": 1798044740.098436,
@@ -341,6 +344,16 @@
    "price": 0.68,
    "n": 200,
    "why": "best bid 0.32 >= our ask"
+  },
+  {
+   "ts": 1798054878.8770509,
+   "cid": "0x4b23afdee2cc1032cf6785ebbfae7b4d9910c1c92dd7f7d5efd712270cb4e022",
+   "q": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $3",
+   "side": "NO",
+   "price": 0.503,
+   "n": 100,
+   "why": "best bid 0.506 >= our ask",
+   "mid": 0.5355
   }
  ],
  "closed": [
@@ -374,6 +387,14 @@
    "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
    "n": 200,
    "pnl": -26.0,
+   "how": "merged YES+NO"
+  },
+  {
+   "ts": 1798054878.8770552,
+   "cid": "0x4b23afdee2cc1032cf6785ebbfae7b4d9910c1c92dd7f7d5efd712270cb4e022",
+   "q": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $3",
+   "n": 100,
+   "pnl": -13.8,
    "how": "merged YES+NO"
   }
  ],
