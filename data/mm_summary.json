@@ -1,16 +1,16 @@
 {
- "generated": 1798045400.1010485,
+ "generated": 1798045639.8114326,
  "started": 1798025239.7721448,
- "days": 0.233,
- "rewards": 52.5,
+ "days": 0.236,
+ "rewards": 53.22,
  "realised": -46.8,
- "unrealised": -9.3,
- "total": -3.6,
+ "unrealised": -10.9,
+ "total": -4.48,
  "capital": 1600.0,
- "perDay": -15.44,
+ "perDay": -18.98,
  "fills": 13,
  "rewardsByDay": {
-  "2026-12-23": 52.5
+  "2026-12-23": 53.22
  },
  "markets": [
   {
@@ -31,13 +31,13 @@
    "q": "Cloudflare warning finding revealed as OpenAI's by March 31?",
    "slug": "cloudflare-warning-finding-revealed-as-openais-by-march-31",
    "rate": 30,
-   "mid": 0.625,
+   "mid": 0.635,
    "earned": 1.37,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.65,
+    "ask": 0.72,
     "n": 100
    }
   },
@@ -45,13 +45,13 @@
    "q": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $3",
    "slug": "will-the-total-domestic-gross-for-the-hunger-games-sunrise-on-the-reaping-be-between-300m-and-320m-by-december-31",
    "rate": 54,
-   "mid": 0.444,
-   "earned": 2.19,
+   "mid": 0.418,
+   "earned": 2.2,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.467,
+    "ask": 0.497,
     "n": 100
    }
   },
@@ -59,13 +59,13 @@
    "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
    "slug": "b300-average-rental-price-in-december-2026-above-10pt50",
    "rate": 285,
-   "mid": 0.285,
-   "earned": 3.52,
+   "mid": 0.31,
+   "earned": 3.83,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.25,
-    "ask": 0.32,
+    "bid": 0.28,
+    "ask": 0.34,
     "n": 200
    }
   },
@@ -74,7 +74,7 @@
    "slug": "next-gemini-neon-4pt1-released-by-december-31-2026",
    "rate": 25,
    "mid": 0.112,
-   "earned": 0.25,
+   "earned": 0.27,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -87,13 +87,13 @@
    "q": "Will Trump veto the chip export bill?",
    "slug": "will-trump-veto-the-chip-export-bill",
    "rate": 100,
-   "mid": 0.7,
-   "earned": 1.89,
+   "mid": 0.695,
+   "earned": 1.98,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
     "bid": 0.66,
-    "ask": 0.74,
+    "ask": 0.73,
     "n": 100
    }
   },
@@ -101,13 +101,13 @@
    "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
    "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
    "rate": 285,
-   "mid": 0.579,
-   "earned": 0.82,
+   "mid": 0.578,
+   "earned": 0.93,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.556,
-    "ask": 0.602,
+    "bid": 0.555,
+    "ask": 0.601,
     "n": 100
    }
   },
@@ -115,13 +115,13 @@
    "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French president",
    "slug": "will-jean-luc-melenchon-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-hauts-de-seine",
    "rate": 41,
-   "mid": 0.266,
+   "mid": 0.355,
    "earned": 0.22,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.233,
-    "ask": 0.299,
+    "bid": 0.153,
+    "ask": 0.556,
     "n": 100
    }
   },
@@ -130,7 +130,7 @@
    "slug": "will-alex-pereira-fight-ciryl-gane-next",
    "rate": 44,
    "mid": 0.505,
-   "earned": 0.28,
+   "earned": 0.29,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -144,7 +144,7 @@
    "slug": "cho-jung-tai-announced-resignation-or-removal-by-june-30-2027",
    "rate": 50,
    "mid": 0.71,
-   "earned": 0.14,
+   "earned": 0.15,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -158,7 +158,7 @@
    "slug": "will-the-median-home-value-in-miami-be-between-830000-and-851000-on-december-31-2026",
    "rate": 104,
    "mid": 0.56,
-   "earned": 0.53,
+   "earned": 0.6,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -176,8 +176,8 @@
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.29,
-    "ask": 0.52,
+    "bid": 0.31,
+    "ask": 0.5,
     "n": 100
    }
   },
@@ -186,7 +186,7 @@
    "slug": "will-the-median-home-value-in-miami-be-between-851000-and-870000-on-december-31-2026",
    "rate": 96,
    "mid": 0.371,
-   "earned": 0.35,
+   "earned": 0.38,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -199,13 +199,13 @@
    "q": "Will there be no next GPT Sol model (6.3+) release by December 31, 2026?",
    "slug": "will-there-be-no-next-gpt-sol-model-6pt3-release-by-december-31-2026",
    "rate": 52,
-   "mid": 0.705,
-   "earned": 0.11,
+   "mid": 0.735,
+   "earned": 0.12,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.67,
-    "ask": 0.74,
+    "bid": 0.7,
+    "ask": 0.77,
     "n": 100
    }
   },
@@ -214,7 +214,7 @@
    "slug": "will-the-7-day-average-ship-traffic-through-the-suez-canal-be-46-on-january-31",
    "rate": 40,
    "mid": 0.235,
-   "earned": 0.18,
+   "earned": 0.23,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
