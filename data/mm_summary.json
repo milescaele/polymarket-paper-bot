@@ -1,99 +1,71 @@
 {
- "generated": 1798027100.0426424,
+ "generated": 1798028908.573463,
  "started": 1798025239.7721448,
- "days": 0.022,
- "rewards": 4.99,
+ "days": 0.042,
+ "rewards": 10.16,
  "realised": 0,
  "unrealised": 0.0,
- "total": 4.99,
+ "total": 10.16,
  "capital": 1600.0,
- "perDay": 231.99,
- "fills": 0,
+ "perDay": 239.32,
+ "fills": 1,
  "rewardsByDay": {
-  "2026-12-23": 4.99
+  "2026-12-23": 10.16
  },
  "markets": [
   {
-   "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
-   "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt7-and-2pt9",
-   "rate": 119,
-   "mid": 0.595,
-   "earned": 0.54,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.572,
-    "ask": 0.618,
-    "n": 100
-   }
-  },
-  {
-   "q": "CIRG publishes a second statement by December 31, 2026?",
-   "slug": "cirg-publishes-a-second-statement-by-december-31-2026",
-   "rate": 50,
-   "mid": 0.185,
-   "earned": 0.83,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.13,
-    "ask": 0.24,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will \"Rockin' Around The Christmas Tree - Brenda Lee\" be the Billboard Hot 100 #2 song for",
-   "slug": "will-rockin-around-the-christmas-tree-brenda-lee-be-the-billboard-hot-100-2-song-for-the-week-of-january-2",
-   "rate": 44,
-   "mid": 0.38,
+   "q": "US x Iran effective ceasefire continues through January 31, 2027?",
+   "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
+   "rate": 100,
+   "mid": 0.4,
    "earned": 0.29,
    "yesPos": 0,
-   "noPos": 0,
+   "noPos": 100,
    "quotes": {
-    "bid": 0.34,
-    "ask": 0.42,
+    "bid": 0.37,
+    "ask": null,
     "n": 100
    }
   },
   {
-   "q": "Will Artemis III launch by December 31, 2027?",
-   "slug": "will-artemis-iii-launch-by-december-31-2027",
-   "rate": 50,
-   "mid": 0.425,
-   "earned": 0.36,
+   "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential e",
+   "slug": "will-marine-le-pen-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-mayenne",
+   "rate": 68,
+   "mid": 0.61,
+   "earned": 0.03,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.4,
-    "ask": 0.45,
+    "bid": 0.57,
+    "ask": 0.65,
     "n": 100
    }
   },
   {
-   "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
-   "slug": "b300-average-rental-price-in-december-2026-above-10pt50",
+   "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
+   "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
    "rate": 285,
-   "mid": 0.485,
-   "earned": 0.72,
+   "mid": 0.533,
+   "earned": 0.02,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.46,
-    "ask": 0.51,
-    "n": 200
+    "bid": 0.51,
+    "ask": 0.556,
+    "n": 100
    }
   },
   {
-   "q": "Cloudflare warning revealed as an RSA weakness by March 31?",
-   "slug": "cloudflare-warning-revealed-as-an-rsa-weakness-by-march-31",
-   "rate": 65,
-   "mid": 0.179,
-   "earned": 0.48,
+   "q": "Another Frontier Math Problem Solved by December 31, 2026?",
+   "slug": "another-frontier-math-problem-solved-by-december-31-2026-20261219",
+   "rate": 30,
+   "mid": 0.27,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.143,
-    "ask": 0.216,
+    "bid": 0.23,
+    "ask": 0.31,
     "n": 100
    }
   },
@@ -101,55 +73,97 @@
    "q": "US x Iran effective ceasefire continues through December 31, 2026?",
    "slug": "us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
    "rate": 250,
-   "mid": 0.745,
-   "earned": 0.25,
+   "mid": 0.74,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.72,
+    "bid": 0.71,
     "ask": 0.77,
     "n": 100
    }
   },
   {
-   "q": "Cuba leader Miguel Diaz-Canel in US custody by December 31, 2027?",
-   "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-december-31-2027",
-   "rate": 100,
+   "q": "Cloudflare warning finding revealed as OpenAI's by March 31?",
+   "slug": "cloudflare-warning-finding-revealed-as-openais-by-march-31",
+   "rate": 30,
+   "mid": 0.56,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.53,
+    "ask": 0.59,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will Jensen Huang say \"Agent\" or \"Agentic\" 8+ times during his CES 2027 keynote?",
+   "slug": "will-jensen-huang-say-agent-or-agentic-8-times-during-his-ces-2027-keynote",
+   "rate": 50,
+   "mid": 0.59,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.55,
+    "ask": 0.63,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+   "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
+   "rate": 285,
    "mid": 0.355,
-   "earned": 0.2,
+   "earned": 0.02,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
     "bid": 0.33,
     "ask": 0.38,
+    "n": 200
+   }
+  },
+  {
+   "q": "Will the Bank of Canada make no change to the target for the overnight rate at the March i",
+   "slug": "will-the-bank-of-canada-make-no-change-to-the-target-for-the-overnight-rate-at-the-march-2027-interest-rate-announcement",
+   "rate": 107,
+   "mid": 0.725,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.7,
+    "ask": 0.75,
     "n": 100
    }
   },
   {
-   "q": "US x Iran effective ceasefire continues through January 31, 2027?",
-   "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
-   "rate": 100,
-   "mid": 0.375,
-   "earned": 0.22,
+   "q": "Will the Houthis successfully target shipping by January 31, 2027?",
+   "slug": "will-the-houthis-successfully-target-shipping-by-january-31-2027",
+   "rate": 50,
+   "mid": 0.755,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.35,
-    "ask": 0.4,
+    "bid": 0.72,
+    "ask": 0.79,
     "n": 100
    }
   },
   {
-   "q": "Will Trump veto the chip export bill?",
-   "slug": "will-trump-veto-the-chip-export-bill",
-   "rate": 200,
-   "mid": 0.55,
-   "earned": 0.17,
+   "q": "Will US births in 2026 be between 3.56 million and 3.59 million?",
+   "slug": "will-us-births-in-2026-be-between-3pt56-million-and-3pt59-million",
+   "rate": 33,
+   "mid": 0.57,
+   "earned": 0.0,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.51,
-    "ask": 0.59,
+    "bid": 0.54,
+    "ask": 0.6,
     "n": 100
    }
   },
@@ -158,7 +172,7 @@
    "slug": "will-waymo-launch-in-new-orleans-la-by-december-31-2027",
    "rate": 30,
    "mid": 0.37,
-   "earned": 0.22,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -168,63 +182,59 @@
    }
   },
   {
+   "q": "Will Artemis III launch by December 31, 2027?",
+   "slug": "will-artemis-iii-launch-by-december-31-2027",
+   "rate": 50,
+   "mid": 0.435,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.41,
+    "ask": 0.46,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will OpenAI\u2019s valuation be between $850B and $1.00T at the end of December 2026?",
+   "slug": "will-openais-valuation-be-between-850b-and-1pt00t-at-the-end-of-december-2026",
+   "rate": 53,
+   "mid": 0.528,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.495,
+    "ask": 0.561,
+    "n": 100
+   }
+  },
+  {
    "q": "Will Anthropic (ANT) hit (LOW) $60 before 2028?",
    "slug": "will-anthropic-ant-hit-low-60-before-2028",
    "rate": 50,
-   "mid": 0.4,
-   "earned": 0.25,
+   "mid": 0.395,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
     "bid": 0.36,
-    "ask": 0.44,
-    "n": 100
-   }
-  },
-  {
-   "q": "Another Frontier Math Problem Solved by December 31, 2026?",
-   "slug": "another-frontier-math-problem-solved-by-december-31-2026-20261219",
-   "rate": 30,
-   "mid": 0.29,
-   "earned": 0.14,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.19,
-    "ask": 0.39,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will 2026 rank between 7th and 9th among the highest domestic box office years?",
-   "slug": "will-2026-rank-between-7th-and-9th-among-the-highest-domestic-box-office-years-20260807033449403",
-   "rate": 42,
-   "mid": 0.4,
-   "earned": 0.22,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.36,
-    "ask": 0.44,
-    "n": 100
-   }
-  },
-  {
-   "q": "US x Cuba diplomatic meeting by January 31, 2027?",
-   "slug": "us-x-cuba-diplomatic-meeting-by-january-31-2027",
-   "rate": 30,
-   "mid": 0.26,
-   "earned": 0.11,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.22,
-    "ask": 0.3,
+    "ask": 0.43,
     "n": 100
    }
   }
  ],
- "recentFills": [],
+ "recentFills": [
+  {
+   "ts": 1798028000.0495548,
+   "cid": "0xa61a94b6744681fc76126a1da4b3027efebc60f3bcc18e5d4757b059e7b19ac3",
+   "q": "US x Iran effective ceasefire continues through January 31, 2027?",
+   "side": "NO",
+   "price": 0.6,
+   "n": 100,
+   "why": "best bid 0.41 >= our ask"
+  }
+ ],
  "closed": [],
  "cfg": {
   "markets": 15,
