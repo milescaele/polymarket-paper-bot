@@ -1,17 +1,17 @@
 {
- "generated": 1798147744.3406966,
+ "generated": 1798147983.9126256,
  "started": 1798025239.7721448,
- "days": 1.418,
- "rewards": 162.11,
+ "days": 1.421,
+ "rewards": 162.3,
  "realised": -43.6,
- "unrealised": 1.75,
- "total": 120.26,
+ "unrealised": 1.85,
+ "total": 120.55,
  "capital": 1700.0,
- "perDay": 84.82,
+ "perDay": 84.86,
  "fills": 31,
  "rewardsByDay": {
   "2026-12-23": 95.43,
-  "2026-12-24": 66.68
+  "2026-12-24": 66.87
  },
  "markets": [
   {
@@ -47,7 +47,7 @@
    "slug": "will-alex-pereira-fight-ciryl-gane-next",
    "rate": 44,
    "mid": 0.485,
-   "earned": 1.88,
+   "earned": 1.89,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -115,7 +115,7 @@
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-us-netflix-movie-this-week-20261229",
    "rate": 96,
    "mid": 0.155,
-   "earned": 5.19,
+   "earned": 5.3,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -129,7 +129,7 @@
    "slug": "will-ultimate-christmas-bing-crosby-be-the-billboard-200-1-album-for-the-week-of-january-2",
    "rate": 100,
    "mid": 0.75,
-   "earned": 4.55,
+   "earned": 4.57,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -142,12 +142,12 @@
    "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
    "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
    "rate": 285,
-   "mid": 0.241,
+   "mid": 0.24,
    "earned": 2.18,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.218,
+    "bid": 0.217,
     "ask": null,
     "n": 100
    }
@@ -177,7 +177,7 @@
    "slug": "will-mexicos-december-unemployment-rate-be-between-2pt6-and-2pt7",
    "rate": 94,
    "mid": 0.42,
-   "earned": 0.22,
+   "earned": 0.23,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -191,7 +191,7 @@
    "slug": "cirg-publishes-a-second-statement-by-january-31-2027",
    "rate": 50,
    "mid": 0.295,
-   "earned": 0.11,
+   "earned": 0.13,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -625,16 +625,16 @@
   "dfrac": 0.5,
   "dfracB": 0.7,
   "since": 1798098540.383038,
-  "rewards": 18.05,
+  "rewards": 18.08,
   "realised": 0.0,
   "unrealised": -49.2,
-  "total": -31.15,
+  "total": -31.12,
   "fills": 8,
   "rewardsByDay": {
-   "2026-12-24": 18.05
+   "2026-12-24": 18.08
   },
   "A_since": {
-   "rewards": 66.68,
+   "rewards": 66.87,
    "fills": 9
   }
  },
@@ -677,11 +677,11 @@
   },
   {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
-   "earned": 5.19,
+   "earned": 5.3,
    "fills": 2,
    "realised": -10.0,
    "unrealised": 0.0,
-   "net": -4.81,
+   "net": -4.7,
    "inBasket": true
   },
   {
@@ -695,11 +695,11 @@
   },
   {
    "q": "Will Alex Pereira fight Ciryl Gane next?",
-   "earned": 1.88,
+   "earned": 1.89,
    "fills": 2,
    "realised": -4.0,
    "unrealised": 0.0,
-   "net": -2.12,
+   "net": -2.11,
    "inBasket": true
   },
   {
@@ -803,11 +803,11 @@
   },
   {
    "q": "CIRG publishes a second statement by January 31, 2027?",
-   "earned": 0.11,
+   "earned": 0.13,
    "fills": 0,
    "realised": 0.0,
    "unrealised": 0.0,
-   "net": 0.11,
+   "net": 0.13,
    "inBasket": true
   },
   {
@@ -830,11 +830,11 @@
   },
   {
    "q": "Will Mexico\u2019s December unemployment rate be between 2.6% and 2.7%?",
-   "earned": 0.22,
+   "earned": 0.23,
    "fills": 0,
    "realised": 0.0,
    "unrealised": 0.0,
-   "net": 0.22,
+   "net": 0.23,
    "inBasket": true
   },
   {
@@ -1028,11 +1028,11 @@
   },
   {
    "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
-   "earned": 4.55,
+   "earned": 4.57,
    "fills": 2,
    "realised": -1.0,
    "unrealised": 0.0,
-   "net": 3.55,
+   "net": 3.57,
    "inBasket": true
   },
   {
@@ -1067,8 +1067,8 @@
    "earned": 5.77,
    "fills": 3,
    "realised": -0.8,
-   "unrealised": 9.9,
-   "net": 14.87,
+   "unrealised": 10.0,
+   "net": 14.97,
    "inBasket": true
   },
   {
