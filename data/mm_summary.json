@@ -1,25 +1,25 @@
 {
- "generated": 1798105869.830977,
+ "generated": 1798107720.6682394,
  "started": 1798025239.7721448,
- "days": 0.933,
- "rewards": 130.48,
- "realised": -44.6,
- "unrealised": -36.05,
- "total": 49.83,
+ "days": 0.955,
+ "rewards": 132.56,
+ "realised": -45.6,
+ "unrealised": -22.9,
+ "total": 64.06,
  "capital": 1700.0,
- "perDay": 53.39,
- "fills": 22,
+ "perDay": 67.1,
+ "fills": 23,
  "rewardsByDay": {
   "2026-12-23": 95.43,
-  "2026-12-24": 35.05
+  "2026-12-24": 37.12
  },
  "markets": [
   {
    "q": "US x Iran effective ceasefire continues through January 31, 2027?",
    "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
    "rate": 100,
-   "mid": 0.395,
-   "earned": 0.72,
+   "mid": 0.4,
+   "earned": 0.73,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -32,7 +32,7 @@
    "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
    "slug": "next-gemini-neon-4pt1-released-by-december-31-2026",
    "rate": 25,
-   "mid": 0.158,
+   "mid": 0.162,
    "earned": 0.75,
    "yesPos": 100,
    "noPos": 0,
@@ -42,21 +42,17 @@
    "q": "Will Alex Pereira fight Ciryl Gane next?",
    "slug": "will-alex-pereira-fight-ciryl-gane-next",
    "rate": 44,
-   "mid": 0.475,
-   "earned": 0.84,
+   "mid": 0.485,
+   "earned": 0.87,
    "yesPos": 100,
    "noPos": 0,
-   "quotes": {
-    "bid": null,
-    "ask": 0.5,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
    "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt7-and-2pt9",
    "rate": 124,
-   "mid": 0.585,
+   "mid": 0.577,
    "earned": 9.05,
    "yesPos": 100,
    "noPos": 0,
@@ -66,7 +62,7 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20261229",
    "rate": 133,
-   "mid": 0.88,
+   "mid": 0.85,
    "earned": 2.82,
    "yesPos": 0,
    "noPos": 100,
@@ -76,12 +72,12 @@
    "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
    "slug": "b300-average-rental-price-in-december-2026-above-10pt50",
    "rate": 285,
-   "mid": 0.195,
-   "earned": 2.63,
+   "mid": 0.18,
+   "earned": 2.66,
    "yesPos": 0,
    "noPos": 200,
    "quotes": {
-    "bid": 0.17,
+    "bid": 0.15,
     "ask": null,
     "n": 200
    }
@@ -90,13 +86,13 @@
    "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
    "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
    "rate": 285,
-   "mid": 0.125,
-   "earned": 4.89,
+   "mid": 0.135,
+   "earned": 4.97,
    "yesPos": 200,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.15,
+    "ask": 0.16,
     "n": 200
    }
   },
@@ -124,27 +120,23 @@
    "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
    "slug": "will-ultimate-christmas-bing-crosby-be-the-billboard-200-1-album-for-the-week-of-january-2",
    "rate": 95,
-   "mid": 0.43,
-   "earned": 2.71,
-   "yesPos": 100,
+   "mid": 0.82,
+   "earned": 2.8,
+   "yesPos": 0,
    "noPos": 0,
-   "quotes": {
-    "bid": null,
-    "ask": 0.47,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will Trump veto the chip export bill?",
    "slug": "will-trump-veto-the-chip-export-bill",
    "rate": 100,
-   "mid": 0.65,
-   "earned": 0.03,
+   "mid": 0.665,
+   "earned": 0.4,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.61,
-    "ask": 0.69,
+    "bid": 0.63,
+    "ask": 0.7,
     "n": 100
    }
   },
@@ -152,13 +144,13 @@
    "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
    "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
    "rate": 285,
-   "mid": 0.289,
-   "earned": 0.03,
+   "mid": 0.272,
+   "earned": 1.02,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.266,
-    "ask": 0.312,
+    "bid": 0.249,
+    "ask": 0.295,
     "n": 100
    }
   },
@@ -166,22 +158,18 @@
    "q": "Next general-purpose Gemini model released by December 31, 2026?",
    "slug": "next-general-purpose-gemini-model-released-by-december-31-2026-20261219",
    "rate": 30,
-   "mid": 0.42,
-   "earned": 0.01,
+   "mid": 0.375,
+   "earned": 0.1,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": {
-    "bid": 0.38,
-    "ask": 0.46,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will \"Raising The Cannons: Season 1\" be the #2 US Netflix show this week?",
    "slug": "will-raising-the-cannons-season-1-be-the-2-us-netflix-show-this-week-20261229",
    "rate": 34,
    "mid": 0.29,
-   "earned": 0.01,
+   "earned": 0.21,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -194,15 +182,11 @@
    "q": "Will the Houthis successfully target shipping by December 31, 2026?",
    "slug": "will-the-houthis-successfully-target-shipping-by-december-31-2026",
    "rate": 100,
-   "mid": 0.28,
-   "earned": 0.01,
+   "mid": 0.235,
+   "earned": 0.18,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": {
-    "bid": 0.24,
-    "ask": 0.32,
-    "n": 100
-   }
+   "quotes": null
   }
  ],
  "markout1h": {
@@ -434,6 +418,16 @@
    "why": "best ask 0.48 <= our bid",
    "mid": 0.355,
    "markout": -0.09
+  },
+  {
+   "ts": 1798107120.661454,
+   "cid": "0x028b14efdc0a21f821de5a32162106d326008000000000000000000000000600",
+   "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
+   "side": "NO",
+   "price": 0.53,
+   "n": 100,
+   "why": "best bid 0.5 >= our ask",
+   "mid": 0.655
   }
  ],
  "closed": [
@@ -484,6 +478,14 @@
    "n": 100,
    "pnl": 16.0,
    "how": "merged YES+NO"
+  },
+  {
+   "ts": 1798107120.6614592,
+   "cid": "0x028b14efdc0a21f821de5a32162106d326008000000000000000000000000600",
+   "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
+   "n": 100,
+   "pnl": -1.0,
+   "how": "merged YES+NO"
   }
  ],
  "cfg": {
@@ -502,27 +504,27 @@
   "dfrac": 0.5,
   "dfracB": 0.7,
   "since": 1798098540.383038,
-  "rewards": 3.89,
+  "rewards": 4.73,
   "realised": 0,
-  "unrealised": 0.0,
-  "total": 3.89,
-  "fills": 0,
+  "unrealised": -34.0,
+  "total": -29.27,
+  "fills": 1,
   "rewardsByDay": {
-   "2026-12-24": 3.89
+   "2026-12-24": 4.73
   },
   "A_since": {
-   "rewards": 35.05,
-   "fills": 0
+   "rewards": 37.12,
+   "fills": 1
   }
  },
  "byMarket": [
   {
    "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
-   "earned": 4.89,
+   "earned": 4.97,
    "fills": 3,
    "realised": -20.0,
-   "unrealised": -7.0,
-   "net": -22.11,
+   "unrealised": -5.0,
+   "net": -20.03,
    "inBasket": true
   },
   {
@@ -553,21 +555,21 @@
    "inBasket": false
   },
   {
-   "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
-   "earned": 2.63,
-   "fills": 3,
-   "realised": -26.0,
-   "unrealised": 17.0,
-   "net": -6.37,
+   "q": "Will Alex Pereira fight Ciryl Gane next?",
+   "earned": 0.87,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -4.5,
+   "net": -3.63,
    "inBasket": true
   },
   {
-   "q": "Will Alex Pereira fight Ciryl Gane next?",
-   "earned": 0.84,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -5.5,
-   "net": -4.66,
+   "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+   "earned": 2.66,
+   "fills": 3,
+   "realised": -26.0,
+   "unrealised": 20.0,
+   "net": -3.34,
    "inBasket": true
   },
   {
@@ -575,17 +577,8 @@
    "earned": 2.82,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -6.0,
-   "net": -3.18,
-   "inBasket": true
-  },
-  {
-   "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
-   "earned": 2.71,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -5.0,
-   "net": -2.29,
+   "unrealised": -3.0,
+   "net": -0.18,
    "inBasket": true
   },
   {
@@ -596,33 +589,6 @@
    "unrealised": 0,
    "net": 0.0,
    "inBasket": false
-  },
-  {
-   "q": "Next general-purpose Gemini model released by December 31, 2026?",
-   "earned": 0.01,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.01,
-   "inBasket": true
-  },
-  {
-   "q": "Will \"Raising The Cannons: Season 1\" be the #2 US Netflix show this week?",
-   "earned": 0.01,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.01,
-   "inBasket": true
-  },
-  {
-   "q": "Will the Houthis successfully target shipping by December 31, 2026?",
-   "earned": 0.01,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.01,
-   "inBasket": true
   },
   {
    "q": "Will MrBeast's next video get less than 30 million views on day 1?",
@@ -643,6 +609,15 @@
    "inBasket": false
   },
   {
+   "q": "Next general-purpose Gemini model released by December 31, 2026?",
+   "earned": 0.1,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.1,
+   "inBasket": true
+  },
+  {
    "q": "Will \"Sonic the Hedgehog 4\" Opening Weekend Box Office be between 60m and 70m?",
    "earned": 0.11,
    "fills": 0,
@@ -659,6 +634,24 @@
    "unrealised": 0,
    "net": 0.18,
    "inBasket": false
+  },
+  {
+   "q": "Will the Houthis successfully target shipping by December 31, 2026?",
+   "earned": 0.18,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.18,
+   "inBasket": true
+  },
+  {
+   "q": "Will \"Raising The Cannons: Season 1\" be the #2 US Netflix show this week?",
+   "earned": 0.21,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.21,
+   "inBasket": true
   },
   {
    "q": "Will \"Dr. Seuss' The Grinch\" be the #2 US Netflix movie this week?",
@@ -716,38 +709,38 @@
   },
   {
    "q": "US x Iran effective ceasefire continues through January 31, 2027?",
-   "earned": 0.72,
+   "earned": 0.73,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 0.5,
-   "net": 1.22,
+   "unrealised": 0.0,
+   "net": 0.73,
    "inBasket": true
   },
   {
    "q": "Will Trump veto the chip export bill?",
-   "earned": 1.26,
+   "earned": 1.64,
    "fills": 0,
    "realised": 0.0,
    "unrealised": 0.0,
-   "net": 1.26,
+   "net": 1.64,
+   "inBasket": true
+  },
+  {
+   "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
+   "earned": 2.8,
+   "fills": 2,
+   "realised": -1.0,
+   "unrealised": 0.0,
+   "net": 1.8,
    "inBasket": true
   },
   {
    "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-   "earned": 2.3,
+   "earned": 3.29,
    "fills": 2,
    "realised": -0.8,
    "unrealised": 0.0,
-   "net": 1.5,
-   "inBasket": true
-  },
-  {
-   "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
-   "earned": 0.75,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 6.4,
-   "net": 7.15,
+   "net": 2.49,
    "inBasket": true
   },
   {
@@ -755,8 +748,17 @@
    "earned": 9.05,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -1.45,
-   "net": 7.6,
+   "unrealised": -2.2,
+   "net": 6.85,
+   "inBasket": true
+  },
+  {
+   "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
+   "earned": 0.75,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": 6.8,
+   "net": 7.55,
    "inBasket": true
   },
   {
