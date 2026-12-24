@@ -1,17 +1,17 @@
 {
- "generated": 1798104060.6505258,
+ "generated": 1798105869.830977,
  "started": 1798025239.7721448,
- "days": 0.912,
- "rewards": 129.77,
+ "days": 0.933,
+ "rewards": 130.48,
  "realised": -44.6,
- "unrealised": -21.65,
- "total": 63.52,
+ "unrealised": -36.05,
+ "total": 49.83,
  "capital": 1700.0,
- "perDay": 69.62,
+ "perDay": 53.39,
  "fills": 22,
  "rewardsByDay": {
   "2026-12-23": 95.43,
-  "2026-12-24": 34.33
+  "2026-12-24": 35.05
  },
  "markets": [
   {
@@ -19,7 +19,7 @@
    "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
    "rate": 100,
    "mid": 0.395,
-   "earned": 0.71,
+   "earned": 0.72,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -32,7 +32,7 @@
    "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
    "slug": "next-gemini-neon-4pt1-released-by-december-31-2026",
    "rate": 25,
-   "mid": 0.161,
+   "mid": 0.158,
    "earned": 0.75,
    "yesPos": 100,
    "noPos": 0,
@@ -42,8 +42,8 @@
    "q": "Will Alex Pereira fight Ciryl Gane next?",
    "slug": "will-alex-pereira-fight-ciryl-gane-next",
    "rate": 44,
-   "mid": 0.47,
-   "earned": 0.79,
+   "mid": 0.475,
+   "earned": 0.84,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -56,7 +56,7 @@
    "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
    "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt7-and-2pt9",
    "rate": 124,
-   "mid": 0.586,
+   "mid": 0.585,
    "earned": 9.05,
    "yesPos": 100,
    "noPos": 0,
@@ -66,7 +66,7 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20261229",
    "rate": 133,
-   "mid": 0.81,
+   "mid": 0.88,
    "earned": 2.82,
    "yesPos": 0,
    "noPos": 100,
@@ -76,23 +76,27 @@
    "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
    "slug": "b300-average-rental-price-in-december-2026-above-10pt50",
    "rate": 285,
-   "mid": 0.19,
-   "earned": 2.54,
+   "mid": 0.195,
+   "earned": 2.63,
    "yesPos": 0,
    "noPos": 200,
-   "quotes": null
+   "quotes": {
+    "bid": 0.17,
+    "ask": null,
+    "n": 200
+   }
   },
   {
    "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
    "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
    "rate": 285,
-   "mid": 0.13,
-   "earned": 4.83,
+   "mid": 0.125,
+   "earned": 4.89,
    "yesPos": 200,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.16,
+    "ask": 0.15,
     "n": 200
    }
   },
@@ -100,21 +104,17 @@
    "q": "Will \"Raising The Cannons: Season 1\" be the #2 global Netflix show this week?",
    "slug": "will-raising-the-cannons-season-1-be-the-2-global-netflix-show-this-week-20261229",
    "rate": 105,
-   "mid": 0.53,
-   "earned": 0.7,
+   "mid": 0.565,
+   "earned": 0.76,
    "yesPos": 0,
    "noPos": 100,
-   "quotes": {
-    "bid": 0.49,
-    "ask": null,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-us-netflix-movie-this-week-20261229",
    "rate": 96,
-   "mid": 0.485,
+   "mid": 0.505,
    "earned": 2.21,
    "yesPos": 0,
    "noPos": 100,
@@ -125,7 +125,7 @@
    "slug": "will-ultimate-christmas-bing-crosby-be-the-billboard-200-1-album-for-the-week-of-january-2",
    "rate": 95,
    "mid": 0.43,
-   "earned": 2.53,
+   "earned": 2.71,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -135,54 +135,74 @@
    }
   },
   {
-   "q": "Will \"Dr. Seuss' The Grinch\" be the #2 US Netflix movie this week?",
-   "slug": "will-dr-seuss-the-grinch-be-the-2-us-netflix-movie-this-week-20261229",
-   "rate": 88,
-   "mid": 0.47,
-   "earned": 0.04,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Will \"Emily in Paris: Season 6\" be the #2 US Netflix show this week?",
-   "slug": "will-emily-in-paris-season-6-be-the-2-us-netflix-show-this-week-20261229",
-   "rate": 55,
-   "mid": 0.662,
-   "earned": 0.18,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
    "q": "Will Trump veto the chip export bill?",
    "slug": "will-trump-veto-the-chip-export-bill",
    "rate": 100,
-   "mid": 0.655,
-   "earned": 0.32,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French president",
-   "slug": "will-jean-luc-melenchon-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-val-de-marne",
-   "rate": 85,
-   "mid": 0.825,
-   "earned": 0.39,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Will MrBeast's next video get less than 30 million views on day 1?",
-   "slug": "will-mrbeasts-next-video-get-30m-views-on-day-1-20261223",
-   "rate": 86,
-   "mid": 0.15,
+   "mid": 0.65,
    "earned": 0.03,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": null
+   "quotes": {
+    "bid": 0.61,
+    "ask": 0.69,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
+   "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
+   "rate": 285,
+   "mid": 0.289,
+   "earned": 0.03,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.266,
+    "ask": 0.312,
+    "n": 100
+   }
+  },
+  {
+   "q": "Next general-purpose Gemini model released by December 31, 2026?",
+   "slug": "next-general-purpose-gemini-model-released-by-december-31-2026-20261219",
+   "rate": 30,
+   "mid": 0.42,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.38,
+    "ask": 0.46,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will \"Raising The Cannons: Season 1\" be the #2 US Netflix show this week?",
+   "slug": "will-raising-the-cannons-season-1-be-the-2-us-netflix-show-this-week-20261229",
+   "rate": 34,
+   "mid": 0.29,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.26,
+    "ask": 0.32,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will the Houthis successfully target shipping by December 31, 2026?",
+   "slug": "will-the-houthis-successfully-target-shipping-by-december-31-2026",
+   "rate": 100,
+   "mid": 0.28,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.24,
+    "ask": 0.32,
+    "n": 100
+   }
   }
  ],
  "markout1h": {
@@ -482,27 +502,45 @@
   "dfrac": 0.5,
   "dfracB": 0.7,
   "since": 1798098540.383038,
-  "rewards": 3.41,
+  "rewards": 3.89,
   "realised": 0,
   "unrealised": 0.0,
-  "total": 3.41,
+  "total": 3.89,
   "fills": 0,
   "rewardsByDay": {
-   "2026-12-24": 3.41
+   "2026-12-24": 3.89
   },
   "A_since": {
-   "rewards": 34.33,
+   "rewards": 35.05,
    "fills": 0
   }
  },
  "byMarket": [
   {
    "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
-   "earned": 4.83,
+   "earned": 4.89,
    "fills": 3,
    "realised": -20.0,
-   "unrealised": -6.0,
-   "net": -21.17,
+   "unrealised": -7.0,
+   "net": -22.11,
+   "inBasket": true
+  },
+  {
+   "q": "Will \"Raising The Cannons: Season 1\" be the #2 global Netflix show this week?",
+   "earned": 0.76,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -17.5,
+   "net": -16.74,
+   "inBasket": true
+  },
+  {
+   "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
+   "earned": 2.21,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -17.5,
+   "net": -15.29,
    "inBasket": true
   },
   {
@@ -515,48 +553,39 @@
    "inBasket": false
   },
   {
-   "q": "Will \"Raising The Cannons: Season 1\" be the #2 global Netflix show this week?",
-   "earned": 0.7,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -14.0,
-   "net": -13.3,
-   "inBasket": true
-  },
-  {
-   "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
-   "earned": 2.21,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -15.5,
-   "net": -13.29,
-   "inBasket": true
-  },
-  {
    "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
-   "earned": 2.54,
+   "earned": 2.63,
    "fills": 3,
    "realised": -26.0,
-   "unrealised": 18.0,
-   "net": -5.46,
+   "unrealised": 17.0,
+   "net": -6.37,
    "inBasket": true
   },
   {
    "q": "Will Alex Pereira fight Ciryl Gane next?",
-   "earned": 0.79,
+   "earned": 0.84,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -5.5,
+   "net": -4.66,
+   "inBasket": true
+  },
+  {
+   "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
+   "earned": 2.82,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -6.0,
-   "net": -5.21,
+   "net": -3.18,
    "inBasket": true
   },
   {
    "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
-   "earned": 2.53,
+   "earned": 2.71,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -5.0,
-   "net": -2.47,
+   "net": -2.29,
    "inBasket": true
   },
   {
@@ -569,13 +598,40 @@
    "inBasket": false
   },
   {
+   "q": "Next general-purpose Gemini model released by December 31, 2026?",
+   "earned": 0.01,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.01,
+   "inBasket": true
+  },
+  {
+   "q": "Will \"Raising The Cannons: Season 1\" be the #2 US Netflix show this week?",
+   "earned": 0.01,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.01,
+   "inBasket": true
+  },
+  {
+   "q": "Will the Houthis successfully target shipping by December 31, 2026?",
+   "earned": 0.01,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.01,
+   "inBasket": true
+  },
+  {
    "q": "Will MrBeast's next video get less than 30 million views on day 1?",
    "earned": 0.03,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.03,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will the Ornn H100 Index be between $2.75 and $3.00 on December 31, 2026?",
@@ -600,18 +656,18 @@
    "earned": 0.18,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.18,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will \"Dr. Seuss' The Grinch\" be the #2 US Netflix movie this week?",
    "earned": 0.29,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.29,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will \"Raising The Cannons: Season 1\" be the top US Netflix show this week?",
@@ -632,21 +688,21 @@
    "inBasket": false
   },
   {
-   "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French president",
-   "earned": 0.39,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.39,
-   "inBasket": true
-  },
-  {
    "q": "Will \"Dr. Seuss' The Grinch\" be the top US Netflix movie this week?",
    "earned": 0.46,
    "fills": 0,
    "realised": 0.0,
    "unrealised": 0,
    "net": 0.46,
+   "inBasket": false
+  },
+  {
+   "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French president",
+   "earned": 0.48,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0,
+   "net": 0.48,
    "inBasket": false
   },
   {
@@ -659,39 +715,30 @@
    "inBasket": false
   },
   {
-   "q": "Will Trump veto the chip export bill?",
-   "earned": 1.13,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 1.13,
-   "inBasket": true
-  },
-  {
    "q": "US x Iran effective ceasefire continues through January 31, 2027?",
-   "earned": 0.71,
+   "earned": 0.72,
    "fills": 1,
    "realised": 0.0,
    "unrealised": 0.5,
-   "net": 1.21,
+   "net": 1.22,
+   "inBasket": true
+  },
+  {
+   "q": "Will Trump veto the chip export bill?",
+   "earned": 1.26,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 1.26,
    "inBasket": true
   },
   {
    "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-   "earned": 2.27,
+   "earned": 2.3,
    "fills": 2,
    "realised": -0.8,
-   "unrealised": 0,
-   "net": 1.47,
-   "inBasket": false
-  },
-  {
-   "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
-   "earned": 2.82,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 1.0,
-   "net": 3.82,
+   "unrealised": 0.0,
+   "net": 1.5,
    "inBasket": true
   },
   {
@@ -699,8 +746,8 @@
    "earned": 0.75,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 6.65,
-   "net": 7.4,
+   "unrealised": 6.4,
+   "net": 7.15,
    "inBasket": true
   },
   {
@@ -708,8 +755,8 @@
    "earned": 9.05,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -1.3,
-   "net": 7.75,
+   "unrealised": -1.45,
+   "net": 7.6,
    "inBasket": true
   },
   {
