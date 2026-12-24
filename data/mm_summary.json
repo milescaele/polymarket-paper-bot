@@ -1,17 +1,17 @@
 {
- "generated": 1798118700.667514,
+ "generated": 1798118940.4183044,
  "started": 1798025239.7721448,
- "days": 1.082,
- "rewards": 145.48,
+ "days": 1.084,
+ "rewards": 145.83,
  "realised": -49.6,
- "unrealised": -29.35,
- "total": 66.53,
+ "unrealised": -31.35,
+ "total": 64.88,
  "capital": 1700.0,
- "perDay": 61.5,
+ "perDay": 59.83,
  "fills": 25,
  "rewardsByDay": {
   "2026-12-23": 95.43,
-  "2026-12-24": 50.05
+  "2026-12-24": 50.4
  },
  "markets": [
   {
@@ -32,7 +32,7 @@
    "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
    "slug": "next-gemini-neon-4pt1-released-by-december-31-2026",
    "rate": 25,
-   "mid": 0.128,
+   "mid": 0.113,
    "earned": 0.8,
    "yesPos": 100,
    "noPos": 0,
@@ -66,8 +66,8 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20261229",
    "rate": 133,
-   "mid": 0.865,
-   "earned": 3.42,
+   "mid": 0.87,
+   "earned": 3.47,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -81,7 +81,7 @@
    "slug": "b300-average-rental-price-in-december-2026-above-10pt50",
    "rate": 285,
    "mid": 0.195,
-   "earned": 3.56,
+   "earned": 3.57,
    "yesPos": 0,
    "noPos": 200,
    "quotes": {
@@ -95,7 +95,7 @@
    "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
    "rate": 285,
    "mid": 0.105,
-   "earned": 5.33,
+   "earned": 5.34,
    "yesPos": 200,
    "noPos": 0,
    "quotes": {
@@ -109,7 +109,7 @@
    "slug": "will-raising-the-cannons-season-1-be-the-2-global-netflix-show-this-week-20261229",
    "rate": 120,
    "mid": 0.61,
-   "earned": 1.95,
+   "earned": 2.03,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -123,7 +123,7 @@
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-us-netflix-movie-this-week-20261229",
    "rate": 96,
    "mid": 0.47,
-   "earned": 4.12,
+   "earned": 4.16,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -136,7 +136,7 @@
    "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
    "slug": "will-ultimate-christmas-bing-crosby-be-the-billboard-200-1-album-for-the-week-of-january-2",
    "rate": 95,
-   "mid": 0.815,
+   "mid": 0.805,
    "earned": 3.1,
    "yesPos": 0,
    "noPos": 0,
@@ -147,7 +147,7 @@
    "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
    "rate": 285,
    "mid": 0.305,
-   "earned": 1.53,
+   "earned": 1.54,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -161,11 +161,11 @@
    "slug": "will-emily-in-paris-season-6-be-the-2-us-netflix-show-this-week-20261229",
    "rate": 60,
    "mid": 0.554,
-   "earned": 0.59,
+   "earned": 0.63,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.532,
+    "bid": 0.531,
     "ask": 0.577,
     "n": 100
    }
@@ -175,7 +175,7 @@
    "slug": "will-big-walk-win-sit-back-and-relax-steam-awards-20270102",
    "rate": 56,
    "mid": 0.537,
-   "earned": 0.41,
+   "earned": 0.45,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -189,7 +189,7 @@
    "slug": "will-last-christmas-wham-be-the-billboard-hot-100-2-song-for-the-week-of-january-2",
    "rate": 32,
    "mid": 0.259,
-   "earned": 0.37,
+   "earned": 0.38,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -202,13 +202,13 @@
    "q": "Will Argentina's monthly inflation in December 2026 be between 1.7% and 1.9%?",
    "slug": "will-argentinas-monthly-inflation-in-december-2026-be-between-1pt7-and-1pt9",
    "rate": 77,
-   "mid": 0.32,
-   "earned": 0.11,
+   "mid": 0.315,
+   "earned": 0.14,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
     "bid": 0.29,
-    "ask": 0.35,
+    "ask": 0.34,
     "n": 100
    }
   }
@@ -558,36 +558,36 @@
   "dfrac": 0.5,
   "dfracB": 0.7,
   "since": 1798098540.383038,
-  "rewards": 12.92,
+  "rewards": 13.21,
   "realised": 0,
-  "unrealised": -42.15,
-  "total": -29.23,
+  "unrealised": -42.65,
+  "total": -29.44,
   "fills": 3,
   "rewardsByDay": {
-   "2026-12-24": 12.92
+   "2026-12-24": 13.21
   },
   "A_since": {
-   "rewards": 50.05,
+   "rewards": 50.4,
    "fills": 3
   }
  },
  "byMarket": [
   {
    "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
-   "earned": 5.33,
+   "earned": 5.34,
    "fills": 3,
    "realised": -20.0,
    "unrealised": -11.0,
-   "net": -25.67,
+   "net": -25.66,
    "inBasket": true
   },
   {
    "q": "Will \"Raising The Cannons: Season 1\" be the #2 global Netflix show this week?",
-   "earned": 1.95,
+   "earned": 2.03,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -22.0,
-   "net": -20.05,
+   "net": -19.97,
    "inBasket": true
   },
   {
@@ -601,20 +601,20 @@
   },
   {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
-   "earned": 4.12,
+   "earned": 4.16,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -14.0,
-   "net": -9.88,
+   "net": -9.84,
    "inBasket": true
   },
   {
    "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
-   "earned": 3.56,
+   "earned": 3.57,
    "fills": 3,
    "realised": -26.0,
    "unrealised": 17.0,
-   "net": -5.44,
+   "net": -5.43,
    "inBasket": true
   },
   {
@@ -628,11 +628,11 @@
   },
   {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
-   "earned": 3.42,
+   "earned": 3.47,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -4.5,
-   "net": -1.08,
+   "unrealised": -5.0,
+   "net": -1.53,
    "inBasket": true
   },
   {
@@ -682,11 +682,11 @@
   },
   {
    "q": "Will Argentina's monthly inflation in December 2026 be between 1.7% and 1.9%?",
-   "earned": 0.11,
+   "earned": 0.14,
    "fills": 0,
    "realised": 0.0,
    "unrealised": 0.0,
-   "net": 0.11,
+   "net": 0.14,
    "inBasket": true
   },
   {
@@ -726,15 +726,6 @@
    "inBasket": false
   },
   {
-   "q": "Will \"Big Walk\" win Sit Back and Relax at the 2026 Steam Awards?",
-   "earned": 0.41,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.41,
-   "inBasket": true
-  },
-  {
    "q": "Will \"Dr. Seuss' The Grinch\" be the #2 US Netflix movie this week?",
    "earned": 0.45,
    "fills": 0,
@@ -742,6 +733,15 @@
    "unrealised": 0,
    "net": 0.45,
    "inBasket": false
+  },
+  {
+   "q": "Will \"Big Walk\" win Sit Back and Relax at the 2026 Steam Awards?",
+   "earned": 0.45,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.45,
+   "inBasket": true
   },
   {
    "q": "Will \"Dr. Seuss' The Grinch\" be the top US Netflix movie this week?",
@@ -799,20 +799,20 @@
   },
   {
    "q": "Will \"Last Christmas - Wham!\" be the Billboard Hot 100 #2 song for the week of January 2?",
-   "earned": 1.31,
+   "earned": 1.33,
    "fills": 0,
    "realised": 0.0,
    "unrealised": 0.0,
-   "net": 1.31,
+   "net": 1.33,
    "inBasket": true
   },
   {
    "q": "Will \"Emily in Paris: Season 6\" be the #2 US Netflix show this week?",
-   "earned": 1.67,
+   "earned": 1.7,
    "fills": 0,
    "realised": 0.0,
    "unrealised": 0.0,
-   "net": 1.67,
+   "net": 1.7,
    "inBasket": true
   },
   {
@@ -838,8 +838,8 @@
    "earned": 0.8,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 3.35,
-   "net": 4.15,
+   "unrealised": 1.85,
+   "net": 2.65,
    "inBasket": true
   },
   {
@@ -853,11 +853,11 @@
   },
   {
    "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-   "earned": 5.11,
+   "earned": 5.13,
    "fills": 3,
    "realised": -0.8,
    "unrealised": 3.5,
-   "net": 7.81,
+   "net": 7.83,
    "inBasket": true
   },
   {
