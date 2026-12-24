@@ -1,17 +1,17 @@
 {
- "generated": 1798084591.0044894,
+ "generated": 1798086451.0068808,
  "started": 1798025239.7721448,
- "days": 0.687,
- "rewards": 112.64,
+ "days": 0.708,
+ "rewards": 113.74,
  "realised": -44.6,
- "unrealised": -30.25,
- "total": 37.79,
+ "unrealised": -43.35,
+ "total": 25.79,
  "capital": 1700.0,
- "perDay": 55.01,
+ "perDay": 36.4,
  "fills": 22,
  "rewardsByDay": {
   "2026-12-23": 95.43,
-  "2026-12-24": 17.21
+  "2026-12-24": 18.31
  },
  "markets": [
   {
@@ -32,7 +32,7 @@
    "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
    "slug": "next-gemini-neon-4pt1-released-by-december-31-2026",
    "rate": 25,
-   "mid": 0.095,
+   "mid": 0.145,
    "earned": 0.75,
    "yesPos": 100,
    "noPos": 0,
@@ -43,7 +43,7 @@
    "slug": "will-alex-pereira-fight-ciryl-gane-next",
    "rate": 44,
    "mid": 0.485,
-   "earned": 0.6,
+   "earned": 0.62,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -56,17 +56,21 @@
    "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
    "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt7-and-2pt9",
    "rate": 124,
-   "mid": 0.636,
-   "earned": 8.33,
+   "mid": 0.625,
+   "earned": 8.35,
    "yesPos": 100,
    "noPos": 0,
-   "quotes": null
+   "quotes": {
+    "bid": null,
+    "ask": 0.647,
+    "n": 100
+   }
   },
   {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20261229",
    "rate": 133,
-   "mid": 0.875,
+   "mid": 0.925,
    "earned": 2.67,
    "yesPos": 0,
    "noPos": 100,
@@ -76,12 +80,12 @@
    "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
    "slug": "b300-average-rental-price-in-december-2026-above-10pt50",
    "rate": 285,
-   "mid": 0.235,
-   "earned": 1.74,
+   "mid": 0.22,
+   "earned": 1.79,
    "yesPos": 0,
    "noPos": 200,
    "quotes": {
-    "bid": 0.21,
+    "bid": 0.19,
     "ask": null,
     "n": 200
    }
@@ -90,13 +94,13 @@
    "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
    "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
    "rate": 285,
-   "mid": 0.16,
-   "earned": 3.69,
+   "mid": 0.155,
+   "earned": 3.92,
    "yesPos": 200,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.19,
+    "ask": 0.18,
     "n": 200
    }
   },
@@ -104,7 +108,7 @@
    "q": "Will \"Raising The Cannons: Season 1\" be the #2 global Netflix show this week?",
    "slug": "will-raising-the-cannons-season-1-be-the-2-global-netflix-show-this-week-20261229",
    "rate": 118,
-   "mid": 0.545,
+   "mid": 0.55,
    "earned": 0.48,
    "yesPos": 0,
    "noPos": 100,
@@ -114,7 +118,7 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-us-netflix-movie-this-week-20261229",
    "rate": 96,
-   "mid": 0.4,
+   "mid": 0.56,
    "earned": 1.19,
    "yesPos": 0,
    "noPos": 100,
@@ -124,69 +128,85 @@
    "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
    "slug": "will-ultimate-christmas-bing-crosby-be-the-billboard-200-1-album-for-the-week-of-january-2",
    "rate": 95,
-   "mid": 0.365,
-   "earned": 0.12,
+   "mid": 0.39,
+   "earned": 0.19,
    "yesPos": 100,
    "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Will \"Dr. Seuss' The Grinch\" be the top US Netflix movie this week?",
-   "slug": "will-dr-seuss-the-grinch-be-the-top-us-netflix-movie-this-week-20261229",
-   "rate": 101,
-   "mid": 0.485,
-   "earned": 0.01,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-   "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
-   "rate": 285,
-   "mid": 0.558,
-   "earned": 0.39,
-   "yesPos": 0,
-   "noPos": 0,
    "quotes": {
-    "bid": 0.535,
-    "ask": 0.581,
+    "bid": null,
+    "ask": 0.43,
     "n": 100
    }
   },
   {
-   "q": "Will \"The Murder of JonBen\u00e9t Ramsey: Limited Series\" be the #2 global Netflix show this we",
-   "slug": "will-the-murder-of-jonbenet-ramsey-limited-series-be-the-2-global-netflix-show-this-week-20261229",
-   "rate": 72,
-   "mid": 0.365,
-   "earned": 0.08,
+   "q": "Will \"Give Me Some Sugah\" be the #2 global Netflix movie this week?",
+   "slug": "will-give-me-some-sugah-be-the-2-global-netflix-movie-this-week-20261229",
+   "rate": 75,
+   "mid": 0.42,
+   "earned": 0.04,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": null
+   "quotes": {
+    "bid": 0.38,
+    "ask": 0.46,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will Donald Trump publicly insult Kevin Warsh by June 30, 2027?",
+   "slug": "trump-publicly-insults-warsh-by-june-30-2027",
+   "rate": 50,
+   "mid": 0.2,
+   "earned": 0.06,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.16,
+    "ask": 0.24,
+    "n": 100
+   }
   },
   {
    "q": "Will Trump veto the chip export bill?",
    "slug": "will-trump-veto-the-chip-export-bill",
    "rate": 100,
-   "mid": 0.75,
-   "earned": 0.27,
+   "mid": 0.73,
+   "earned": 0.05,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.71,
-    "ask": 0.79,
+    "bid": 0.69,
+    "ask": 0.77,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will the median home value in Miami be between $830,000 and $851,000 on December 31?",
+   "slug": "will-the-median-home-value-in-miami-be-between-830000-and-851000-on-december-31-2026",
+   "rate": 105,
+   "mid": 0.616,
+   "earned": 0.07,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.593,
+    "ask": 0.639,
     "n": 100
    }
   },
   {
    "q": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $3",
    "slug": "will-the-total-domestic-gross-for-the-hunger-games-sunrise-on-the-reaping-be-between-320m-and-340m-by-december-31",
-   "rate": 24,
-   "mid": 0.386,
-   "earned": 0.08,
+   "rate": 51,
+   "mid": 0.401,
+   "earned": 0.06,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": null
+   "quotes": {
+    "bid": 0.378,
+    "ask": 0.424,
+    "n": 100
+   }
   }
  ],
  "markout1h": {
