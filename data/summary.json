@@ -1,5 +1,5 @@
 {
- "generated": 1798139622.9283345,
+ "generated": 1798140172.0433986,
  "stake": 10.0,
  "resetAt": 1798020600,
  "active": [
@@ -7,7 +7,7 @@
  ],
  "all": {
   "late_fav|default": {
-   "trades": 221,
+   "trades": 222,
    "settled": 221,
    "wins": 215,
    "pnl": 30.59,
@@ -17,7 +17,7 @@
    "hit": 0.9729
   },
   "late_fav|tuned": {
-   "trades": 134,
+   "trades": 135,
    "settled": 134,
    "wins": 131,
    "pnl": 23.86,
@@ -30,16 +30,16 @@
  "last24h": {
   "late_fav|default": {
    "trades": 157,
-   "settled": 157,
-   "wins": 152,
-   "pnl": 14.53,
-   "staked": 1570.0,
-   "fees": 3.36,
-   "roi": 0.0093,
-   "hit": 0.9682
+   "settled": 156,
+   "wins": 151,
+   "pnl": 14.24,
+   "staked": 1560.0,
+   "fees": 3.35,
+   "roi": 0.0091,
+   "hit": 0.9679
   },
   "late_fav|tuned": {
-   "trades": 88,
+   "trades": 89,
    "settled": 88,
    "wins": 85,
    "pnl": 4.53,
@@ -400,7 +400,7 @@
  ],
  "health": {
   "run_started": 1798119754.9115498,
-  "loops": 19845,
+  "loops": 20394,
   "errors": 2,
   "last_error": "16:55:10 ReadTimeout: HTTPSConnectionPool(host='gamma-api.polymarket.com', port=443): Read timed out. (read timeout=10)"
  }
