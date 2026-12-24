@@ -1,29 +1,29 @@
 {
- "generated": 1798071367.6012337,
+ "generated": 1798073178.7768815,
  "started": 1798025239.7721448,
- "days": 0.534,
- "rewards": 97.48,
+ "days": 0.555,
+ "rewards": 99.62,
  "realised": -44.6,
- "unrealised": -14.25,
- "total": 38.63,
+ "unrealised": -20.5,
+ "total": 34.52,
  "capital": 1700.0,
- "perDay": 72.36,
- "fills": 19,
+ "perDay": 62.21,
+ "fills": 20,
  "rewardsByDay": {
   "2026-12-23": 95.43,
-  "2026-12-24": 2.05
+  "2026-12-24": 4.19
  },
  "markets": [
   {
    "q": "US x Iran effective ceasefire continues through January 31, 2027?",
    "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
    "rate": 100,
-   "mid": 0.395,
-   "earned": 0.54,
+   "mid": 0.39,
+   "earned": 0.55,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.37,
+    "bid": 0.36,
     "ask": null,
     "n": 100
    }
@@ -32,7 +32,7 @@
    "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
    "slug": "next-gemini-neon-4pt1-released-by-december-31-2026",
    "rate": 25,
-   "mid": 0.102,
+   "mid": 0.104,
    "earned": 0.75,
    "yesPos": 100,
    "noPos": 0,
@@ -42,42 +42,46 @@
    "q": "Will Alex Pereira fight Ciryl Gane next?",
    "slug": "will-alex-pereira-fight-ciryl-gane-next",
    "rate": 44,
-   "mid": 0.485,
-   "earned": 0.48,
+   "mid": 0.49,
+   "earned": 0.49,
    "yesPos": 100,
    "noPos": 0,
-   "quotes": null
+   "quotes": {
+    "bid": null,
+    "ask": 0.52,
+    "n": 100
+   }
   },
   {
    "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
    "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt7-and-2pt9",
    "rate": 124,
-   "mid": 0.569,
-   "earned": 7.53,
+   "mid": 0.595,
+   "earned": 8.33,
    "yesPos": 100,
    "noPos": 0,
-   "quotes": {
-    "bid": null,
-    "ask": 0.591,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20261229",
    "rate": 133,
    "mid": 0.88,
-   "earned": 1.78,
+   "earned": 1.91,
    "yesPos": 0,
    "noPos": 100,
-   "quotes": null
+   "quotes": {
+    "bid": 0.84,
+    "ask": null,
+    "n": 100
+   }
   },
   {
    "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
    "slug": "b300-average-rental-price-in-december-2026-above-10pt50",
    "rate": 285,
    "mid": 0.285,
-   "earned": 0.88,
+   "earned": 1.07,
    "yesPos": 0,
    "noPos": 200,
    "quotes": {
@@ -91,115 +95,127 @@
    "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
    "rate": 285,
    "mid": 0.155,
-   "earned": 1.49,
+   "earned": 1.58,
    "yesPos": 200,
    "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Will PPI YoY be 5.2% or less in December?",
-   "slug": "will-ppi-yoy-be-5pt2-or-less-in-december",
-   "rate": 151,
-   "mid": 0.51,
-   "earned": 0.29,
-   "yesPos": 0,
-   "noPos": 0,
    "quotes": {
-    "bid": 0.48,
-    "ask": 0.54,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will \"Dr. Seuss' The Grinch\" be the #2 US Netflix movie this week?",
-   "slug": "will-dr-seuss-the-grinch-be-the-2-us-netflix-movie-this-week-20261229",
-   "rate": 76,
-   "mid": 0.37,
-   "earned": 0.27,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.33,
-    "ask": 0.41,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will \"The Murder of JonBen\u00e9t Ramsey: Limited Series\" be the #2 global Netflix show this we",
-   "slug": "will-the-murder-of-jonbenet-ramsey-limited-series-be-the-2-global-netflix-show-this-week-20261229",
-   "rate": 86,
-   "mid": 0.39,
-   "earned": 0.05,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Will there be at least 10200 measles cases in the U.S. in 2026?",
-   "slug": "will-there-be-at-least-10200-measles-cases-in-the-uptspt-in-2026",
-   "rate": 50,
-   "mid": 0.37,
-   "earned": 0.22,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.33,
-    "ask": 0.41,
-    "n": 100
+    "bid": null,
+    "ask": 0.18,
+    "n": 200
    }
   },
   {
    "q": "Will \"Raising The Cannons: Season 1\" be the #2 global Netflix show this week?",
    "slug": "will-raising-the-cannons-season-1-be-the-2-global-netflix-show-this-week-20261229",
    "rate": 77,
-   "mid": 0.35,
-   "earned": 0.19,
+   "mid": 0.49,
+   "earned": 0.23,
+   "yesPos": 0,
+   "noPos": 100,
+   "quotes": null
+  },
+  {
+   "q": "Will \"Dr. Seuss' The Grinch\" be the top US Netflix movie this week?",
+   "slug": "will-dr-seuss-the-grinch-be-the-top-us-netflix-movie-this-week-20261229",
+   "rate": 104,
+   "mid": 0.62,
+   "earned": 0.02,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.31,
-    "ask": 0.39,
+    "bid": 0.58,
+    "ask": 0.66,
     "n": 100
    }
   },
   {
-   "q": "Will Viper's Worlds 2026 skin be Ezreal?",
-   "slug": "will-vipers-worlds-2026-skin-be-ezreal",
-   "rate": 20,
-   "mid": 0.665,
+   "q": "Will Trump veto the chip export bill?",
+   "slug": "will-trump-veto-the-chip-export-bill",
+   "rate": 100,
+   "mid": 0.7,
    "earned": 0.02,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": null
+   "quotes": {
+    "bid": 0.66,
+    "ask": 0.74,
+    "n": 100
+   }
   },
   {
-   "q": "Will LYON win the LCS 2027 season?",
-   "slug": "will-lyon-win-the-lcs-2027-season",
-   "rate": 41,
-   "mid": 0.46,
-   "earned": 0.06,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Will \"Give Me Some Sugah\" be the #2 US Netflix movie this week?",
-   "slug": "will-give-me-some-sugah-be-the-2-us-netflix-movie-this-week-20261229",
-   "rate": 55,
-   "mid": 0.275,
-   "earned": 0.17,
+   "q": "Will the Houthis successfully target shipping by December 31, 2026?",
+   "slug": "will-the-houthis-successfully-target-shipping-by-december-31-2026",
+   "rate": 100,
+   "mid": 0.405,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.24,
-    "ask": 0.31,
+    "bid": 0.37,
+    "ask": 0.44,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will there be at least 10200 measles cases in the U.S. in 2026?",
+   "slug": "will-there-be-at-least-10200-measles-cases-in-the-uptspt-in-2026",
+   "rate": 50,
+   "mid": 0.37,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.33,
+    "ask": 0.41,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
+   "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
+   "rate": 285,
+   "mid": 0.56,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.537,
+    "ask": 0.583,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will there be at least 10400 measles cases in the U.S. in 2026?",
+   "slug": "will-there-be-at-least-10400-measles-cases-in-the-uptspt-in-2026",
+   "rate": 50,
+   "mid": 0.19,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.15,
+    "ask": 0.23,
+    "n": 100
+   }
+  },
+  {
+   "q": "Next general-purpose Gemini model released by January 15, 2027?",
+   "slug": "next-general-purpose-gemini-model-released-by-january-15-2027-20261219",
+   "rate": 30,
+   "mid": 0.66,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.62,
+    "ask": 0.7,
     "n": 100
    }
   }
  ],
  "markout1h": {
-  "n": 12,
-  "avg": -0.0185
+  "n": 14,
+  "avg": -0.0165
  },
  "recentFills": [
   {
@@ -287,7 +303,8 @@
    "side": "NO",
    "price": 0.372,
    "n": 100,
-   "why": "best bid 0.644 >= our ask"
+   "why": "best bid 0.644 >= our ask",
+   "markout": 0.0685
   },
   {
    "ts": 1798040300.081085,
@@ -306,7 +323,8 @@
    "side": "YES",
    "price": 0.636,
    "n": 100,
-   "why": "best ask 0.617 <= our bid"
+   "why": "best ask 0.617 <= our bid",
+   "markout": -0.0765
   },
   {
    "ts": 1798044380.0790784,
@@ -390,6 +408,16 @@
    "n": 200,
    "why": "best ask 0.16 <= our bid",
    "mid": 0.155
+  },
+  {
+   "ts": 1798072207.5989144,
+   "cid": "0x020af004b10858961833d6ac13f29b6605008000000000000000000000000a00",
+   "q": "Will \"Raising The Cannons: Season 1\" be the #2 global Netflix show this week?",
+   "side": "NO",
+   "price": 0.61,
+   "n": 100,
+   "why": "best bid 0.4 >= our ask",
+   "mid": 0.45
   }
  ],
  "closed": [
