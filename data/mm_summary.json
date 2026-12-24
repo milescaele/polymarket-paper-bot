@@ -1,17 +1,17 @@
 {
- "generated": 1798147983.9126256,
+ "generated": 1798148005.9090307,
  "started": 1798025239.7721448,
  "days": 1.421,
- "rewards": 162.3,
+ "rewards": 162.38,
  "realised": -43.6,
- "unrealised": 1.85,
- "total": 120.55,
+ "unrealised": 1.8,
+ "total": 120.58,
  "capital": 1700.0,
  "perDay": 84.86,
  "fills": 31,
  "rewardsByDay": {
   "2026-12-23": 95.43,
-  "2026-12-24": 66.87
+  "2026-12-24": 66.95
  },
  "markets": [
   {
@@ -60,7 +60,7 @@
    "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
    "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt7-and-2pt9",
    "rate": 124,
-   "mid": 0.59,
+   "mid": 0.589,
    "earned": 9.25,
    "yesPos": 100,
    "noPos": 0,
@@ -115,7 +115,7 @@
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-us-netflix-movie-this-week-20261229",
    "rate": 96,
    "mid": 0.155,
-   "earned": 5.3,
+   "earned": 5.34,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -129,7 +129,7 @@
    "slug": "will-ultimate-christmas-bing-crosby-be-the-billboard-200-1-album-for-the-week-of-january-2",
    "rate": 100,
    "mid": 0.75,
-   "earned": 4.57,
+   "earned": 4.58,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -173,30 +173,30 @@
    "quotes": null
   },
   {
-   "q": "Will Mexico\u2019s December unemployment rate be between 2.6% and 2.7%?",
-   "slug": "will-mexicos-december-unemployment-rate-be-between-2pt6-and-2pt7",
-   "rate": 94,
-   "mid": 0.42,
-   "earned": 0.23,
+   "q": "Will UMich Consumer Sentiment be between 55.0 and 57.9 in January?",
+   "slug": "will-umich-consumer-sentiment-be-between-55pt0-and-57pt9-in-january",
+   "rate": 61,
+   "mid": 0.3,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.39,
-    "ask": 0.45,
+    "bid": 0.27,
+    "ask": 0.33,
     "n": 100
    }
   },
   {
-   "q": "CIRG publishes a second statement by January 31, 2027?",
-   "slug": "cirg-publishes-a-second-statement-by-january-31-2027",
-   "rate": 50,
-   "mid": 0.295,
-   "earned": 0.13,
+   "q": "Will UMich Consumer Sentiment be between 58.0 and 60.9 in January?",
+   "slug": "will-umich-consumer-sentiment-be-between-58pt0-and-60pt9-in-january",
+   "rate": 51,
+   "mid": 0.255,
+   "earned": 0.02,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.26,
-    "ask": 0.33,
+    "bid": 0.23,
+    "ask": 0.28,
     "n": 100
    }
   }
@@ -625,16 +625,16 @@
   "dfrac": 0.5,
   "dfracB": 0.7,
   "since": 1798098540.383038,
-  "rewards": 18.08,
+  "rewards": 18.09,
   "realised": 0.0,
   "unrealised": -49.2,
-  "total": -31.12,
+  "total": -31.11,
   "fills": 8,
   "rewardsByDay": {
-   "2026-12-24": 18.08
+   "2026-12-24": 18.09
   },
   "A_since": {
-   "rewards": 66.87,
+   "rewards": 66.95,
    "fills": 9
   }
  },
@@ -677,11 +677,11 @@
   },
   {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
-   "earned": 5.3,
+   "earned": 5.34,
    "fills": 2,
    "realised": -10.0,
    "unrealised": 0.0,
-   "net": -4.7,
+   "net": -4.66,
    "inBasket": true
   },
   {
@@ -721,6 +721,15 @@
    "inBasket": false
   },
   {
+   "q": "Will UMich Consumer Sentiment be between 55.0 and 57.9 in January?",
+   "earned": 0.01,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.01,
+   "inBasket": true
+  },
+  {
    "q": "Will Mexico\u2019s December unemployment rate be greater than or equal to 2.8%?",
    "earned": 0.02,
    "fills": 0,
@@ -728,6 +737,15 @@
    "unrealised": 0,
    "net": 0.02,
    "inBasket": false
+  },
+  {
+   "q": "Will UMich Consumer Sentiment be between 58.0 and 60.9 in January?",
+   "earned": 0.02,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.02,
+   "inBasket": true
   },
   {
    "q": "Will MrBeast's next video get less than 30 million views on day 1?",
@@ -806,9 +824,9 @@
    "earned": 0.13,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.13,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will Argentina's monthly inflation in December 2026 be between 1.7% and 1.9%?",
@@ -833,9 +851,9 @@
    "earned": 0.23,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.23,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will \"How to Fish\" win Better With Friends at the 2026 Steam Awards?",
@@ -1028,11 +1046,11 @@
   },
   {
    "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
-   "earned": 4.57,
+   "earned": 4.58,
    "fills": 2,
    "realised": -1.0,
    "unrealised": 0.0,
-   "net": 3.57,
+   "net": 3.58,
    "inBasket": true
   },
   {
@@ -1040,8 +1058,8 @@
    "earned": 9.25,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -0.95,
-   "net": 8.3,
+   "unrealised": -1.0,
+   "net": 8.25,
    "inBasket": true
   },
   {
