@@ -1,17 +1,17 @@
 {
- "generated": 1798075267.2826889,
+ "generated": 1798075301.5758219,
  "started": 1798025239.7721448,
  "days": 0.579,
- "rewards": 102.12,
+ "rewards": 102.27,
  "realised": -44.6,
- "unrealised": -19.35,
- "total": 38.17,
+ "unrealised": -17.3,
+ "total": 40.37,
  "capital": 1700.0,
- "perDay": 65.93,
+ "perDay": 69.67,
  "fills": 20,
  "rewardsByDay": {
   "2026-12-23": 95.43,
-  "2026-12-24": 6.69
+  "2026-12-24": 6.83
  },
  "markets": [
   {
@@ -60,7 +60,7 @@
    "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
    "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt7-and-2pt9",
    "rate": 124,
-   "mid": 0.592,
+   "mid": 0.593,
    "earned": 8.33,
    "yesPos": 100,
    "noPos": 0,
@@ -80,7 +80,7 @@
    "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
    "slug": "b300-average-rental-price-in-december-2026-above-10pt50",
    "rate": 285,
-   "mid": 0.26,
+   "mid": 0.25,
    "earned": 1.21,
    "yesPos": 0,
    "noPos": 200,
@@ -91,7 +91,7 @@
    "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
    "rate": 285,
    "mid": 0.155,
-   "earned": 1.8,
+   "earned": 1.82,
    "yesPos": 200,
    "noPos": 0,
    "quotes": {
@@ -105,7 +105,7 @@
    "slug": "will-raising-the-cannons-season-1-be-the-2-global-netflix-show-this-week-20261229",
    "rate": 77,
    "mid": 0.48,
-   "earned": 0.47,
+   "earned": 0.48,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -115,11 +115,67 @@
    }
   },
   {
+   "q": "Will Trump veto the chip export bill?",
+   "slug": "will-trump-veto-the-chip-export-bill",
+   "rate": 100,
+   "mid": 0.69,
+   "earned": 0.03,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.65,
+    "ask": 0.73,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will the median home value in Miami be between $851,000 and $870,000 on December 31?",
+   "slug": "will-the-median-home-value-in-miami-be-between-851000-and-870000-on-december-31-2026",
+   "rate": 88,
+   "mid": 0.342,
+   "earned": 0.03,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.319,
+    "ask": 0.365,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will Donald Trump publicly insult Kevin Warsh by June 30, 2027?",
+   "slug": "trump-publicly-insults-warsh-by-june-30-2027",
+   "rate": 50,
+   "mid": 0.27,
+   "earned": 0.02,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.23,
+    "ask": 0.31,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
+   "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-us-netflix-movie-this-week-20261229",
+   "rate": 83,
+   "mid": 0.3,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.26,
+    "ask": 0.34,
+    "n": 100
+   }
+  },
+  {
    "q": "Will \"Dr. Seuss' The Grinch\" be the top US Netflix movie this week?",
    "slug": "will-dr-seuss-the-grinch-be-the-top-us-netflix-movie-this-week-20261229",
-   "rate": 104,
+   "rate": 110,
    "mid": 0.61,
-   "earned": 0.07,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -129,30 +185,16 @@
    }
   },
   {
-   "q": "Will Trump veto the chip export bill?",
-   "slug": "will-trump-veto-the-chip-export-bill",
-   "rate": 100,
-   "mid": 0.685,
-   "earned": 0.54,
+   "q": "By Dec 31, 2027: \u2191 40%",
+   "slug": "will-the-kospi-close-at-or-above-745977-by-december-31-2027",
+   "rate": 40,
+   "mid": 0.28,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.65,
-    "ask": 0.72,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will the Houthis successfully target shipping by December 31, 2026?",
-   "slug": "will-the-houthis-successfully-target-shipping-by-december-31-2026",
-   "rate": 100,
-   "mid": 0.41,
-   "earned": 0.17,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.37,
-    "ask": 0.45,
+    "bid": 0.24,
+    "ask": 0.32,
     "n": 100
    }
   },
@@ -161,7 +203,7 @@
    "slug": "will-there-be-at-least-10200-measles-cases-in-the-uptspt-in-2026",
    "rate": 50,
    "mid": 0.36,
-   "earned": 0.32,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -169,44 +211,6 @@
     "ask": 0.4,
     "n": 100
    }
-  },
-  {
-   "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-   "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
-   "rate": 285,
-   "mid": 0.552,
-   "earned": 0.35,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.529,
-    "ask": 0.574,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will there be at least 10400 measles cases in the U.S. in 2026?",
-   "slug": "will-there-be-at-least-10400-measles-cases-in-the-uptspt-in-2026",
-   "rate": 50,
-   "mid": 0.18,
-   "earned": 0.1,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.14,
-    "ask": 0.22,
-    "n": 100
-   }
-  },
-  {
-   "q": "Next general-purpose Gemini model released by January 15, 2027?",
-   "slug": "next-general-purpose-gemini-model-released-by-january-15-2027-20261219",
-   "rate": 30,
-   "mid": 0.655,
-   "earned": 0.14,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
   }
  ],
  "markout1h": {
