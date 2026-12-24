@@ -1,29 +1,29 @@
 {
- "generated": 1798129444.1962378,
+ "generated": 1798131255.7644114,
  "started": 1798025239.7721448,
- "days": 1.206,
- "rewards": 147.1,
+ "days": 1.227,
+ "rewards": 148.47,
  "realised": -37.6,
- "unrealised": -28.55,
- "total": 80.95,
+ "unrealised": -33.95,
+ "total": 76.92,
  "capital": 1700.0,
- "perDay": 67.12,
+ "perDay": 62.69,
  "fills": 27,
  "rewardsByDay": {
   "2026-12-23": 95.43,
-  "2026-12-24": 51.67
+  "2026-12-24": 53.04
  },
  "markets": [
   {
    "q": "US x Iran effective ceasefire continues through January 31, 2027?",
    "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
    "rate": 100,
-   "mid": 0.4,
-   "earned": 0.77,
+   "mid": 0.41,
+   "earned": 0.78,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.37,
+    "bid": 0.38,
     "ask": null,
     "n": 100
    }
@@ -33,7 +33,7 @@
    "slug": "next-gemini-neon-4pt1-released-by-december-31-2026",
    "rate": 25,
    "mid": 0.119,
-   "earned": 0.85,
+   "earned": 1.02,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -46,17 +46,21 @@
    "q": "Will Alex Pereira fight Ciryl Gane next?",
    "slug": "will-alex-pereira-fight-ciryl-gane-next",
    "rate": 44,
-   "mid": 0.505,
-   "earned": 0.96,
+   "mid": 0.485,
+   "earned": 1.04,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": null
+   "quotes": {
+    "bid": 0.46,
+    "ask": 0.51,
+    "n": 100
+   }
   },
   {
    "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
    "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt7-and-2pt9",
    "rate": 124,
-   "mid": 0.592,
+   "mid": 0.594,
    "earned": 9.08,
    "yesPos": 100,
    "noPos": 0,
@@ -66,7 +70,7 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20261229",
    "rate": 133,
-   "mid": 0.875,
+   "mid": 0.915,
    "earned": 3.47,
    "yesPos": 0,
    "noPos": 100,
@@ -76,13 +80,13 @@
    "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
    "slug": "b300-average-rental-price-in-december-2026-above-10pt50",
    "rate": 285,
-   "mid": 0.125,
-   "earned": 3.81,
+   "mid": 0.115,
+   "earned": 4.43,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.1,
-    "ask": 0.15,
+    "bid": 0.09,
+    "ask": 0.14,
     "n": 200
    }
   },
@@ -91,7 +95,7 @@
    "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
    "rate": 285,
    "mid": 0.105,
-   "earned": 5.35,
+   "earned": 5.38,
    "yesPos": 200,
    "noPos": 0,
    "quotes": {
@@ -104,7 +108,7 @@
    "q": "Will \"Raising The Cannons: Season 1\" be the #2 global Netflix show this week?",
    "slug": "will-raising-the-cannons-season-1-be-the-2-global-netflix-show-this-week-20261229",
    "rate": 120,
-   "mid": 0.59,
+   "mid": 0.595,
    "earned": 2.03,
    "yesPos": 0,
    "noPos": 100,
@@ -124,7 +128,7 @@
    "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
    "slug": "will-ultimate-christmas-bing-crosby-be-the-billboard-200-1-album-for-the-week-of-january-2",
    "rate": 95,
-   "mid": 0.795,
+   "mid": 0.815,
    "earned": 3.1,
    "yesPos": 0,
    "noPos": 0,
@@ -134,68 +138,76 @@
    "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
    "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
    "rate": 285,
-   "mid": 0.279,
-   "earned": 1.57,
+   "mid": 0.28,
+   "earned": 1.62,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.256,
+    "bid": 0.257,
     "ask": null,
     "n": 100
    }
   },
   {
-   "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the #2 US Netflix movie this week?",
-   "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-2-us-netflix-movie-this-week-20261229",
-   "rate": 123,
-   "mid": 0.73,
-   "earned": 0.43,
+   "q": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
+   "slug": "will-anthropics-valuation-hit-high-2pt25t-by-december-31",
+   "rate": 100,
+   "mid": 0.453,
+   "earned": 0.04,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.42,
+    "ask": 0.486,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will India\u2019s Unemployment Rate increase in December?",
+   "slug": "will-indias-unemployment-rate-increase-in-december",
+   "rate": 106,
+   "mid": 0.52,
+   "earned": 0.02,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.49,
+    "ask": 0.55,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will the Houthis successfully target shipping by December 31, 2026?",
+   "slug": "will-the-houthis-successfully-target-shipping-by-december-31-2026",
+   "rate": 100,
+   "mid": 0.495,
+   "earned": 0.02,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.46,
+    "ask": 0.53,
+    "n": 100
+   }
+  },
+  {
+   "q": "Next Grok Model (4.8+) released by December 31, 2026?",
+   "slug": "next-grok-model-4pt8-released-by-december-31-2026",
+   "rate": 50,
+   "mid": 0.725,
+   "earned": 0.02,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
     "bid": 0.69,
-    "ask": 0.77,
+    "ask": 0.76,
     "n": 100
    }
-  },
-  {
-   "q": "Will JOLTS Job Openings be below 7.4M in November?",
-   "slug": "will-jolts-job-openings-be-below-7pt4m-in-november",
-   "rate": 79,
-   "mid": 0.33,
-   "earned": 0.03,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Will \"Dr. Seuss' The Grinch\" be the #2 US Netflix movie this week?",
-   "slug": "will-dr-seuss-the-grinch-be-the-2-us-netflix-movie-this-week-20261229",
-   "rate": 77,
-   "mid": 0.215,
-   "earned": 0.21,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.18,
-    "ask": 0.25,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will \"How to Fish\" win Better With Friends at the 2026 Steam Awards?",
-   "slug": "will-how-to-fish-win-better-with-friends-steam-awards-20270102",
-   "rate": 48,
-   "mid": 0.81,
-   "earned": 0.27,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
   }
  ],
  "markout1h": {
-  "n": 21,
-  "avg": -0.0404
+  "n": 23,
+  "avg": -0.0499
  },
  "recentFills": [
   {
@@ -464,7 +476,8 @@
    "price": 0.17,
    "n": 200,
    "why": "best ask 0.14 <= our bid",
-   "mid": 0.135
+   "mid": 0.135,
+   "markout": -0.055
   },
   {
    "ts": 1798127595.5049138,
@@ -474,7 +487,8 @@
    "price": 0.43,
    "n": 100,
    "why": "best ask 0.24 <= our bid",
-   "mid": 0.195
+   "mid": 0.195,
+   "markout": -0.245
   }
  ],
  "closed": [
@@ -575,27 +589,27 @@
   "dfrac": 0.5,
   "dfracB": 0.7,
   "since": 1798098540.383038,
-  "rewards": 13.6,
+  "rewards": 13.91,
   "realised": 0,
-  "unrealised": -67.45,
-  "total": -53.85,
+  "unrealised": -69.45,
+  "total": -55.54,
   "fills": 5,
   "rewardsByDay": {
-   "2026-12-24": 13.6
+   "2026-12-24": 13.91
   },
   "A_since": {
-   "rewards": 51.67,
+   "rewards": 53.04,
    "fills": 5
   }
  },
  "byMarket": [
   {
    "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
-   "earned": 5.35,
+   "earned": 5.38,
    "fills": 3,
    "realised": -20.0,
    "unrealised": -11.0,
-   "net": -25.65,
+   "net": -25.62,
    "inBasket": true
   },
   {
@@ -603,8 +617,8 @@
    "earned": 2.03,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -20.0,
-   "net": -17.97,
+   "unrealised": -20.5,
+   "net": -18.47,
    "inBasket": true
   },
   {
@@ -617,6 +631,15 @@
    "inBasket": false
   },
   {
+   "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
+   "earned": 3.47,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -9.5,
+   "net": -6.03,
+   "inBasket": true
+  },
+  {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
    "earned": 4.16,
    "fills": 2,
@@ -627,29 +650,20 @@
   },
   {
    "q": "Will Alex Pereira fight Ciryl Gane next?",
-   "earned": 0.96,
+   "earned": 1.04,
    "fills": 2,
    "realised": -4.0,
    "unrealised": 0.0,
-   "net": -3.04,
+   "net": -2.96,
    "inBasket": true
   },
   {
-   "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
-   "earned": 3.47,
+   "q": "US x Iran effective ceasefire continues through January 31, 2027?",
+   "earned": 0.78,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -5.5,
-   "net": -2.03,
-   "inBasket": true
-  },
-  {
-   "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
-   "earned": 3.81,
-   "fills": 4,
-   "realised": -4.0,
-   "unrealised": 0.0,
-   "net": -0.19,
+   "unrealised": -1.0,
+   "net": -0.22,
    "inBasket": true
   },
   {
@@ -662,6 +676,24 @@
    "inBasket": false
   },
   {
+   "q": "Will India\u2019s Unemployment Rate increase in December?",
+   "earned": 0.02,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.02,
+   "inBasket": true
+  },
+  {
+   "q": "Next Grok Model (4.8+) released by December 31, 2026?",
+   "earned": 0.02,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.02,
+   "inBasket": true
+  },
+  {
    "q": "Will MrBeast's next video get less than 30 million views on day 1?",
    "earned": 0.03,
    "fills": 0,
@@ -671,15 +703,6 @@
    "inBasket": false
   },
   {
-   "q": "Will JOLTS Job Openings be below 7.4M in November?",
-   "earned": 0.03,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.03,
-   "inBasket": true
-  },
-  {
    "q": "Will the Ornn H100 Index be between $2.75 and $3.00 on December 31, 2026?",
    "earned": 0.04,
    "fills": 0,
@@ -687,6 +710,24 @@
    "unrealised": 0,
    "net": 0.04,
    "inBasket": false
+  },
+  {
+   "q": "Will JOLTS Job Openings be below 7.4M in November?",
+   "earned": 0.04,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0,
+   "net": 0.04,
+   "inBasket": false
+  },
+  {
+   "q": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
+   "earned": 0.04,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.04,
+   "inBasket": true
   },
   {
    "q": "Next general-purpose Gemini model released by December 31, 2026?",
@@ -720,9 +761,9 @@
    "earned": 0.27,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.27,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will \"Raising The Cannons: Season 1\" be the top US Netflix show this week?",
@@ -761,10 +802,10 @@
    "inBasket": false
   },
   {
-   "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the #2 US Netflix movie this week?",
-   "earned": 0.43,
-   "fills": 0,
-   "realised": 0.0,
+   "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+   "earned": 4.43,
+   "fills": 4,
+   "realised": -4.0,
    "unrealised": 0.0,
    "net": 0.43,
    "inBasket": true
@@ -807,30 +848,30 @@
   },
   {
    "q": "Will the Houthis successfully target shipping by December 31, 2026?",
-   "earned": 0.6,
+   "earned": 0.62,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.62,
+   "inBasket": true
+  },
+  {
+   "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the #2 US Netflix movie this week?",
+   "earned": 0.62,
    "fills": 0,
    "realised": 0.0,
    "unrealised": 0,
-   "net": 0.6,
+   "net": 0.62,
    "inBasket": false
   },
   {
    "q": "Will \"Dr. Seuss' The Grinch\" be the #2 US Netflix movie this week?",
-   "earned": 0.65,
+   "earned": 0.77,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.65,
-   "inBasket": true
-  },
-  {
-   "q": "US x Iran effective ceasefire continues through January 31, 2027?",
-   "earned": 0.77,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.77,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will \"The Murder of JonBen\u00e9t Ramsey: Limited Series\" be the #2 global Netflix show this we",
@@ -879,11 +920,11 @@
   },
   {
    "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
-   "earned": 0.85,
+   "earned": 1.02,
    "fills": 1,
    "realised": 0.0,
    "unrealised": 2.55,
-   "net": 3.4,
+   "net": 3.57,
    "inBasket": true
   },
   {
@@ -891,17 +932,17 @@
    "earned": 9.08,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -0.7,
-   "net": 8.38,
+   "unrealised": -0.5,
+   "net": 8.58,
    "inBasket": true
   },
   {
    "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-   "earned": 5.16,
+   "earned": 5.21,
    "fills": 3,
    "realised": -0.8,
-   "unrealised": 6.1,
-   "net": 10.46,
+   "unrealised": 6.0,
+   "net": 10.41,
    "inBasket": true
   },
   {
