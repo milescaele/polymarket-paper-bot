@@ -1,17 +1,17 @@
 {
- "generated": 1798077151.0477524,
+ "generated": 1798079010.98509,
  "started": 1798025239.7721448,
- "days": 0.601,
- "rewards": 104.5,
+ "days": 0.622,
+ "rewards": 107.18,
  "realised": -44.6,
- "unrealised": -21.95,
- "total": 37.95,
+ "unrealised": -59.65,
+ "total": 2.93,
  "capital": 1700.0,
- "perDay": 63.17,
- "fills": 20,
+ "perDay": 4.71,
+ "fills": 21,
  "rewardsByDay": {
   "2026-12-23": 95.43,
-  "2026-12-24": 9.07
+  "2026-12-24": 11.75
  },
  "markets": [
   {
@@ -42,8 +42,8 @@
    "q": "Will Alex Pereira fight Ciryl Gane next?",
    "slug": "will-alex-pereira-fight-ciryl-gane-next",
    "rate": 44,
-   "mid": 0.495,
-   "earned": 0.53,
+   "mid": 0.49,
+   "earned": 0.55,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -56,7 +56,7 @@
    "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
    "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt7-and-2pt9",
    "rate": 124,
-   "mid": 0.593,
+   "mid": 0.591,
    "earned": 8.33,
    "yesPos": 100,
    "noPos": 0,
@@ -80,18 +80,22 @@
    "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
    "slug": "b300-average-rental-price-in-december-2026-above-10pt50",
    "rate": 285,
-   "mid": 0.22,
-   "earned": 1.31,
+   "mid": 0.245,
+   "earned": 1.44,
    "yesPos": 0,
    "noPos": 200,
-   "quotes": null
+   "quotes": {
+    "bid": 0.22,
+    "ask": null,
+    "n": 200
+   }
   },
   {
    "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
    "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
    "rate": 285,
-   "mid": 0.165,
-   "earned": 2.36,
+   "mid": 0.16,
+   "earned": 3.12,
    "yesPos": 200,
    "noPos": 0,
    "quotes": {
@@ -104,99 +108,103 @@
    "q": "Will \"Raising The Cannons: Season 1\" be the #2 global Netflix show this week?",
    "slug": "will-raising-the-cannons-season-1-be-the-2-global-netflix-show-this-week-20261229",
    "rate": 77,
-   "mid": 0.62,
+   "mid": 0.625,
    "earned": 0.48,
    "yesPos": 0,
    "noPos": 100,
    "quotes": null
   },
   {
-   "q": "Will Trump veto the chip export bill?",
-   "slug": "will-trump-veto-the-chip-export-bill",
-   "rate": 100,
-   "mid": 0.695,
-   "earned": 0.43,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.66,
-    "ask": 0.73,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will the median home value in Miami be between $851,000 and $870,000 on December 31?",
-   "slug": "will-the-median-home-value-in-miami-be-between-851000-and-870000-on-december-31-2026",
-   "rate": 88,
-   "mid": 0.361,
-   "earned": 0.16,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.338,
-    "ask": 0.384,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will Donald Trump publicly insult Kevin Warsh by June 30, 2027?",
-   "slug": "trump-publicly-insults-warsh-by-june-30-2027",
-   "rate": 50,
-   "mid": 0.275,
-   "earned": 0.48,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.24,
-    "ask": 0.31,
-    "n": 100
-   }
-  },
-  {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-us-netflix-movie-this-week-20261229",
    "rate": 83,
-   "mid": 0.295,
-   "earned": 0.18,
+   "mid": 0.635,
+   "earned": 0.43,
+   "yesPos": 0,
+   "noPos": 100,
+   "quotes": null
+  },
+  {
+   "q": "Next Grok Model (4.8+) released by December 31, 2026?",
+   "slug": "next-grok-model-4pt8-released-by-december-31-2026",
+   "rate": 50,
+   "mid": 0.57,
+   "earned": 0.03,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.26,
-    "ask": 0.33,
+    "bid": 0.53,
+    "ask": 0.61,
     "n": 100
    }
   },
   {
-   "q": "Will \"Dr. Seuss' The Grinch\" be the top US Netflix movie this week?",
-   "slug": "will-dr-seuss-the-grinch-be-the-top-us-netflix-movie-this-week-20261229",
-   "rate": 110,
-   "mid": 0.63,
-   "earned": 0.12,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "By Dec 31, 2027: \u2191 40%",
-   "slug": "will-the-kospi-close-at-or-above-745977-by-december-31-2027",
-   "rate": 40,
-   "mid": 0.31,
-   "earned": 0.06,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Will there be at least 10200 measles cases in the U.S. in 2026?",
-   "slug": "will-there-be-at-least-10200-measles-cases-in-the-uptspt-in-2026",
+   "q": "Will Jessica Tisch be out as New York City Police Commissioner by December 31, 2027?",
+   "slug": "will-jessica-tisch-be-out-as-new-york-city-police-commissioner-by-december-31-2027",
    "rate": 50,
-   "mid": 0.36,
-   "earned": 0.24,
+   "mid": 0.17,
+   "earned": 0.03,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.32,
-    "ask": 0.4,
+    "bid": 0.13,
+    "ask": 0.21,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will Trump veto the chip export bill?",
+   "slug": "will-trump-veto-the-chip-export-bill",
+   "rate": 100,
+   "mid": 0.72,
+   "earned": 0.02,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.68,
+    "ask": 0.76,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
+   "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
+   "rate": 285,
+   "mid": 0.571,
+   "earned": 0.03,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.548,
+    "ask": 0.593,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will \"Give Me Some Sugah\" be the #2 global Netflix movie this week?",
+   "slug": "will-give-me-some-sugah-be-the-2-global-netflix-movie-this-week-20261229",
+   "rate": 77,
+   "mid": 0.415,
+   "earned": 0.02,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.38,
+    "ask": 0.45,
+    "n": 100
+   }
+  },
+  {
+   "q": "US x Iran effective ceasefire continues through December 31, 2026?",
+   "slug": "us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
+   "rate": 250,
+   "mid": 0.76,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.73,
+    "ask": 0.79,
     "n": 100
    }
   }
@@ -408,6 +416,16 @@
    "why": "best bid 0.4 >= our ask",
    "mid": 0.45,
    "markout": -0.165
+  },
+  {
+   "ts": 1798078891.003342,
+   "cid": "0x02083ed7fea428b08309357d213e3f8ab5008000000000000000000000000600",
+   "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
+   "side": "NO",
+   "price": 0.67,
+   "n": 100,
+   "why": "best bid 0.36 >= our ask",
+   "mid": 0.4
   }
  ],
  "closed": [
