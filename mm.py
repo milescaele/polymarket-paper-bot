@@ -10,18 +10,29 @@ around the midpoint, never better than the current best prices (so it sits behin
 Market selection (hourly): end date 4+ days away, midpoint 15-85c, spread within the reward band, min size <= 200,
 best expected reward per dollar of capital. Inventory is capped at one clip per side; it stops quoting a market
 3 days before its end date.
+Shadow variant B (added Dec 24 by the strategy lab): on the same books every minute, a second paper quoter rests its quotes
+wider (dfrac 0.7 of the max spread instead of 0.5) with its own inventory, fills and reward share. It never affects A.
+Question it answers: do wider quotes cut fill losses by more than the ~2.8x smaller reward score they give up?
+byMarket keeps rewards, fills and closed P/L per market for every market ever quoted (A only), so rotated-out markets stay counted.
 Usage: python3 mm.py MINUTES
 """
 import os, sys, json, time, math, subprocess, requests, datetime as dt, concurrent.futures as cf
 S = requests.Session(); C = 'https://clob.polymarket.com'; G = 'https://gamma-api.polymarket.com'
 DATA = 'data'; STATE = f'{DATA}/mm_state.json'
-CFG = dict(markets=15, clip=100, dfrac=0.5, minDays=4, stopDays=3, minRate=20, maxMinSize=200, bankroll=5000.0)
+CFG = dict(markets=15, clip=100, dfrac=0.5, dfracB=0.7, minDays=4, stopDays=3, minRate=20, maxMinSize=200, bankroll=5000.0)
 now = time.time
 
 def load():
     if os.path.exists(STATE): return json.load(open(STATE))
     return dict(started=now(), cfg=CFG, markets={}, fills=[], rewards={}, closed=[], equity=[], log=[])
 st = load(); st['cfg'] = {**CFG, **st.get('cfg', {})}; cfg = st['cfg']
+st.setdefault('B', dict(started=now(), fills=[], rewards={}, closed=[]))
+st.setdefault('byMarket', {})
+def bym(m): return st['byMarket'].setdefault(m['cid'], dict(q=m['q'][:90], earned=0.0, fills=0, closed=0.0))
+if not st['byMarket'] and st['fills']:      # one-off back-fill from the record
+    for f in st['fills']: st['byMarket'].setdefault(f['cid'], dict(q=f['q'], earned=0.0, fills=0, closed=0.0))['fills'] += 1
+    for c in st['closed']: st['byMarket'].setdefault(c['cid'], dict(q=c['q'], earned=0.0, fills=0, closed=0.0))['closed'] += c['pnl']
+    for cid, m in st['markets'].items(): st['byMarket'].setdefault(cid, dict(q=m['q'][:90], earned=0.0, fills=0, closed=0.0))['earned'] = m.get('earned', 0.0)
 
 def sampling():
     out, cur = [], ''
@@ -70,7 +81,7 @@ def select():
                     end=e, n=n, est=ours / (ours + their) * rate / (n * 1.0))
     with cf.ThreadPoolExecutor(12) as ex: R = [r for r in ex.map(ev, cand) if r]
     R.sort(key=lambda r: -r['est'])
-    keep = {k: v for k, v in st['markets'].items() if v.get('yesPos', 0) or v.get('noPos', 0)}
+    keep = {k: v for k, v in st['markets'].items() if v.get('yesPos', 0) or v.get('noPos', 0) or (v.get('B') or {}).get('yesPos', 0) or (v.get('B') or {}).get('noPos', 0)}
     for r in R:
         if len(keep) >= cfg['markets']: break
         if r['cid'] not in keep:
@@ -79,15 +90,31 @@ def select():
         else: keep[r['cid']].update({k: r[k] for k in ('rate', 'v', 'minsize', 'end', 'n')})
     st['markets'] = keep; st['log'].append(dict(ts=now(), text=f'basket: {len(keep)} markets, {len(R)} eligible'))
 
-def fill(m, side, px, n, why):
-    if side == 'YES': m['yesPos'] += n; m['yesCost'] += px * n
-    else: m['noPos'] += n; m['noCost'] += px * n
-    st['fills'].append(dict(ts=now(), cid=m['cid'], q=m['q'][:90], side=side, price=round(px, 4), n=n, why=why, mid=round(m.get('mid', 0), 4)))
-    pair = min(m['yesPos'], m['noPos'])        # merge YES+NO pairs into $1
+def fill(m, side, px, n, why, P=None, book=None):
+    P = m if P is None else P; book = st if book is None else book
+    if side == 'YES': P['yesPos'] += n; P['yesCost'] += px * n
+    else: P['noPos'] += n; P['noCost'] += px * n
+    book['fills'].append(dict(ts=now(), cid=m['cid'], q=m['q'][:90], side=side, price=round(px, 4), n=n, why=why, mid=round(m.get('mid', 0), 4)))
+    if book is st: bym(m)['fills'] += 1
+    pair = min(P['yesPos'], P['noPos'])        # merge YES+NO pairs into $1
     if pair > 0:
-        ay, an = m['yesCost'] / m['yesPos'], m['noCost'] / m['noPos']
-        st['closed'].append(dict(ts=now(), cid=m['cid'], q=m['q'][:90], n=pair, pnl=round(pair * (1 - ay - an), 4), how='merged YES+NO'))
-        m['yesPos'] -= pair; m['yesCost'] -= ay * pair; m['noPos'] -= pair; m['noCost'] -= an * pair
+        ay, an = P['yesCost'] / P['yesPos'], P['noCost'] / P['noPos']
+        book['closed'].append(dict(ts=now(), cid=m['cid'], q=m['q'][:90], n=pair, pnl=round(pair * (1 - ay - an), 4), how='merged YES+NO'))
+        if book is st: bym(m)['closed'] += pair * (1 - ay - an)
+        P['yesPos'] -= pair; P['yesCost'] -= ay * pair; P['noPos'] -= pair; P['noCost'] -= an * pair
+
+def quote_and_score(m, P, dfrac, bids, asks, bb, ba, tick, mid):
+    v, n = m['v'], m['n']; d = dfrac * v / 100
+    bid = math.floor((mid - d) / tick) * tick; ask = math.ceil((mid + d) / tick) * tick
+    bid = min(bid, bb); ask = max(ask, ba)                  # never better than the best prices
+    bid = bid if P['yesPos'] < n and bid > 0 else None      # inventory cap: one clip each way
+    ask = ask if P['noPos'] < n and ask < 1 else None
+    P['quotes'] = dict(bid=round(bid, 4) if bid else None, ask=round(ask, 4) if ask else None, n=n)
+    qb = ((v - (mid - bid) * 100) / v) ** 2 * n if bid and (mid - bid) * 100 <= v else 0
+    qa = ((v - (ask - mid) * 100) / v) ** 2 * n if ask and (ask - mid) * 100 <= v else 0
+    ours = two_sided(qb, qa, mid)
+    their = two_sided(qscore(bids, mid, v, m['minsize']), qscore(asks, mid, v, m['minsize']), mid)
+    return ours / (ours + their) * m['rate'] / 1440 if ours > 0 else 0.0
 
 def step():
     t = now(); day = time.strftime('%Y-%m-%d', time.gmtime(t))
@@ -100,6 +127,10 @@ def step():
         if q:                                  # fills against last minute's quotes: the book traded through our price
             if q.get('bid') is not None and ba <= q['bid']: fill(m, 'YES', q['bid'], q['n'], f'best ask {ba} <= our bid')
             if q.get('ask') is not None and bb >= q['ask']: fill(m, 'NO', 1 - q['ask'], q['n'], f'best bid {bb} >= our ask')
+        PB = m.setdefault('B', dict(yesPos=0, yesCost=0.0, noPos=0, noCost=0.0, quotes=None)); qB = PB.get('quotes')
+        if qB:                                 # shadow variant B, same rule, wider quotes
+            if qB.get('bid') is not None and ba <= qB['bid']: fill(m, 'YES', qB['bid'], qB['n'], f'best ask {ba} <= our bid', PB, st['B'])
+            if qB.get('ask') is not None and bb >= qB['ask']: fill(m, 'NO', 1 - qB['ask'], qB['n'], f'best bid {bb} >= our ask', PB, st['B'])
         # markout: how the midpoint moved against each fill one hour later (adverse selection, per the Glosten-Milgrom idea)
         for f in st['fills']:
             if f['cid'] == m['cid'] and f.get('markout') is None and t - f['ts'] >= 3600:
@@ -110,31 +141,27 @@ def step():
         # stay out when the market looks informed: the midpoint jumped 2c+ in ~5 minutes or the spread blew past the reward band
         if moved >= 0.02 or (ba - bb) * 100 > m['v']:
             m['pauseUntil'] = t + 900; st['log'].append(dict(ts=t, text=f"paused {m['q'][:50]}: mid moved {moved*100:.1f}c, spread {(ba-bb)*100:.1f}c"))
-        if m['end'] - t < cfg['stopDays'] * 86400 or m.get('pauseUntil', 0) > t: m['quotes'] = None; continue
-        v, n = m['v'], m['n']; d = cfg['dfrac'] * v / 100
-        bid = math.floor((mid - d) / tick) * tick; ask = math.ceil((mid + d) / tick) * tick
-        bid = min(bid, bb); ask = max(ask, ba)                  # never better than the best prices
-        bid = bid if m['yesPos'] < n and bid > 0 else None      # inventory cap: one clip each way
-        ask = ask if m['noPos'] < n and ask < 1 else None
-        m['quotes'] = dict(bid=round(bid, 4) if bid else None, ask=round(ask, 4) if ask else None, n=n)
-        # reward share this minute
-        qb = ((v - (mid - bid) * 100) / v) ** 2 * n if bid and (mid - bid) * 100 <= v else 0
-        qa = ((v - (ask - mid) * 100) / v) ** 2 * n if ask and (ask - mid) * 100 <= v else 0
-        ours = two_sided(qb, qa, mid)
-        their = two_sided(qscore(bids, mid, v, m['minsize']), qscore(asks, mid, v, m['minsize']), mid)
-        if ours > 0:
-            r = ours / (ours + their) * m['rate'] / 1440
-            st['rewards'][day] = st['rewards'].get(day, 0) + r; m['earned'] = m.get('earned', 0) + r
+        if m['end'] - t < cfg['stopDays'] * 86400 or m.get('pauseUntil', 0) > t: m['quotes'] = None; PB['quotes'] = None; continue
+        r = quote_and_score(m, m, cfg['dfrac'], bids, asks, bb, ba, tick, mid)   # reward share this minute
+        if r:
+            st['rewards'][day] = st['rewards'].get(day, 0) + r; m['earned'] = m.get('earned', 0) + r; bym(m)['earned'] += r
+        try:
+            rB = quote_and_score(m, PB, cfg['dfracB'], bids, asks, bb, ba, tick, mid)
+            if rB: st['B']['rewards'][day] = st['B']['rewards'].get(day, 0) + rB
+        except Exception as e: st['log'].append(dict(ts=t, text='shadow B error: ' + repr(e)[:150]))
 
 def settle_closed():
     for cid, m in list(st['markets'].items()):
-        if m['end'] > now() or not (m['yesPos'] or m['noPos']): continue
+        if m['end'] > now() or not (m['yesPos'] or m['noPos'] or (m.get('B') or {}).get('yesPos') or (m.get('B') or {}).get('noPos')): continue
         try:
             r = S.get(f'{G}/markets', params=dict(condition_ids=cid), timeout=30).json()
             if not r or not r[0].get('closed'): continue
             op = json.loads(r[0]['outcomePrices']); y = float(op[0])
             pnl = m['yesPos'] * y - m['yesCost'] + m['noPos'] * (1 - y) - m['noCost']
-            st['closed'].append(dict(ts=now(), cid=cid, q=m['q'][:90], n=m['yesPos'] + m['noPos'], pnl=round(pnl, 4), how='resolved'))
+            st['closed'].append(dict(ts=now(), cid=cid, q=m['q'][:90], n=m['yesPos'] + m['noPos'], pnl=round(pnl, 4), how='resolved')); bym(m)['closed'] += pnl
+            PB = m.get('B')
+            if PB and (PB['yesPos'] or PB['noPos']):
+                st['B']['closed'].append(dict(ts=now(), cid=cid, q=m['q'][:90], n=PB['yesPos'] + PB['noPos'], pnl=round(PB['yesPos'] * y - PB['yesCost'] + PB['noPos'] * (1 - y) - PB['noCost'], 4), how='resolved'))
             del st['markets'][cid]
         except Exception: pass
 
@@ -143,6 +170,16 @@ def summary():
     mtm = sum(m['yesPos'] * m.get('mid', 0) - m['yesCost'] + m['noPos'] * (1 - m.get('mid', 0)) - m['noCost'] for m in st['markets'].values())
     cap = sum(m['n'] * 1.0 for m in st['markets'].values())
     days = max((now() - st['started']) / 86400, 1e-9)
+    B = st['B']; rB = sum(B['rewards'].values()); reB = sum(c['pnl'] for c in B['closed'])
+    mtmB = sum(P['yesPos'] * m.get('mid', 0) - P['yesCost'] + P['noPos'] * (1 - m.get('mid', 0)) - P['noCost'] for m in st['markets'].values() for P in [m.get('B')] if P)
+    mtmBy = {cid: m['yesPos'] * m.get('mid', 0) - m['yesCost'] + m['noPos'] * (1 - m.get('mid', 0)) - m['noCost'] for cid, m in st['markets'].items()}
+    shadow = dict(note='Shadow variant B: same markets and rule, quotes at dfracB of the max spread. Paper only.', dfrac=cfg['dfrac'], dfracB=cfg['dfracB'], since=B['started'],
+                  rewards=round(rB, 2), realised=round(reB, 2), unrealised=round(mtmB, 2), total=round(rB + reB + mtmB, 2), fills=len(B['fills']),
+                  rewardsByDay={k: round(v, 2) for k, v in sorted(B['rewards'].items())},
+                  A_since=dict(rewards=round(sum(v for k, v in st['rewards'].items() if k >= time.strftime('%Y-%m-%d', time.gmtime(B['started']))), 2),
+                               fills=len([f for f in st['fills'] if f['ts'] >= B['started']])))
+    byMarket = sorted([dict(q=v['q'], earned=round(v['earned'], 2), fills=v['fills'], realised=round(v['closed'], 2), unrealised=round(mtmBy.get(cid, 0), 2),
+                            net=round(v['earned'] + v['closed'] + mtmBy.get(cid, 0), 2), inBasket=cid in st['markets']) for cid, v in st['byMarket'].items()], key=lambda x: x['net'])
     return dict(generated=now(), started=st['started'], days=round(days, 3), rewards=round(rew, 2), realised=round(realised, 2), unrealised=round(mtm, 2),
                 total=round(rew + realised + mtm, 2), capital=round(cap, 2), perDay=round((rew + realised + mtm) / days, 2), fills=len(st['fills']),
                 rewardsByDay={k: round(v, 2) for k, v in sorted(st['rewards'].items())},
@@ -150,7 +187,8 @@ def summary():
                               quotes=m.get('quotes')) for m in st['markets'].values()],
                 markout1h=dict(n=len([f for f in st['fills'] if f.get('markout') is not None]),
                                avg=round(sum(f['markout'] for f in st['fills'] if f.get('markout') is not None) / max(1, len([f for f in st['fills'] if f.get('markout') is not None])), 4)),
-                recentFills=st['fills'][-30:], closed=st['closed'][-30:], cfg=cfg)
+                recentFills=st['fills'][-30:], closed=st['closed'][-30:], cfg=cfg, shadowB=shadow, byMarket=byMarket,
+                byMarketNote='Per-market rewards counted from Dec 24 (earlier rewards of rotated-out markets were not attributed); fills and closed P/L back-filled from the start.')
 
 def save():
     st['equity'].append([int(now()), summary()['total']]); st['equity'] = st['equity'][-5000:]; st['log'] = st['log'][-200:]
