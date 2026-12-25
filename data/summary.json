@@ -1,5 +1,5 @@
 {
- "generated": 1798190498.7152228,
+ "generated": 1798192307.0021017,
  "stake": 10.0,
  "resetAt": 1798020600,
  "active": [
@@ -7,46 +7,46 @@
  ],
  "all": {
   "late_fav|default": {
-   "trades": 300,
-   "settled": 300,
-   "wins": 291,
-   "pnl": 30.95,
-   "staked": 3000.0,
-   "fees": 6.29,
-   "roi": 0.0103,
-   "hit": 0.97
+   "trades": 306,
+   "settled": 305,
+   "wins": 296,
+   "pnl": 33.03,
+   "staked": 3050.0,
+   "fees": 6.4,
+   "roi": 0.0108,
+   "hit": 0.9705
   },
   "late_fav|tuned": {
-   "trades": 209,
-   "settled": 208,
-   "wins": 199,
-   "pnl": 20.85,
-   "staked": 2080.0,
-   "fees": 5.74,
-   "roi": 0.01,
-   "hit": 0.9567
+   "trades": 215,
+   "settled": 214,
+   "wins": 205,
+   "pnl": 29.36,
+   "staked": 2140.0,
+   "fees": 6.12,
+   "roi": 0.0137,
+   "hit": 0.9579
   }
  },
  "last24h": {
   "late_fav|default": {
-   "trades": 133,
-   "settled": 133,
-   "wins": 129,
-   "pnl": 12.98,
-   "staked": 1330.0,
-   "fees": 2.77,
+   "trades": 135,
+   "settled": 134,
+   "wins": 130,
+   "pnl": 13.17,
+   "staked": 1340.0,
+   "fees": 2.78,
    "roi": 0.0098,
-   "hit": 0.9699
+   "hit": 0.9701
   },
   "late_fav|tuned": {
-   "trades": 109,
-   "settled": 108,
-   "wins": 102,
-   "pnl": 10.65,
-   "staked": 1080.0,
-   "fees": 3.59,
-   "roi": 0.0099,
-   "hit": 0.9444
+   "trades": 112,
+   "settled": 111,
+   "wins": 105,
+   "pnl": 17.76,
+   "staked": 1110.0,
+   "fees": 3.91,
+   "roi": 0.016,
+   "hit": 0.9459
   }
  },
  "params": {
@@ -469,7 +469,7 @@
  ],
  "health": {
   "run_started": 1798177848.6547937,
-  "loops": 12639,
+  "loops": 14447,
   "errors": 1,
   "last_error": "06:51:41 ReadTimeout: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Read timed out. (read timeout=5)"
  }
