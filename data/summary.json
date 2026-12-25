@@ -1,5 +1,5 @@
 {
- "generated": 1798198250.8131363,
+ "generated": 1798207560.6751013,
  "stake": 10.0,
  "resetAt": 1798020600,
  "active": [
@@ -7,29 +7,29 @@
  ],
  "all": {
   "late_fav|default": {
-   "trades": 320,
-   "settled": 320,
-   "wins": 310,
-   "pnl": 28.71,
-   "staked": 3200.0,
-   "fees": 6.71,
-   "roi": 0.009,
-   "hit": 0.9688
+   "trades": 325,
+   "settled": 324,
+   "wins": 314,
+   "pnl": 30.62,
+   "staked": 3240.0,
+   "fees": 6.8,
+   "roi": 0.0094,
+   "hit": 0.9691
   },
   "late_fav|tuned": {
-   "trades": 233,
-   "settled": 233,
-   "wins": 221,
-   "pnl": 18.86,
-   "staked": 2330.0,
-   "fees": 7.24,
-   "roi": 0.0081,
-   "hit": 0.9485
+   "trades": 239,
+   "settled": 238,
+   "wins": 226,
+   "pnl": 26.42,
+   "staked": 2380.0,
+   "fees": 7.58,
+   "roi": 0.0111,
+   "hit": 0.9496
   }
  },
  "last24h": {
   "late_fav|default": {
-   "trades": 138,
+   "trades": 139,
    "settled": 138,
    "wins": 133,
    "pnl": 4.22,
@@ -39,14 +39,14 @@
    "hit": 0.9638
   },
   "late_fav|tuned": {
-   "trades": 126,
-   "settled": 126,
-   "wins": 117,
-   "pnl": 5.47,
-   "staked": 1260.0,
-   "fees": 4.94,
-   "roi": 0.0043,
-   "hit": 0.9286
+   "trades": 128,
+   "settled": 127,
+   "wins": 118,
+   "pnl": 11.4,
+   "staked": 1270.0,
+   "fees": 5.2,
+   "roi": 0.009,
+   "hit": 0.9291
   }
  },
  "params": {
@@ -465,12 +465,29 @@
      }
     }
    }
+  },
+  {
+   "ts": 1798206373.2509842,
+   "markets": 334,
+   "report": {
+    "late_fav": {
+     "fit_best": 0.0284,
+     "val_best": 0.0122,
+     "val_default": 0.0104,
+     "adopted": {
+      "lo": 0.85,
+      "hi": 0.95,
+      "tmin": 120,
+      "tmax": 270
+     }
+    }
+   }
   }
  ],
  "health": {
-  "run_started": 1798177848.6547937,
-  "loops": 20390,
+  "run_started": 1798205760.606819,
+  "loops": 1789,
   "errors": 1,
-  "last_error": "06:51:41 ReadTimeout: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Read timed out. (read timeout=5)"
+  "last_error": "13:50:10 ReadTimeout: HTTPSConnectionPool(host='gamma-api.polymarket.com', port=443): Read timed out. (read timeout=10)"
  }
 }
