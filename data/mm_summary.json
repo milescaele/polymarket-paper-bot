@@ -1,18 +1,18 @@
 {
- "generated": 1798235621.8366795,
+ "generated": 1798237470.5114882,
  "started": 1798025239.7721448,
- "days": 2.435,
- "rewards": 246.03,
+ "days": 2.456,
+ "rewards": 247.76,
  "realised": -9.3,
- "unrealised": -127.2,
- "total": 109.53,
+ "unrealised": -142.0,
+ "total": 96.46,
  "capital": 1600.0,
- "perDay": 44.98,
- "fills": 42,
+ "perDay": 39.27,
+ "fills": 43,
  "rewardsByDay": {
   "2026-12-23": 95.43,
   "2026-12-24": 75.17,
-  "2026-12-25": 75.42
+  "2026-12-25": 77.16
  },
  "markets": [
   {
@@ -33,13 +33,13 @@
    "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
    "slug": "next-gemini-neon-4pt1-released-by-december-31-2026",
    "rate": 25,
-   "mid": 0.045,
+   "mid": 0.044,
    "earned": 1.34,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.078,
+    "ask": 0.077,
     "n": 100
    }
   },
@@ -47,7 +47,7 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20261229",
    "rate": 133,
-   "mid": 0.795,
+   "mid": 0.79,
    "earned": 5.4,
    "yesPos": 0,
    "noPos": 100,
@@ -77,7 +77,7 @@
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.056,
+    "ask": 0.057,
     "n": 100
    }
   },
@@ -85,7 +85,7 @@
    "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
    "slug": "will-ultimate-christmas-bing-crosby-be-the-billboard-200-1-album-for-the-week-of-january-2",
    "rate": 100,
-   "mid": 0.907,
+   "mid": 0.916,
    "earned": 21.61,
    "yesPos": 0,
    "noPos": 100,
@@ -96,7 +96,7 @@
    "slug": "will-canadas-gdp-growth-rate-mom-in-november-2026-be-between-0pt0-and-0pt1",
    "rate": 51,
    "mid": 0.33,
-   "earned": 5.06,
+   "earned": 5.07,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -110,7 +110,7 @@
    "slug": "will-trump-sign-the-chip-export-bill-december-29-31",
    "rate": 25,
    "mid": 0.385,
-   "earned": 0.97,
+   "earned": 1.01,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -124,7 +124,7 @@
    "slug": "will-jensen-huang-say-alpamayo-during-his-ces-2027-keynote",
    "rate": 38,
    "mid": 0.51,
-   "earned": 0.73,
+   "earned": 0.74,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -137,13 +137,13 @@
    "q": "Will \"Emily in Paris: Season 6\" be the top US Netflix show this week?",
    "slug": "will-emily-in-paris-season-6-be-the-top-us-netflix-show-this-week-20261229",
    "rate": 64,
-   "mid": 0.014,
+   "mid": 0.017,
    "earned": 0.95,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.047,
+    "ask": 0.049,
     "n": 100
    }
   },
@@ -152,7 +152,7 @@
    "slug": "will-alicia-keys-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
    "mid": 0.445,
-   "earned": 2.83,
+   "earned": 3.63,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -165,7 +165,7 @@
    "q": "Will Blue Ivy Carter appear at the 2027 Big Game halftime show?",
    "slug": "will-blue-ivy-carter-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
-   "mid": 0.355,
+   "mid": 0.255,
    "earned": 1.24,
    "yesPos": 0,
    "noPos": 0,
@@ -175,36 +175,28 @@
    "q": "US strike on Cuba by December 31?",
    "slug": "us-strike-on-cuba-by-december-31",
    "rate": 1000,
-   "mid": 0.155,
-   "earned": 0.2,
+   "mid": 0.235,
+   "earned": 0.54,
    "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.142,
-    "ask": 0.168,
-    "n": 200
-   }
+   "noPos": 200,
+   "quotes": null
   },
   {
    "q": "Will JOLTS Job Openings be below 7.4M in November?",
    "slug": "will-jolts-job-openings-be-below-7pt4m-in-november",
    "rate": 80,
-   "mid": 0.33,
-   "earned": 0.02,
+   "mid": 0.34,
+   "earned": 0.28,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": {
-    "bid": 0.3,
-    "ask": 0.36,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will Canada\u2019s December 2026 unemployment rate be 6.4%?",
    "slug": "will-canadas-december-2026-unemployment-rate-be-6pt4",
    "rate": 78,
    "mid": 0.295,
-   "earned": 0.02,
+   "earned": 0.27,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -219,16 +211,6 @@
   "avg": -0.0386
  },
  "recentFills": [
-  {
-   "ts": 1798044740.098436,
-   "cid": "0xc2f06bac7d0cca90da955eb02c9e726235ab42456e8ce88f1f0a3b50fb5d9e3b",
-   "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
-   "side": "NO",
-   "price": 0.68,
-   "n": 200,
-   "why": "best bid 0.32 >= our ask",
-   "markout": 0.07
-  },
   {
    "ts": 1798054878.8770509,
    "cid": "0x4b23afdee2cc1032cf6785ebbfae7b4d9910c1c92dd7f7d5efd712270cb4e022",
@@ -544,6 +526,16 @@
    "n": 100,
    "why": "best ask 0.151 <= our bid",
    "mid": 0.1455
+  },
+  {
+   "ts": 1798235910.505371,
+   "cid": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
+   "q": "US strike on Cuba by December 31?",
+   "side": "NO",
+   "price": 0.837,
+   "n": 200,
+   "why": "best bid 0.182 >= our ask",
+   "mid": 0.1845
   }
  ],
  "closed": [
@@ -707,17 +699,17 @@
   "dfrac": 0.5,
   "dfracB": 0.3,
   "since": 1798190765.1896846,
-  "rewards": 96.3,
+  "rewards": 99.14,
   "realised": 5.2,
-  "unrealised": -55.3,
-  "total": 46.2,
-  "fills": 8,
+  "unrealised": -79.65,
+  "total": 24.69,
+  "fills": 9,
   "rewardsByDay": {
-   "2026-12-25": 96.3
+   "2026-12-25": 99.14
   },
   "A_since": {
-   "rewards": 75.42,
-   "fills": 5
+   "rewards": 77.16,
+   "fills": 6
   }
  },
  "classSplit": {
@@ -729,8 +721,8 @@
    "nmk": 2
   },
   "other": {
-   "earned": 16.47,
-   "fills": 1,
+   "earned": 18.2,
+   "fills": 2,
    "markout": -4.75,
    "nmk": 1
   }
@@ -750,8 +742,17 @@
    "earned": 0.95,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -44.5,
-   "net": -43.55,
+   "unrealised": -44.25,
+   "net": -43.3,
+   "inBasket": true
+  },
+  {
+   "q": "US strike on Cuba by December 31?",
+   "earned": 0.54,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -14.5,
+   "net": -13.96,
    "inBasket": true
   },
   {
@@ -765,11 +766,11 @@
   },
   {
    "q": "Will Trump sign the chip export bill from December 29 to 31?",
-   "earned": 1.33,
+   "earned": 1.36,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -11.5,
-   "net": -10.17,
+   "net": -10.14,
    "inBasket": true
   },
   {
@@ -777,17 +778,17 @@
    "earned": 9.59,
    "fills": 3,
    "realised": -10.0,
-   "unrealised": -9.65,
-   "net": -10.06,
+   "unrealised": -9.6,
+   "net": -10.01,
    "inBasket": true
   },
   {
    "q": "Will Jensen Huang say \"Alpamayo\" during his CES 2027 keynote?",
-   "earned": 0.73,
+   "earned": 0.74,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -8.0,
-   "net": -7.27,
+   "net": -7.26,
    "inBasket": true
   },
   {
@@ -795,8 +796,8 @@
    "earned": 1.34,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -4.85,
-   "net": -3.51,
+   "unrealised": -5.0,
+   "net": -3.66,
    "inBasket": true
   },
   {
@@ -834,15 +835,6 @@
    "unrealised": 0,
    "net": 0.02,
    "inBasket": false
-  },
-  {
-   "q": "Will Canada\u2019s December 2026 unemployment rate be 6.4%?",
-   "earned": 0.02,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.02,
-   "inBasket": true
   },
   {
    "q": "Will MrBeast's next video get less than 30 million views on day 1?",
@@ -888,15 +880,6 @@
    "unrealised": 0,
    "net": 0.04,
    "inBasket": false
-  },
-  {
-   "q": "Will JOLTS Job Openings be below 7.4M in November?",
-   "earned": 0.06,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.06,
-   "inBasket": true
   },
   {
    "q": "Will the 2-year Treasury yield dip below 4.10% in 2027?",
@@ -980,15 +963,6 @@
    "inBasket": false
   },
   {
-   "q": "US strike on Cuba by December 31?",
-   "earned": 0.2,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.2,
-   "inBasket": true
-  },
-  {
    "q": "Will Mexico\u2019s December unemployment rate be between 2.6% and 2.7%?",
    "earned": 0.23,
    "fills": 0,
@@ -1016,6 +990,15 @@
    "inBasket": false
   },
   {
+   "q": "Will Canada\u2019s December 2026 unemployment rate be 6.4%?",
+   "earned": 0.27,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.27,
+   "inBasket": true
+  },
+  {
    "q": "Will China\u2019s CPI increase by \u22640.4% over the 12 month period ending in December 2026?",
    "earned": 0.29,
    "fills": 0,
@@ -1032,6 +1015,15 @@
    "unrealised": 0,
    "net": 0.31,
    "inBasket": false
+  },
+  {
+   "q": "Will JOLTS Job Openings be below 7.4M in November?",
+   "earned": 0.32,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.32,
+   "inBasket": true
   },
   {
    "q": "Will Core PCE YoY be 3.3% in December?",
@@ -1395,11 +1387,11 @@
   },
   {
    "q": "Will Alicia Keys appear at the 2027 Big Game halftime show?",
-   "earned": 2.83,
+   "earned": 3.63,
    "fills": 0,
    "realised": 0.0,
    "unrealised": 0.0,
-   "net": 2.83,
+   "net": 3.63,
    "inBasket": true
   },
   {
@@ -1434,8 +1426,8 @@
    "earned": 5.4,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 2.5,
-   "net": 7.9,
+   "unrealised": 3.0,
+   "net": 8.4,
    "inBasket": true
   },
   {
@@ -1448,21 +1440,21 @@
    "inBasket": false
   },
   {
-   "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
-   "earned": 5.06,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 10.0,
-   "net": 15.06,
-   "inBasket": true
-  },
-  {
    "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
    "earned": 21.61,
    "fills": 3,
    "realised": -1.0,
-   "unrealised": -4.7,
-   "net": 15.91,
+   "unrealised": -5.65,
+   "net": 14.96,
+   "inBasket": true
+  },
+  {
+   "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
+   "earned": 5.07,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": 10.0,
+   "net": 15.07,
    "inBasket": true
   },
   {
