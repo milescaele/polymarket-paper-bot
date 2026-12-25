@@ -11,8 +11,11 @@ Market selection (hourly): end date 4+ days away, midpoint 15-85c, spread within
 best expected reward per dollar of capital. Inventory is capped at one clip per side; it stops quoting a market
 3 days before its end date.
 Shadow variant B (added Dec 24 by the strategy lab): on the same books every minute, a second paper quoter rests its quotes
-wider (dfrac 0.7 of the max spread instead of 0.5) with its own inventory, fills and reward share. It never affects A.
-Question it answers: do wider quotes cut fill losses by more than the ~2.8x smaller reward score they give up?
+at dfracB of the max spread with its own inventory, fills and reward share. It never affects A. Finished runs are kept in B_runs.
+Run 1 (Dec 24-25, dfracB 0.7, wider): same fills as A (they are jump fills), ~3.5x less reward, so wider lost. Answer: no.
+Run 2 (from Dec 25, dfracB 0.3, tighter): do tighter quotes earn more reward than the extra fills they take cost?
+cls (from Dec 25): A's rewards, fills and 1h markouts split into 'data' markets (outcome set by a public running statistic:
+Ornn rental indexes, Netflix/Billboard charts, box office) v 'other', to test the pre-registered idea that 'data' markets lose on fills.
 byMarket keeps rewards, fills and closed P/L per market for every market ever quoted (A only), so rotated-out markets stay counted.
 Usage: python3 mm.py MINUTES
 """
@@ -27,6 +30,20 @@ def load():
     return dict(started=now(), cfg=CFG, markets={}, fills=[], rewards={}, closed=[], equity=[], log=[])
 st = load(); st['cfg'] = {**CFG, **st.get('cfg', {})}; cfg = st['cfg']
 st.setdefault('B', dict(started=now(), fills=[], rewards={}, closed=[]))
+DFRAC_B = 0.3                                # shadow B run 2 (tighter); a change here archives the old run and restarts B
+if st['B'].get('dfrac', 0.7) != DFRAC_B:
+    _B = st['B']; _mt = 0.0
+    for _m in st.get('markets', {}).values():
+        _P = _m.get('B')
+        if _P: _mt += _P['yesPos'] * _m.get('mid', 0) - _P['yesCost'] + _P['noPos'] * (1 - _m.get('mid', 0)) - _P['noCost']
+        _m['B'] = dict(yesPos=0, yesCost=0.0, noPos=0, noCost=0.0, quotes=None)
+    _rw = sum(_B['rewards'].values()); _re = sum(c['pnl'] for c in _B['closed'])
+    st.setdefault('B_runs', []).append(dict(dfrac=_B.get('dfrac', 0.7), started=_B['started'], ended=now(), rewards=round(_rw, 2), realised=round(_re, 2),
+        unrealisedAtEnd=round(_mt, 2), total=round(_rw + _re + _mt, 2), fills=_B['fills'], closed=_B['closed'], rewardsByDay=_B['rewards']))
+    st['B'] = dict(started=now(), dfrac=DFRAC_B, fills=[], rewards={}, closed=[]); cfg['dfracB'] = DFRAC_B
+DATA_WORDS = ('ornn', 'netflix', 'billboard', 'box office', 'domestic gross', 'opening weekend')
+def mclass(q): return 'data' if any(w in q.lower() for w in DATA_WORDS) else 'other'
+st.setdefault('cls', dict(since=now(), data=dict(earned=0.0, fills=0, markout=0.0, nmk=0), other=dict(earned=0.0, fills=0, markout=0.0, nmk=0)))
 st.setdefault('byMarket', {})
 def bym(m): return st['byMarket'].setdefault(m['cid'], dict(q=m['q'][:90], earned=0.0, fills=0, closed=0.0))
 if not st['byMarket'] and st['fills']:      # one-off back-fill from the record
@@ -95,7 +112,7 @@ def fill(m, side, px, n, why, P=None, book=None):
     if side == 'YES': P['yesPos'] += n; P['yesCost'] += px * n
     else: P['noPos'] += n; P['noCost'] += px * n
     book['fills'].append(dict(ts=now(), cid=m['cid'], q=m['q'][:90], side=side, price=round(px, 4), n=n, why=why, mid=round(m.get('mid', 0), 4)))
-    if book is st: bym(m)['fills'] += 1
+    if book is st: bym(m)['fills'] += 1; st['cls'][mclass(m['q'])]['fills'] += 1
     pair = min(P['yesPos'], P['noPos'])        # merge YES+NO pairs into $1
     if pair > 0:
         ay, an = P['yesCost'] / P['yesPos'], P['noCost'] / P['noPos']
@@ -135,6 +152,7 @@ def step():
         for f in st['fills']:
             if f['cid'] == m['cid'] and f.get('markout') is None and t - f['ts'] >= 3600:
                 f['markout'] = round((mid - f['price']) if f['side'] == 'YES' else ((1 - mid) - f['price']), 4)
+                if f['ts'] >= st['cls']['since']: c = st['cls'][mclass(m['q'])]; c['markout'] += f['markout'] * f['n']; c['nmk'] += 1
         hist = m.setdefault('mids', []); hist.append([t, mid]); m['mids'] = hist[-15:]
         old = [x for x in m['mids'] if t - x[0] >= 280]
         moved = abs(mid - old[-1][1]) if old else 0
@@ -145,6 +163,7 @@ def step():
         r = quote_and_score(m, m, cfg['dfrac'], bids, asks, bb, ba, tick, mid)   # reward share this minute
         if r:
             st['rewards'][day] = st['rewards'].get(day, 0) + r; m['earned'] = m.get('earned', 0) + r; bym(m)['earned'] += r
+            st['cls'][mclass(m['q'])]['earned'] += r
         try:
             rB = quote_and_score(m, PB, cfg['dfracB'], bids, asks, bb, ba, tick, mid)
             if rB: st['B']['rewards'][day] = st['B']['rewards'].get(day, 0) + rB
@@ -173,7 +192,8 @@ def summary():
     B = st['B']; rB = sum(B['rewards'].values()); reB = sum(c['pnl'] for c in B['closed'])
     mtmB = sum(P['yesPos'] * m.get('mid', 0) - P['yesCost'] + P['noPos'] * (1 - m.get('mid', 0)) - P['noCost'] for m in st['markets'].values() for P in [m.get('B')] if P)
     mtmBy = {cid: m['yesPos'] * m.get('mid', 0) - m['yesCost'] + m['noPos'] * (1 - m.get('mid', 0)) - m['noCost'] for cid, m in st['markets'].items()}
-    shadow = dict(note='Shadow variant B: same markets and rule, quotes at dfracB of the max spread. Paper only.', dfrac=cfg['dfrac'], dfracB=cfg['dfracB'], since=B['started'],
+    shadow = dict(note='Shadow variant B run %d: same markets and rule, quotes at dfracB of the max spread. Paper only.' % (len(st.get('B_runs', [])) + 1),
+                  previousRuns=[{k: v for k, v in r.items() if k not in ('fills', 'closed')} for r in st.get('B_runs', [])], dfrac=cfg['dfrac'], dfracB=cfg['dfracB'], since=B['started'],
                   rewards=round(rB, 2), realised=round(reB, 2), unrealised=round(mtmB, 2), total=round(rB + reB + mtmB, 2), fills=len(B['fills']),
                   rewardsByDay={k: round(v, 2) for k, v in sorted(B['rewards'].items())},
                   A_since=dict(rewards=round(sum(v for k, v in st['rewards'].items() if k >= time.strftime('%Y-%m-%d', time.gmtime(B['started']))), 2),
@@ -187,7 +207,8 @@ def summary():
                               quotes=m.get('quotes')) for m in st['markets'].values()],
                 markout1h=dict(n=len([f for f in st['fills'] if f.get('markout') is not None]),
                                avg=round(sum(f['markout'] for f in st['fills'] if f.get('markout') is not None) / max(1, len([f for f in st['fills'] if f.get('markout') is not None])), 4)),
-                recentFills=st['fills'][-30:], closed=st['closed'][-30:], cfg=cfg, shadowB=shadow, byMarket=byMarket,
+                recentFills=st['fills'][-30:], closed=st['closed'][-30:], cfg=cfg, shadowB=shadow,
+                classSplit={k: (round(v, 2) if isinstance(v, float) and k != 'since' else v) if not isinstance(v, dict) else {a: round(b, 2) for a, b in v.items()} for k, v in st['cls'].items()}, byMarket=byMarket,
                 byMarketNote='Per-market rewards counted from Dec 24 (earlier rewards of rotated-out markets were not attributed); fills and closed P/L back-filled from the start.')
 
 def save():
