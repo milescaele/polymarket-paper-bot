@@ -1,18 +1,18 @@
 {
- "generated": 1798237710.2045171,
+ "generated": 1798237734.2893987,
  "started": 1798025239.7721448,
  "days": 2.459,
- "rewards": 247.87,
+ "rewards": 247.93,
  "realised": -9.3,
- "unrealised": -143.4,
- "total": 95.17,
+ "unrealised": -147.8,
+ "total": 90.83,
  "capital": 1600.0,
- "perDay": 38.7,
+ "perDay": 36.93,
  "fills": 43,
  "rewardsByDay": {
   "2026-12-23": 95.43,
   "2026-12-24": 75.17,
-  "2026-12-25": 77.26
+  "2026-12-25": 77.33
  },
  "markets": [
   {
@@ -47,7 +47,7 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20261229",
    "rate": 133,
-   "mid": 0.795,
+   "mid": 0.79,
    "earned": 5.4,
    "yesPos": 0,
    "noPos": 100,
@@ -85,7 +85,7 @@
    "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
    "slug": "will-ultimate-christmas-bing-crosby-be-the-billboard-200-1-album-for-the-week-of-january-2",
    "rate": 100,
-   "mid": 0.92,
+   "mid": 0.921,
    "earned": 21.61,
    "yesPos": 0,
    "noPos": 100,
@@ -137,13 +137,13 @@
    "q": "Will \"Emily in Paris: Season 6\" be the top US Netflix show this week?",
    "slug": "will-emily-in-paris-season-6-be-the-top-us-netflix-show-this-week-20261229",
    "rate": 64,
-   "mid": 0.015,
+   "mid": 0.016,
    "earned": 0.95,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.048,
+    "ask": 0.049,
     "n": 100
    }
   },
@@ -152,7 +152,7 @@
    "slug": "will-alicia-keys-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
    "mid": 0.445,
-   "earned": 3.72,
+   "earned": 3.75,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -165,7 +165,7 @@
    "q": "Will Blue Ivy Carter appear at the 2027 Big Game halftime show?",
    "slug": "will-blue-ivy-carter-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
-   "mid": 0.345,
+   "mid": 0.255,
    "earned": 1.24,
    "yesPos": 0,
    "noPos": 0,
@@ -175,33 +175,37 @@
    "q": "US strike on Cuba by December 31?",
    "slug": "us-strike-on-cuba-by-december-31",
    "rate": 1000,
-   "mid": 0.235,
+   "mid": 0.26,
    "earned": 0.54,
    "yesPos": 0,
    "noPos": 200,
    "quotes": null
   },
   {
-   "q": "Will JOLTS Job Openings be below 7.4M in November?",
-   "slug": "will-jolts-job-openings-be-below-7pt4m-in-november",
-   "rate": 80,
-   "mid": 0.35,
-   "earned": 0.28,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Will Canada\u2019s December 2026 unemployment rate be 6.4%?",
-   "slug": "will-canadas-december-2026-unemployment-rate-be-6pt4",
-   "rate": 78,
-   "mid": 0.3,
-   "earned": 0.29,
+   "q": "Will the median home value in NYC be between $445,000 and $458,000 on December 31?",
+   "slug": "will-the-median-home-value-in-nyc-be-between-445000-and-458000-on-december-31-2026",
+   "rate": 106,
+   "mid": 0.745,
+   "earned": 0.02,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.27,
-    "ask": 0.33,
+    "bid": 0.72,
+    "ask": 0.77,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will UK annual inflation be between 3.2% and 3.4% in December?",
+   "slug": "will-uk-annual-inflation-be-between-3pt2-and-3pt4-in-december",
+   "rate": 116,
+   "mid": 0.585,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.56,
+    "ask": 0.61,
     "n": 100
    }
   }
@@ -699,16 +703,16 @@
   "dfrac": 0.5,
   "dfracB": 0.3,
   "since": 1798190765.1896846,
-  "rewards": 99.3,
+  "rewards": 99.4,
   "realised": 5.2,
-  "unrealised": -71.25,
-  "total": 33.25,
+  "unrealised": -84.6,
+  "total": 20.0,
   "fills": 9,
   "rewardsByDay": {
-   "2026-12-25": 99.3
+   "2026-12-25": 99.4
   },
   "A_since": {
-   "rewards": 77.26,
+   "rewards": 77.33,
    "fills": 6
   }
  },
@@ -721,7 +725,7 @@
    "nmk": 2
   },
   "other": {
-   "earned": 18.31,
+   "earned": 18.37,
    "fills": 2,
    "markout": -4.75,
    "nmk": 1
@@ -742,8 +746,8 @@
    "earned": 0.95,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -44.35,
-   "net": -43.4,
+   "unrealised": -44.3,
+   "net": -43.35,
    "inBasket": true
   },
   {
@@ -751,8 +755,8 @@
    "earned": 0.54,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -14.5,
-   "net": -13.96,
+   "unrealised": -19.4,
+   "net": -18.86,
    "inBasket": true
   },
   {
@@ -828,6 +832,15 @@
    "inBasket": false
   },
   {
+   "q": "Will UK annual inflation be between 3.2% and 3.4% in December?",
+   "earned": 0.01,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.01,
+   "inBasket": true
+  },
+  {
    "q": "Will Mexico\u2019s December unemployment rate be greater than or equal to 2.8%?",
    "earned": 0.02,
    "fills": 0,
@@ -835,6 +848,15 @@
    "unrealised": 0,
    "net": 0.02,
    "inBasket": false
+  },
+  {
+   "q": "Will the median home value in NYC be between $445,000 and $458,000 on December 31?",
+   "earned": 0.02,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.02,
+   "inBasket": true
   },
   {
    "q": "Will MrBeast's next video get less than 30 million views on day 1?",
@@ -1003,9 +1025,9 @@
    "earned": 0.29,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.29,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will UMich Consumer Sentiment be between 58.0 and 60.9 in January?",
@@ -1021,9 +1043,9 @@
    "earned": 0.32,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.32,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will Core PCE YoY be 3.3% in December?",
@@ -1387,11 +1409,11 @@
   },
   {
    "q": "Will Alicia Keys appear at the 2027 Big Game halftime show?",
-   "earned": 3.72,
+   "earned": 3.75,
    "fills": 0,
    "realised": 0.0,
    "unrealised": 0.0,
-   "net": 3.72,
+   "net": 3.75,
    "inBasket": true
   },
   {
@@ -1426,8 +1448,8 @@
    "earned": 5.4,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 2.5,
-   "net": 7.9,
+   "unrealised": 3.0,
+   "net": 8.4,
    "inBasket": true
   },
   {
@@ -1444,8 +1466,8 @@
    "earned": 21.61,
    "fills": 3,
    "realised": -1.0,
-   "unrealised": -6.05,
-   "net": 14.56,
+   "unrealised": -6.1,
+   "net": 14.51,
    "inBasket": true
   },
   {
