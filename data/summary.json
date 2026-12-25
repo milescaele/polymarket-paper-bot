@@ -1,5 +1,5 @@
 {
- "generated": 1798214789.3560088,
+ "generated": 1798216592.1461647,
  "stake": 10.0,
  "resetAt": 1798020600,
  "active": [
@@ -7,46 +7,46 @@
  ],
  "all": {
   "late_fav|default": {
-   "trades": 341,
-   "settled": 340,
-   "wins": 329,
-   "pnl": 26.88,
-   "staked": 3400.0,
-   "fees": 7.13,
-   "roi": 0.0079,
-   "hit": 0.9676
+   "trades": 347,
+   "settled": 346,
+   "wins": 335,
+   "pnl": 28.93,
+   "staked": 3460.0,
+   "fees": 7.24,
+   "roi": 0.0084,
+   "hit": 0.9682
   },
   "late_fav|tuned": {
-   "trades": 261,
-   "settled": 260,
-   "wins": 244,
-   "pnl": 13.03,
-   "staked": 2600.0,
-   "fees": 9.06,
-   "roi": 0.005,
-   "hit": 0.9385
+   "trades": 267,
+   "settled": 266,
+   "wins": 250,
+   "pnl": 20.41,
+   "staked": 2660.0,
+   "fees": 9.4,
+   "roi": 0.0077,
+   "hit": 0.9398
   }
  },
  "last24h": {
   "late_fav|default": {
-   "trades": 144,
-   "settled": 143,
-   "wins": 137,
-   "pnl": -3.9,
-   "staked": 1430.0,
-   "fees": 2.96,
-   "roi": -0.0027,
-   "hit": 0.958
+   "trades": 146,
+   "settled": 145,
+   "wins": 139,
+   "pnl": -3.53,
+   "staked": 1450.0,
+   "fees": 2.98,
+   "roi": -0.0024,
+   "hit": 0.9586
   },
   "late_fav|tuned": {
-   "trades": 139,
-   "settled": 138,
-   "wins": 125,
-   "pnl": -6.38,
-   "staked": 1380.0,
-   "fees": 6.46,
-   "roi": -0.0046,
-   "hit": 0.9058
+   "trades": 141,
+   "settled": 140,
+   "wins": 127,
+   "pnl": -0.68,
+   "staked": 1400.0,
+   "fees": 6.71,
+   "roi": -0.0005,
+   "hit": 0.9071
   }
  },
  "params": {
@@ -486,7 +486,7 @@
  ],
  "health": {
   "run_started": 1798205760.606819,
-  "loops": 9017,
+  "loops": 10820,
   "errors": 1,
   "last_error": "13:50:10 ReadTimeout: HTTPSConnectionPool(host='gamma-api.polymarket.com', port=443): Read timed out. (read timeout=10)"
  }
