@@ -1,18 +1,18 @@
 {
- "generated": 1798237470.5114882,
+ "generated": 1798237710.2045171,
  "started": 1798025239.7721448,
- "days": 2.456,
- "rewards": 247.76,
+ "days": 2.459,
+ "rewards": 247.87,
  "realised": -9.3,
- "unrealised": -142.0,
- "total": 96.46,
+ "unrealised": -143.4,
+ "total": 95.17,
  "capital": 1600.0,
- "perDay": 39.27,
+ "perDay": 38.7,
  "fills": 43,
  "rewardsByDay": {
   "2026-12-23": 95.43,
   "2026-12-24": 75.17,
-  "2026-12-25": 77.16
+  "2026-12-25": 77.26
  },
  "markets": [
   {
@@ -47,7 +47,7 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20261229",
    "rate": 133,
-   "mid": 0.79,
+   "mid": 0.795,
    "earned": 5.4,
    "yesPos": 0,
    "noPos": 100,
@@ -71,13 +71,13 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-us-netflix-movie-this-week-20261229",
    "rate": 96,
-   "mid": 0.024,
+   "mid": 0.02,
    "earned": 9.59,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.057,
+    "ask": 0.053,
     "n": 100
    }
   },
@@ -85,7 +85,7 @@
    "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
    "slug": "will-ultimate-christmas-bing-crosby-be-the-billboard-200-1-album-for-the-week-of-january-2",
    "rate": 100,
-   "mid": 0.916,
+   "mid": 0.92,
    "earned": 21.61,
    "yesPos": 0,
    "noPos": 100,
@@ -137,13 +137,13 @@
    "q": "Will \"Emily in Paris: Season 6\" be the top US Netflix show this week?",
    "slug": "will-emily-in-paris-season-6-be-the-top-us-netflix-show-this-week-20261229",
    "rate": 64,
-   "mid": 0.017,
+   "mid": 0.015,
    "earned": 0.95,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.049,
+    "ask": 0.048,
     "n": 100
    }
   },
@@ -152,7 +152,7 @@
    "slug": "will-alicia-keys-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
    "mid": 0.445,
-   "earned": 3.63,
+   "earned": 3.72,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -165,7 +165,7 @@
    "q": "Will Blue Ivy Carter appear at the 2027 Big Game halftime show?",
    "slug": "will-blue-ivy-carter-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
-   "mid": 0.255,
+   "mid": 0.345,
    "earned": 1.24,
    "yesPos": 0,
    "noPos": 0,
@@ -185,7 +185,7 @@
    "q": "Will JOLTS Job Openings be below 7.4M in November?",
    "slug": "will-jolts-job-openings-be-below-7pt4m-in-november",
    "rate": 80,
-   "mid": 0.34,
+   "mid": 0.35,
    "earned": 0.28,
    "yesPos": 0,
    "noPos": 0,
@@ -195,13 +195,13 @@
    "q": "Will Canada\u2019s December 2026 unemployment rate be 6.4%?",
    "slug": "will-canadas-december-2026-unemployment-rate-be-6pt4",
    "rate": 78,
-   "mid": 0.295,
-   "earned": 0.27,
+   "mid": 0.3,
+   "earned": 0.29,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
     "bid": 0.27,
-    "ask": 0.32,
+    "ask": 0.33,
     "n": 100
    }
   }
@@ -699,16 +699,16 @@
   "dfrac": 0.5,
   "dfracB": 0.3,
   "since": 1798190765.1896846,
-  "rewards": 99.14,
+  "rewards": 99.3,
   "realised": 5.2,
-  "unrealised": -79.65,
-  "total": 24.69,
+  "unrealised": -71.25,
+  "total": 33.25,
   "fills": 9,
   "rewardsByDay": {
-   "2026-12-25": 99.14
+   "2026-12-25": 99.3
   },
   "A_since": {
-   "rewards": 77.16,
+   "rewards": 77.26,
    "fills": 6
   }
  },
@@ -721,7 +721,7 @@
    "nmk": 2
   },
   "other": {
-   "earned": 18.2,
+   "earned": 18.31,
    "fills": 2,
    "markout": -4.75,
    "nmk": 1
@@ -742,8 +742,8 @@
    "earned": 0.95,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -44.25,
-   "net": -43.3,
+   "unrealised": -44.35,
+   "net": -43.4,
    "inBasket": true
   },
   {
@@ -765,21 +765,21 @@
    "inBasket": false
   },
   {
-   "q": "Will Trump sign the chip export bill from December 29 to 31?",
-   "earned": 1.36,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -11.5,
-   "net": -10.14,
-   "inBasket": true
-  },
-  {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
    "earned": 9.59,
    "fills": 3,
    "realised": -10.0,
-   "unrealised": -9.6,
-   "net": -10.01,
+   "unrealised": -10.0,
+   "net": -10.41,
+   "inBasket": true
+  },
+  {
+   "q": "Will Trump sign the chip export bill from December 29 to 31?",
+   "earned": 1.37,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -11.5,
+   "net": -10.13,
    "inBasket": true
   },
   {
@@ -990,15 +990,6 @@
    "inBasket": false
   },
   {
-   "q": "Will Canada\u2019s December 2026 unemployment rate be 6.4%?",
-   "earned": 0.27,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.27,
-   "inBasket": true
-  },
-  {
    "q": "Will China\u2019s CPI increase by \u22640.4% over the 12 month period ending in December 2026?",
    "earned": 0.29,
    "fills": 0,
@@ -1006,6 +997,15 @@
    "unrealised": 0,
    "net": 0.29,
    "inBasket": false
+  },
+  {
+   "q": "Will Canada\u2019s December 2026 unemployment rate be 6.4%?",
+   "earned": 0.29,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.29,
+   "inBasket": true
   },
   {
    "q": "Will UMich Consumer Sentiment be between 58.0 and 60.9 in January?",
@@ -1387,11 +1387,11 @@
   },
   {
    "q": "Will Alicia Keys appear at the 2027 Big Game halftime show?",
-   "earned": 3.63,
+   "earned": 3.72,
    "fills": 0,
    "realised": 0.0,
    "unrealised": 0.0,
-   "net": 3.63,
+   "net": 3.72,
    "inBasket": true
   },
   {
@@ -1426,8 +1426,8 @@
    "earned": 5.4,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 3.0,
-   "net": 8.4,
+   "unrealised": 2.5,
+   "net": 7.9,
    "inBasket": true
   },
   {
@@ -1444,8 +1444,8 @@
    "earned": 21.61,
    "fills": 3,
    "realised": -1.0,
-   "unrealised": -5.65,
-   "net": 14.96,
+   "unrealised": -6.05,
+   "net": 14.56,
    "inBasket": true
   },
   {
