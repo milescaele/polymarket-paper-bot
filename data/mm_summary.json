@@ -1,18 +1,18 @@
 {
- "generated": 1798220980.6796997,
+ "generated": 1798222830.5041046,
  "started": 1798025239.7721448,
- "days": 2.266,
- "rewards": 233.9,
- "realised": -25.6,
- "unrealised": -107.3,
- "total": 101.0,
+ "days": 2.287,
+ "rewards": 234.84,
+ "realised": -27.9,
+ "unrealised": -100.6,
+ "total": 106.34,
  "capital": 1500.0,
- "perDay": 44.58,
- "fills": 40,
+ "perDay": 46.5,
+ "fills": 41,
  "rewardsByDay": {
   "2026-12-23": 95.43,
   "2026-12-24": 75.17,
-  "2026-12-25": 63.3
+  "2026-12-25": 64.23
  },
  "markets": [
   {
@@ -47,22 +47,18 @@
    "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
    "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt7-and-2pt9",
    "rate": 113,
-   "mid": 0.554,
-   "earned": 14.09,
-   "yesPos": 100,
+   "mid": 0.692,
+   "earned": 14.17,
+   "yesPos": 0,
    "noPos": 0,
-   "quotes": {
-    "bid": null,
-    "ask": 0.577,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20261229",
    "rate": 133,
-   "mid": 0.725,
-   "earned": 3.87,
+   "mid": 0.73,
+   "earned": 4.1,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -89,13 +85,13 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-us-netflix-movie-this-week-20261229",
    "rate": 96,
-   "mid": 0.03,
+   "mid": 0.029,
    "earned": 9.59,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.063,
+    "ask": 0.062,
     "n": 100
    }
   },
@@ -117,12 +113,12 @@
    "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
    "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
    "rate": 285,
-   "mid": 0.212,
-   "earned": 5.87,
+   "mid": 0.185,
+   "earned": 5.97,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.19,
+    "bid": 0.163,
     "ask": null,
     "n": 100
    }
@@ -132,7 +128,7 @@
    "slug": "will-canadas-gdp-growth-rate-mom-in-november-2026-be-between-0pt0-and-0pt1",
    "rate": 51,
    "mid": 0.33,
-   "earned": 3.94,
+   "earned": 4.16,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -146,7 +142,7 @@
    "slug": "will-trump-sign-the-chip-export-bill-december-29-31",
    "rate": 25,
    "mid": 0.335,
-   "earned": 0.91,
+   "earned": 0.92,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -160,7 +156,7 @@
    "slug": "will-jensen-huang-say-alpamayo-during-his-ces-2027-keynote",
    "rate": 38,
    "mid": 0.51,
-   "earned": 0.62,
+   "earned": 0.63,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -173,13 +169,13 @@
    "q": "Will \"Emily in Paris: Season 6\" be the top US Netflix show this week?",
    "slug": "will-emily-in-paris-season-6-be-the-top-us-netflix-show-this-week-20261229",
    "rate": 64,
-   "mid": 0.014,
+   "mid": 0.015,
    "earned": 0.95,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.047,
+    "ask": 0.048,
     "n": 100
    }
   },
@@ -188,16 +184,20 @@
    "slug": "will-alicia-keys-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
    "mid": 0.445,
-   "earned": 0.06,
+   "earned": 0.13,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": null
+   "quotes": {
+    "bid": 0.41,
+    "ask": 0.48,
+    "n": 100
+   }
   },
   {
    "q": "Will Blue Ivy Carter appear at the 2027 Big Game halftime show?",
    "slug": "will-blue-ivy-carter-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
-   "mid": 0.24,
+   "mid": 0.365,
    "earned": 0.04,
    "yesPos": 0,
    "noPos": 0,
@@ -207,13 +207,13 @@
    "q": "Will Rihanna appear at the 2027 Big Game halftime show?",
    "slug": "will-rihanna-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
-   "mid": 0.245,
-   "earned": 0.02,
+   "mid": 0.22,
+   "earned": 0.21,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.21,
-    "ask": 0.28,
+    "bid": 0.18,
+    "ask": 0.26,
     "n": 100
    }
   }
@@ -223,16 +223,6 @@
   "avg": -0.0383
  },
  "recentFills": [
-  {
-   "ts": 1798041980.116069,
-   "cid": "0xca11df505aed6755468d30e5277e4d8e3a20d53b17b75a400a7c470e0815c06a",
-   "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-   "side": "YES",
-   "price": 0.636,
-   "n": 100,
-   "why": "best ask 0.617 <= our bid",
-   "markout": -0.0765
-  },
   {
    "ts": 1798044380.0790784,
    "cid": "0x02be85a5e1592404f32347ecef552a94bf008000000000000000000000000000",
@@ -547,6 +537,16 @@
    "why": "best ask 0.457 <= our bid",
    "mid": 0.424,
    "markout": 0.045
+  },
+  {
+   "ts": 1798222290.4766853,
+   "cid": "0x73991c82042b5b751e3d398b8793b4454c405eb82f9d0964bf8ad7740cd48b39",
+   "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
+   "side": "NO",
+   "price": 0.424,
+   "n": 100,
+   "why": "best bid 0.605 >= our ask",
+   "mid": 0.629
   }
  ],
  "closed": [
@@ -661,6 +661,14 @@
    "n": 200,
    "pnl": 16.0,
    "how": "merged YES+NO"
+  },
+  {
+   "ts": 1798222290.4766974,
+   "cid": "0x73991c82042b5b751e3d398b8793b4454c405eb82f9d0964bf8ad7740cd48b39",
+   "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
+   "n": 100,
+   "pnl": -2.3,
+   "how": "merged YES+NO"
   }
  ],
  "cfg": {
@@ -694,30 +702,30 @@
   "dfrac": 0.5,
   "dfracB": 0.3,
   "since": 1798190765.1896846,
-  "rewards": 59.09,
-  "realised": 0,
-  "unrealised": -62.35,
-  "total": -3.26,
-  "fills": 5,
+  "rewards": 64.14,
+  "realised": -1.7,
+  "unrealised": -44.05,
+  "total": 18.39,
+  "fills": 6,
   "rewardsByDay": {
-   "2026-12-25": 59.09
+   "2026-12-25": 64.14
   },
   "A_since": {
-   "rewards": 63.3,
-   "fills": 3
+   "rewards": 64.23,
+   "fills": 4
   }
  },
  "classSplit": {
   "since": 1798190765.189686,
   "data": {
-   "earned": 10.77,
+   "earned": 11.1,
    "fills": 3,
    "markout": 20.5,
    "nmk": 2
   },
   "other": {
-   "earned": 7.65,
-   "fills": 0,
+   "earned": 8.26,
+   "fills": 1,
    "markout": 0.0,
    "nmk": 0
   }
@@ -737,8 +745,8 @@
    "earned": 0.95,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -44.5,
-   "net": -43.55,
+   "unrealised": -44.4,
+   "net": -43.45,
    "inBasket": true
   },
   {
@@ -755,26 +763,26 @@
    "earned": 9.59,
    "fills": 3,
    "realised": -10.0,
-   "unrealised": -8.95,
-   "net": -9.36,
+   "unrealised": -9.05,
+   "net": -9.46,
    "inBasket": true
   },
   {
    "q": "Will Jensen Huang say \"Alpamayo\" during his CES 2027 keynote?",
-   "earned": 0.62,
+   "earned": 0.63,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -8.0,
-   "net": -7.38,
+   "net": -7.37,
    "inBasket": true
   },
   {
    "q": "Will Trump sign the chip export bill from December 29 to 31?",
-   "earned": 1.26,
+   "earned": 1.28,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -6.5,
-   "net": -5.24,
+   "net": -5.22,
    "inBasket": true
   },
   {
@@ -821,15 +829,6 @@
    "unrealised": 0,
    "net": 0.02,
    "inBasket": false
-  },
-  {
-   "q": "Will Rihanna appear at the 2027 Big Game halftime show?",
-   "earned": 0.02,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.02,
-   "inBasket": true
   },
   {
    "q": "Will MrBeast's next video get less than 30 million views on day 1?",
@@ -895,15 +894,6 @@
    "inBasket": true
   },
   {
-   "q": "Will Alicia Keys appear at the 2027 Big Game halftime show?",
-   "earned": 0.06,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.06,
-   "inBasket": true
-  },
-  {
    "q": "Will the 2-year Treasury yield dip below 4.10% in 2027?",
    "earned": 0.07,
    "fills": 0,
@@ -958,6 +948,15 @@
    "inBasket": false
   },
   {
+   "q": "Will Alicia Keys appear at the 2027 Big Game halftime show?",
+   "earned": 0.13,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.13,
+   "inBasket": true
+  },
+  {
    "q": "Will Argentina's monthly inflation in December 2026 be between 1.7% and 1.9%?",
    "earned": 0.14,
    "fills": 0,
@@ -974,6 +973,15 @@
    "unrealised": 0,
    "net": 0.15,
    "inBasket": false
+  },
+  {
+   "q": "Will Rihanna appear at the 2027 Big Game halftime show?",
+   "earned": 0.21,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.21,
+   "inBasket": true
   },
   {
    "q": "Will Mexico\u2019s December unemployment rate be between 2.6% and 2.7%?",
@@ -1364,29 +1372,29 @@
   },
   {
    "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
-   "earned": 14.09,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -4.5,
-   "net": 9.59,
+   "earned": 14.17,
+   "fills": 2,
+   "realised": -2.3,
+   "unrealised": 0.0,
+   "net": 11.87,
    "inBasket": true
   },
   {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
-   "earned": 3.87,
+   "earned": 4.1,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 9.5,
-   "net": 13.37,
+   "unrealised": 9.0,
+   "net": 13.1,
    "inBasket": true
   },
   {
    "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
-   "earned": 3.94,
+   "earned": 4.16,
    "fills": 1,
    "realised": 0.0,
    "unrealised": 10.0,
-   "net": 13.94,
+   "net": 14.16,
    "inBasket": true
   },
   {
@@ -1409,11 +1417,11 @@
   },
   {
    "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-   "earned": 9.45,
+   "earned": 9.56,
    "fills": 3,
    "realised": -0.8,
-   "unrealised": 12.75,
-   "net": 21.4,
+   "unrealised": 15.45,
+   "net": 24.21,
    "inBasket": true
   }
  ],
