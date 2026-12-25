@@ -1,18 +1,18 @@
 {
- "generated": 1798188811.792324,
+ "generated": 1798190776.731705,
  "started": 1798025239.7721448,
- "days": 1.893,
- "rewards": 215.48,
- "realised": -41.6,
- "unrealised": -67.05,
- "total": 106.83,
+ "days": 1.916,
+ "rewards": 215.53,
+ "realised": -25.6,
+ "unrealised": -71.15,
+ "total": 118.78,
  "capital": 1700.0,
- "perDay": 56.43,
- "fills": 37,
+ "perDay": 62.0,
+ "fills": 39,
  "rewardsByDay": {
   "2026-12-23": 95.43,
   "2026-12-24": 75.17,
-  "2026-12-25": 44.87
+  "2026-12-25": 44.93
  },
  "markets": [
   {
@@ -44,39 +44,25 @@
    }
   },
   {
-   "q": "Will Alex Pereira fight Ciryl Gane next?",
-   "slug": "will-alex-pereira-fight-ciryl-gane-next",
-   "rate": 44,
-   "mid": 0.555,
-   "earned": 2.96,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
    "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
    "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt7-and-2pt9",
    "rate": 124,
-   "mid": 0.584,
+   "mid": 0.592,
    "earned": 13.46,
    "yesPos": 100,
    "noPos": 0,
-   "quotes": {
-    "bid": null,
-    "ask": 0.607,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20261229",
    "rate": 133,
-   "mid": 0.935,
+   "mid": 0.925,
    "earned": 3.47,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.9,
+    "bid": 0.89,
     "ask": null,
     "n": 100
    }
@@ -85,29 +71,21 @@
    "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
    "slug": "b300-average-rental-price-in-december-2026-above-10pt50",
    "rate": 285,
-   "mid": 0.175,
+   "mid": 0.125,
    "earned": 11.46,
    "yesPos": 0,
-   "noPos": 200,
-   "quotes": {
-    "bid": 0.15,
-    "ask": null,
-    "n": 200
-   }
+   "noPos": 0,
+   "quotes": null
   },
   {
    "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
    "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
    "rate": 285,
-   "mid": 0.21,
+   "mid": 0.165,
    "earned": 12.49,
    "yesPos": 0,
-   "noPos": 200,
-   "quotes": {
-    "bid": 0.18,
-    "ask": null,
-    "n": 200
-   }
+   "noPos": 0,
+   "quotes": null
   },
   {
    "q": "Will \"Raising The Cannons: Season 1\" be the #2 global Netflix show this week?",
@@ -141,7 +119,7 @@
    "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
    "slug": "will-ultimate-christmas-bing-crosby-be-the-billboard-200-1-album-for-the-week-of-january-2",
    "rate": 100,
-   "mid": 0.917,
+   "mid": 0.922,
    "earned": 21.61,
    "yesPos": 0,
    "noPos": 100,
@@ -151,12 +129,12 @@
    "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
    "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
    "rate": 285,
-   "mid": 0.21,
+   "mid": 0.207,
    "earned": 4.9,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.187,
+    "bid": 0.185,
     "ask": null,
     "n": 100
    }
@@ -165,13 +143,13 @@
    "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
    "slug": "will-canadas-gdp-growth-rate-mom-in-november-2026-be-between-0pt0-and-0pt1",
    "rate": 51,
-   "mid": 0.33,
+   "mid": 0.32,
    "earned": 3.55,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.36,
+    "ask": 0.35,
     "n": 100
    }
   },
@@ -179,7 +157,7 @@
    "q": "Will Trump sign the chip export bill from December 29 to 31?",
    "slug": "will-trump-sign-the-chip-export-bill-december-29-31",
    "rate": 25,
-   "mid": 0.35,
+   "mid": 0.345,
    "earned": 0.59,
    "yesPos": 0,
    "noPos": 100,
@@ -194,7 +172,7 @@
    "slug": "will-jensen-huang-say-alpamayo-during-his-ces-2027-keynote",
    "rate": 38,
    "mid": 0.515,
-   "earned": 0.35,
+   "earned": 0.36,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -204,45 +182,39 @@
    }
   },
   {
-   "q": "Will the Ornn B200 Index be at least $7.00 on December 31, 2026?",
-   "slug": "will-the-ornn-b200-index-be-at-least-7pt00-on-december-31-2026-20260709165336447",
+   "q": "McEntee's Republican nomination odds hit 15% by March 31?",
+   "slug": "mcentees-republican-nomination-odds-hit-15-by-march-31-2027",
    "rate": 200,
-   "mid": 0.826,
-   "earned": 0.9,
+   "mid": 0.285,
+   "earned": 0.02,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.793,
-    "ask": 0.859,
+    "bid": 0.25,
+    "ask": 0.32,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will \"Emily in Paris: Season 6\" be the top US Netflix show this week?",
+   "slug": "will-emily-in-paris-season-6-be-the-top-us-netflix-show-this-week-20261229",
+   "rate": 133,
+   "mid": 0.495,
+   "earned": 0.03,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.462,
+    "ask": 0.528,
     "n": 100
    }
   }
  ],
  "markout1h": {
-  "n": 32,
-  "avg": -0.0452
+  "n": 33,
+  "avg": -0.0458
  },
  "recentFills": [
-  {
-   "ts": 1798038440.0898325,
-   "cid": "0xc2f06bac7d0cca90da955eb02c9e726235ab42456e8ce88f1f0a3b50fb5d9e3b",
-   "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
-   "side": "YES",
-   "price": 0.45,
-   "n": 200,
-   "why": "best ask 0.43 <= our bid",
-   "markout": -0.2
-  },
-  {
-   "ts": 1798038500.0950954,
-   "cid": "0xca11df505aed6755468d30e5277e4d8e3a20d53b17b75a400a7c470e0815c06a",
-   "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-   "side": "NO",
-   "price": 0.372,
-   "n": 100,
-   "why": "best bid 0.644 >= our ask",
-   "markout": 0.0685
-  },
   {
    "ts": 1798040300.081085,
    "cid": "0xc15e7548d836a176ad5177c8910747b74f806d64805c10fc784aca80395bf9e4",
@@ -542,7 +514,28 @@
    "price": 0.14,
    "n": 100,
    "why": "best bid 0.9 >= our ask",
-   "mid": 0.93
+   "mid": 0.93,
+   "markout": -0.0625
+  },
+  {
+   "ts": 1798190776.727672,
+   "cid": "0xc2f06bac7d0cca90da955eb02c9e726235ab42456e8ce88f1f0a3b50fb5d9e3b",
+   "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+   "side": "YES",
+   "price": 0.15,
+   "n": 200,
+   "why": "best ask 0.14 <= our bid",
+   "mid": 0.125
+  },
+  {
+   "ts": 1798190776.7277026,
+   "cid": "0x5c275b48d0530e1543d893a10ba14f8d9d1f07fe791f018e1b5fc7c49734f339",
+   "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+   "side": "YES",
+   "price": 0.18,
+   "n": 200,
+   "why": "best ask 0.18 <= our bid",
+   "mid": 0.165
   }
  ],
  "closed": [
@@ -641,13 +634,29 @@
    "n": 100,
    "pnl": 2.0,
    "how": "merged YES+NO"
+  },
+  {
+   "ts": 1798190776.7276807,
+   "cid": "0xc2f06bac7d0cca90da955eb02c9e726235ab42456e8ce88f1f0a3b50fb5d9e3b",
+   "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+   "n": 200,
+   "pnl": 0.0,
+   "how": "merged YES+NO"
+  },
+  {
+   "ts": 1798190776.7277076,
+   "cid": "0x5c275b48d0530e1543d893a10ba14f8d9d1f07fe791f018e1b5fc7c49734f339",
+   "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+   "n": 200,
+   "pnl": 16.0,
+   "how": "merged YES+NO"
   }
  ],
  "cfg": {
   "markets": 15,
   "clip": 100,
   "dfrac": 0.5,
-  "dfracB": 0.7,
+  "dfracB": 0.3,
   "minDays": 4,
   "stopDays": 3,
   "minRate": 20,
@@ -655,22 +664,51 @@
   "bankroll": 5000.0
  },
  "shadowB": {
-  "note": "Shadow variant B: same markets and rule, quotes at dfracB of the max spread. Paper only.",
+  "note": "Shadow variant B run 2: same markets and rule, quotes at dfracB of the max spread. Paper only.",
+  "previousRuns": [
+   {
+    "dfrac": 0.7,
+    "started": 1798098540.383038,
+    "ended": 1798190765.1896763,
+    "rewards": 35.87,
+    "realised": 6.0,
+    "unrealisedAtEnd": -109.15,
+    "total": -67.28,
+    "rewardsByDay": {
+     "2026-12-24": 22.11293893126624,
+     "2026-12-25": 13.759985655406721
+    }
+   }
+  ],
   "dfrac": 0.5,
-  "dfracB": 0.7,
-  "since": 1798098540.383038,
-  "rewards": 35.87,
-  "realised": 6.0,
-  "unrealised": -109.15,
-  "total": -67.28,
-  "fills": 13,
+  "dfracB": 0.3,
+  "since": 1798190765.1896846,
+  "rewards": 0.14,
+  "realised": 0,
+  "unrealised": 0.0,
+  "total": 0.14,
+  "fills": 0,
   "rewardsByDay": {
-   "2026-12-24": 22.11,
-   "2026-12-25": 13.76
+   "2026-12-25": 0.14
   },
   "A_since": {
-   "rewards": 120.04,
-   "fills": 15
+   "rewards": 44.93,
+   "fills": 2
+  }
+ },
+ "classSplit": {
+  "since": 1798190765.189686,
+  "data": {
+   "earned": 0.03,
+   "fills": 2,
+   "markout": 0.0,
+   "nmk": 0
+  },
+  "other": {
+   "earned": 0.03,
+   "fills": 0,
+   "markout": 0.0,
+   "nmk": 0
   }
  },
  "byMarket": [
@@ -693,21 +731,21 @@
    "inBasket": false
   },
   {
+   "q": "Will Jensen Huang say \"Alpamayo\" during his CES 2027 keynote?",
+   "earned": 0.36,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -7.5,
+   "net": -7.14,
+   "inBasket": true
+  },
+  {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "earned": 3.47,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -11.5,
-   "net": -8.03,
-   "inBasket": true
-  },
-  {
-   "q": "Will Jensen Huang say \"Alpamayo\" during his CES 2027 keynote?",
-   "earned": 0.35,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -7.5,
-   "net": -7.15,
+   "unrealised": -10.5,
+   "net": -7.03,
    "inBasket": true
   },
   {
@@ -715,8 +753,8 @@
    "earned": 0.95,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -8.0,
-   "net": -7.05,
+   "unrealised": -7.5,
+   "net": -6.55,
    "inBasket": true
   },
   {
@@ -726,15 +764,6 @@
    "realised": -10.0,
    "unrealised": -5.5,
    "net": -5.91,
-   "inBasket": true
-  },
-  {
-   "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
-   "earned": 12.49,
-   "fills": 5,
-   "realised": -26.0,
-   "unrealised": 10.0,
-   "net": -3.51,
    "inBasket": true
   },
   {
@@ -751,9 +780,9 @@
    "earned": 2.96,
    "fills": 2,
    "realised": -4.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": -1.04,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will the Bank of Canada make no change to the target for the overnight rate at the March i",
@@ -774,6 +803,15 @@
    "inBasket": false
   },
   {
+   "q": "McEntee's Republican nomination odds hit 15% by March 31?",
+   "earned": 0.02,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.02,
+   "inBasket": true
+  },
+  {
    "q": "Will MrBeast's next video get less than 30 million views on day 1?",
    "earned": 0.03,
    "fills": 0,
@@ -790,6 +828,15 @@
    "unrealised": 0,
    "net": 0.03,
    "inBasket": false
+  },
+  {
+   "q": "Will \"Emily in Paris: Season 6\" be the top US Netflix show this week?",
+   "earned": 0.03,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.03,
+   "inBasket": true
   },
   {
    "q": "Will the Ornn H100 Index be between $2.75 and $3.00 on December 31, 2026?",
@@ -1129,9 +1176,9 @@
    "earned": 0.9,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.9,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will Elon Musk post 1400+ tweets in January 2027?",
@@ -1179,12 +1226,12 @@
    "inBasket": false
   },
   {
-   "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
-   "earned": 11.46,
-   "fills": 5,
-   "realised": -4.0,
-   "unrealised": -5.0,
-   "net": 2.46,
+   "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+   "earned": 12.49,
+   "fills": 6,
+   "realised": -10.0,
+   "unrealised": 0.0,
+   "net": 2.49,
    "inBasket": true
   },
   {
@@ -1197,12 +1244,12 @@
    "inBasket": false
   },
   {
-   "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
-   "earned": 13.46,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -1.5,
-   "net": 11.96,
+   "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+   "earned": 11.46,
+   "fills": 6,
+   "realised": -4.0,
+   "unrealised": 0.0,
+   "net": 7.46,
    "inBasket": true
   },
   {
@@ -1210,8 +1257,17 @@
    "earned": 3.55,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 10.0,
-   "net": 13.55,
+   "unrealised": 9.0,
+   "net": 12.55,
+   "inBasket": true
+  },
+  {
+   "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
+   "earned": 13.46,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -0.75,
+   "net": 12.71,
    "inBasket": true
   },
   {
@@ -1219,8 +1275,8 @@
    "earned": 21.61,
    "fills": 3,
    "realised": -1.0,
-   "unrealised": -5.7,
-   "net": 14.91,
+   "unrealised": -6.25,
+   "net": 14.36,
    "inBasket": true
   },
   {
@@ -1237,8 +1293,8 @@
    "earned": 8.48,
    "fills": 3,
    "realised": -0.8,
-   "unrealised": 13.05,
-   "net": 20.73,
+   "unrealised": 13.25,
+   "net": 20.93,
    "inBasket": true
   }
  ],
