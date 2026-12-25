@@ -1,30 +1,30 @@
 {
- "generated": 1798184912.0192473,
+ "generated": 1798186720.5449643,
  "started": 1798025239.7721448,
- "days": 1.848,
- "rewards": 211.04,
+ "days": 1.869,
+ "rewards": 213.46,
  "realised": -41.6,
- "unrealised": -71.15,
- "total": 98.29,
+ "unrealised": -70.1,
+ "total": 101.76,
  "capital": 1700.0,
- "perDay": 53.19,
- "fills": 36,
+ "perDay": 54.45,
+ "fills": 37,
  "rewardsByDay": {
   "2026-12-23": 95.43,
   "2026-12-24": 75.17,
-  "2026-12-25": 40.44
+  "2026-12-25": 42.86
  },
  "markets": [
   {
    "q": "US x Iran effective ceasefire continues through January 31, 2027?",
    "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
    "rate": 100,
-   "mid": 0.4,
-   "earned": 0.94,
+   "mid": 0.405,
+   "earned": 0.95,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.37,
+    "bid": 0.38,
     "ask": null,
     "n": 100
    }
@@ -57,13 +57,13 @@
    "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
    "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt7-and-2pt9",
    "rate": 124,
-   "mid": 0.581,
-   "earned": 13.11,
+   "mid": 0.582,
+   "earned": 13.32,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.604,
+    "ask": 0.605,
     "n": 100
    }
   },
@@ -71,7 +71,7 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20261229",
    "rate": 133,
-   "mid": 0.945,
+   "mid": 0.925,
    "earned": 3.47,
    "yesPos": 0,
    "noPos": 100,
@@ -82,7 +82,7 @@
    "slug": "b300-average-rental-price-in-december-2026-above-10pt50",
    "rate": 285,
    "mid": 0.185,
-   "earned": 10.57,
+   "earned": 11.37,
    "yesPos": 0,
    "noPos": 200,
    "quotes": {
@@ -95,22 +95,26 @@
    "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
    "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
    "rate": 285,
-   "mid": 0.215,
-   "earned": 12.05,
+   "mid": 0.21,
+   "earned": 12.07,
    "yesPos": 0,
    "noPos": 200,
-   "quotes": null
+   "quotes": {
+    "bid": 0.18,
+    "ask": null,
+    "n": 200
+   }
   },
   {
    "q": "Will \"Raising The Cannons: Season 1\" be the #2 global Netflix show this week?",
    "slug": "will-raising-the-cannons-season-1-be-the-2-global-netflix-show-this-week-20261229",
    "rate": 120,
-   "mid": 0.91,
+   "mid": 0.915,
    "earned": 3.91,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.87,
+    "bid": 0.88,
     "ask": null,
     "n": 100
    }
@@ -133,26 +137,22 @@
    "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
    "slug": "will-ultimate-christmas-bing-crosby-be-the-billboard-200-1-album-for-the-week-of-january-2",
    "rate": 100,
-   "mid": 0.825,
-   "earned": 21.16,
+   "mid": 0.92,
+   "earned": 21.61,
    "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.79,
-    "ask": 0.86,
-    "n": 100
-   }
+   "noPos": 100,
+   "quotes": null
   },
   {
    "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
    "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
    "rate": 285,
-   "mid": 0.225,
-   "earned": 4.56,
+   "mid": 0.21,
+   "earned": 4.73,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.202,
+    "bid": 0.187,
     "ask": null,
     "n": 100
    }
@@ -162,7 +162,7 @@
    "slug": "will-canadas-gdp-growth-rate-mom-in-november-2026-be-between-0pt0-and-0pt1",
    "rate": 51,
    "mid": 0.33,
-   "earned": 3.02,
+   "earned": 3.27,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -175,22 +175,18 @@
    "q": "Will Trump sign the chip export bill from December 29 to 31?",
    "slug": "will-trump-sign-the-chip-export-bill-december-29-31",
    "rate": 25,
-   "mid": 0.395,
-   "earned": 0.56,
+   "mid": 0.36,
+   "earned": 0.59,
    "yesPos": 0,
    "noPos": 100,
-   "quotes": {
-    "bid": 0.37,
-    "ask": null,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will Jensen Huang say \"Alpamayo\" during his CES 2027 keynote?",
    "slug": "will-jensen-huang-say-alpamayo-during-his-ces-2027-keynote",
    "rate": 38,
    "mid": 0.515,
-   "earned": 0.27,
+   "earned": 0.31,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -200,16 +196,16 @@
    }
   },
   {
-   "q": "Will Japan Q4 GDP growth (annualized) be between -0.8% and 0.0%?",
-   "slug": "will-japan-q4-gdp-growth-annualized-be-between-0pt8-and-0pt0",
-   "rate": 58,
-   "mid": 0.244,
-   "earned": 0.44,
+   "q": "Will the Ornn B200 Index be at least $7.00 on December 31, 2026?",
+   "slug": "will-the-ornn-b200-index-be-at-least-7pt00-on-december-31-2026-20260709165336447",
+   "rate": 200,
+   "mid": 0.824,
+   "earned": 0.03,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.221,
-    "ask": 0.267,
+    "bid": 0.791,
+    "ask": 0.856,
     "n": 100
    }
   }
@@ -219,16 +215,6 @@
   "avg": -0.0452
  },
  "recentFills": [
-  {
-   "ts": 1798038380.0708804,
-   "cid": "0x4b23afdee2cc1032cf6785ebbfae7b4d9910c1c92dd7f7d5efd712270cb4e022",
-   "q": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $3",
-   "side": "YES",
-   "price": 0.635,
-   "n": 100,
-   "why": "best ask 0.602 <= our bid",
-   "markout": -0.0995
-  },
   {
    "ts": 1798038440.0898325,
    "cid": "0xc2f06bac7d0cca90da955eb02c9e726235ab42456e8ce88f1f0a3b50fb5d9e3b",
@@ -539,6 +525,16 @@
    "why": "best ask 0.57 <= our bid",
    "mid": 0.55,
    "markout": -0.075
+  },
+  {
+   "ts": 1798185632.0421858,
+   "cid": "0x028b14efdc0a21f821de5a32162106d326008000000000000000000000000600",
+   "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
+   "side": "NO",
+   "price": 0.14,
+   "n": 100,
+   "why": "best bid 0.9 >= our ask",
+   "mid": 0.93
   }
  ],
  "closed": [
@@ -655,18 +651,18 @@
   "dfrac": 0.5,
   "dfracB": 0.7,
   "since": 1798098540.383038,
-  "rewards": 33.86,
+  "rewards": 35.07,
   "realised": 6.0,
-  "unrealised": -109.0,
-  "total": -69.14,
+  "unrealised": -112.5,
+  "total": -71.43,
   "fills": 13,
   "rewardsByDay": {
    "2026-12-24": 22.11,
-   "2026-12-25": 11.75
+   "2026-12-25": 12.95
   },
   "A_since": {
-   "rewards": 115.61,
-   "fills": 14
+   "rewards": 118.03,
+   "fills": 15
   }
  },
  "byMarket": [
@@ -675,8 +671,8 @@
    "earned": 3.91,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -52.0,
-   "net": -48.09,
+   "unrealised": -52.5,
+   "net": -48.59,
    "inBasket": true
   },
   {
@@ -690,11 +686,20 @@
   },
   {
    "q": "Will Trump sign the chip export bill from December 29 to 31?",
-   "earned": 0.92,
+   "earned": 0.94,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -12.5,
-   "net": -11.58,
+   "unrealised": -9.0,
+   "net": -8.06,
+   "inBasket": true
+  },
+  {
+   "q": "Will Jensen Huang say \"Alpamayo\" during his CES 2027 keynote?",
+   "earned": 0.31,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -7.5,
+   "net": -7.19,
    "inBasket": true
   },
   {
@@ -702,17 +707,8 @@
    "earned": 3.47,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -12.5,
-   "net": -9.03,
-   "inBasket": true
-  },
-  {
-   "q": "Will Jensen Huang say \"Alpamayo\" during his CES 2027 keynote?",
-   "earned": 0.27,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -7.5,
-   "net": -7.23,
+   "unrealised": -10.5,
+   "net": -7.03,
    "inBasket": true
   },
   {
@@ -726,11 +722,11 @@
   },
   {
    "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
-   "earned": 12.05,
+   "earned": 12.07,
    "fills": 5,
    "realised": -26.0,
-   "unrealised": 9.0,
-   "net": -4.95,
+   "unrealised": 10.0,
+   "net": -3.93,
    "inBasket": true
   },
   {
@@ -749,15 +745,6 @@
    "realised": -4.0,
    "unrealised": 0.0,
    "net": -1.04,
-   "inBasket": true
-  },
-  {
-   "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
-   "earned": 10.57,
-   "fills": 5,
-   "realised": -4.0,
-   "unrealised": -7.0,
-   "net": -0.43,
    "inBasket": true
   },
   {
@@ -795,6 +782,15 @@
    "unrealised": 0,
    "net": 0.03,
    "inBasket": false
+  },
+  {
+   "q": "Will the Ornn B200 Index be at least $7.00 on December 31, 2026?",
+   "earned": 0.03,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.03,
+   "inBasket": true
   },
   {
    "q": "Will the Ornn H100 Index be between $2.75 and $3.00 on December 31, 2026?",
@@ -959,6 +955,15 @@
    "inBasket": false
   },
   {
+   "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+   "earned": 11.37,
+   "fills": 5,
+   "realised": -4.0,
+   "unrealised": -7.0,
+   "net": 0.37,
+   "inBasket": true
+  },
+  {
    "q": "Will \"Raising The Cannons: Season 1\" be the #2 US Netflix show this week?",
    "earned": 0.37,
    "fills": 0,
@@ -995,12 +1000,12 @@
    "inBasket": false
   },
   {
-   "q": "Will Japan Q4 GDP growth (annualized) be between -0.8% and 0.0%?",
-   "earned": 0.44,
-   "fills": 0,
+   "q": "US x Iran effective ceasefire continues through January 31, 2027?",
+   "earned": 0.95,
+   "fills": 1,
    "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.44,
+   "unrealised": -0.5,
+   "net": 0.45,
    "inBasket": true
   },
   {
@@ -1121,13 +1126,13 @@
    "inBasket": false
   },
   {
-   "q": "US x Iran effective ceasefire continues through January 31, 2027?",
-   "earned": 0.94,
-   "fills": 1,
+   "q": "Will Japan Q4 GDP growth (annualized) be between -0.8% and 0.0%?",
+   "earned": 0.84,
+   "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.94,
-   "inBasket": true
+   "unrealised": 0,
+   "net": 0.84,
+   "inBasket": false
   },
   {
    "q": "Will Elon Musk post 1400+ tweets in January 2027?",
@@ -1185,20 +1190,29 @@
   },
   {
    "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
-   "earned": 13.11,
+   "earned": 13.32,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -1.75,
-   "net": 11.36,
+   "unrealised": -1.7,
+   "net": 11.62,
    "inBasket": true
   },
   {
    "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
-   "earned": 3.02,
+   "earned": 3.27,
    "fills": 1,
    "realised": 0.0,
    "unrealised": 10.0,
-   "net": 13.02,
+   "net": 13.27,
+   "inBasket": true
+  },
+  {
+   "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
+   "earned": 21.61,
+   "fills": 3,
+   "realised": -1.0,
+   "unrealised": -6.05,
+   "net": 14.56,
    "inBasket": true
   },
   {
@@ -1212,20 +1226,11 @@
   },
   {
    "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-   "earned": 8.14,
+   "earned": 8.32,
    "fills": 3,
    "realised": -0.8,
-   "unrealised": 11.5,
-   "net": 18.84,
-   "inBasket": true
-  },
-  {
-   "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
-   "earned": 21.16,
-   "fills": 2,
-   "realised": -1.0,
-   "unrealised": 0.0,
-   "net": 20.16,
+   "unrealised": 13.05,
+   "net": 20.57,
    "inBasket": true
   }
  ],
