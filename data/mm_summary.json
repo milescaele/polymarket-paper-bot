@@ -1,18 +1,18 @@
 {
- "generated": 1798207265.5413327,
+ "generated": 1798209075.5956426,
  "started": 1798025239.7721448,
- "days": 2.107,
- "rewards": 230.79,
+ "days": 2.128,
+ "rewards": 231.14,
  "realised": -25.6,
- "unrealised": -114.5,
- "total": 90.69,
+ "unrealised": -102.9,
+ "total": 102.64,
  "capital": 1500.0,
- "perDay": 43.05,
+ "perDay": 48.24,
  "fills": 40,
  "rewardsByDay": {
   "2026-12-23": 95.43,
   "2026-12-24": 75.17,
-  "2026-12-25": 60.19
+  "2026-12-25": 60.54
  },
  "markets": [
   {
@@ -20,7 +20,7 @@
    "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
    "rate": 100,
    "mid": 0.405,
-   "earned": 1.01,
+   "earned": 1.02,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -47,17 +47,21 @@
    "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
    "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt7-and-2pt9",
    "rate": 110,
-   "mid": 0.599,
-   "earned": 13.81,
+   "mid": 0.602,
+   "earned": 13.87,
    "yesPos": 100,
    "noPos": 0,
-   "quotes": null
+   "quotes": {
+    "bid": null,
+    "ask": 0.625,
+    "n": 100
+   }
   },
   {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20261229",
    "rate": 133,
-   "mid": 0.845,
+   "mid": 0.81,
    "earned": 3.47,
    "yesPos": 0,
    "noPos": 100,
@@ -71,19 +75,23 @@
    "earned": 3.91,
    "yesPos": 0,
    "noPos": 100,
-   "quotes": null
+   "quotes": {
+    "bid": 0.91,
+    "ask": null,
+    "n": 100
+   }
   },
   {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-us-netflix-movie-this-week-20261229",
    "rate": 96,
-   "mid": 0.055,
+   "mid": 0.04,
    "earned": 9.59,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.09,
+    "ask": 0.08,
     "n": 100
    }
   },
@@ -91,7 +99,7 @@
    "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
    "slug": "will-ultimate-christmas-bing-crosby-be-the-billboard-200-1-album-for-the-week-of-january-2",
    "rate": 100,
-   "mid": 0.926,
+   "mid": 0.872,
    "earned": 21.61,
    "yesPos": 0,
    "noPos": 100,
@@ -101,22 +109,18 @@
    "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
    "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
    "rate": 285,
-   "mid": 0.277,
-   "earned": 5.7,
+   "mid": 0.187,
+   "earned": 5.73,
    "yesPos": 0,
    "noPos": 100,
-   "quotes": {
-    "bid": 0.254,
-    "ask": null,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
    "slug": "will-canadas-gdp-growth-rate-mom-in-november-2026-be-between-0pt0-and-0pt1",
    "rate": 51,
    "mid": 0.32,
-   "earned": 3.65,
+   "earned": 3.66,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -129,7 +133,7 @@
    "q": "Will Trump sign the chip export bill from December 29 to 31?",
    "slug": "will-trump-sign-the-chip-export-bill-december-29-31",
    "rate": 25,
-   "mid": 0.37,
+   "mid": 0.39,
    "earned": 0.88,
    "yesPos": 0,
    "noPos": 100,
@@ -140,7 +144,7 @@
    "slug": "will-jensen-huang-say-alpamayo-during-his-ces-2027-keynote",
    "rate": 38,
    "mid": 0.51,
-   "earned": 0.56,
+   "earned": 0.57,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -153,45 +157,53 @@
    "q": "Will \"Emily in Paris: Season 6\" be the top US Netflix show this week?",
    "slug": "will-emily-in-paris-season-6-be-the-top-us-netflix-show-this-week-20261229",
    "rate": 64,
-   "mid": 0.091,
+   "mid": 0.06,
    "earned": 0.95,
    "yesPos": 100,
    "noPos": 0,
    "quotes": null
   },
   {
-   "q": "Will the Houthis successfully target shipping by December 31, 2026?",
-   "slug": "will-the-houthis-successfully-target-shipping-by-december-31-2026",
-   "rate": 100,
-   "mid": 0.495,
-   "earned": 0.26,
+   "q": "Will \"Sonic the Hedgehog 4\" Opening Weekend Box Office be between 60m and 70m?",
+   "slug": "will-sonic-the-hedgehog-4-opening-weekend-box-office-be-between-60m-and-70m",
+   "rate": 84,
+   "mid": 0.325,
+   "earned": 0.03,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.46,
-    "ask": 0.53,
+    "bid": 0.29,
+    "ask": 0.36,
     "n": 100
    }
   },
   {
-   "q": "Will ISM Services PMI be between 55.0 and 55.9 in December?",
-   "slug": "will-ism-services-pmi-be-between-55pt0-and-55pt9-in-december",
-   "rate": 43,
-   "mid": 0.15,
+   "q": "Will the 2-year Treasury yield hit 4.95% in 2027?",
+   "slug": "will-the-2-year-treasury-yield-hit-4-95-in-2027",
+   "rate": 40,
+   "mid": 0.77,
    "earned": 0.02,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": null
+   "quotes": {
+    "bid": 0.73,
+    "ask": 0.81,
+    "n": 100
+   }
   },
   {
-   "q": "Will the 2-year Treasury yield dip below 4.10% in 2027?",
-   "slug": "will-the-2-year-treasury-yield-dip-below-4-10-in-2027",
-   "rate": 40,
-   "mid": 0.545,
-   "earned": 0.07,
+   "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31",
+   "slug": "section-232-rate-on-canadian-aluminum-end-of-2027-above-20-to-40",
+   "rate": 80,
+   "mid": 0.345,
+   "earned": 0.02,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": null
+   "quotes": {
+    "bid": 0.32,
+    "ask": 0.37,
+    "n": 100
+   }
   }
  ],
  "markout1h": {
@@ -670,29 +682,29 @@
   "dfrac": 0.5,
   "dfracB": 0.3,
   "since": 1798190765.1896846,
-  "rewards": 44.85,
+  "rewards": 46.95,
   "realised": 0,
-  "unrealised": -42.6,
-  "total": 2.25,
+  "unrealised": -36.7,
+  "total": 10.25,
   "fills": 2,
   "rewardsByDay": {
-   "2026-12-25": 44.85
+   "2026-12-25": 46.95
   },
   "A_since": {
-   "rewards": 60.19,
+   "rewards": 60.54,
    "fills": 3
   }
  },
  "classSplit": {
   "since": 1798190765.189686,
   "data": {
-   "earned": 9.97,
+   "earned": 10.03,
    "fills": 3,
    "markout": 20.5,
    "nmk": 2
   },
   "other": {
-   "earned": 5.34,
+   "earned": 5.64,
    "fills": 0,
    "markout": 0.0,
    "nmk": 0
@@ -713,8 +725,8 @@
    "earned": 0.95,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -36.75,
-   "net": -35.8,
+   "unrealised": -39.9,
+   "net": -38.95,
    "inBasket": true
   },
   {
@@ -731,17 +743,8 @@
    "earned": 1.24,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -10.0,
-   "net": -8.76,
-   "inBasket": true
-  },
-  {
-   "q": "Will Jensen Huang say \"Alpamayo\" during his CES 2027 keynote?",
-   "earned": 0.56,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -8.0,
-   "net": -7.44,
+   "unrealised": -12.0,
+   "net": -10.76,
    "inBasket": true
   },
   {
@@ -749,8 +752,17 @@
    "earned": 9.59,
    "fills": 3,
    "realised": -10.0,
-   "unrealised": -6.5,
-   "net": -6.91,
+   "unrealised": -8.0,
+   "net": -8.41,
+   "inBasket": true
+  },
+  {
+   "q": "Will Jensen Huang say \"Alpamayo\" during his CES 2027 keynote?",
+   "earned": 0.57,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -8.0,
+   "net": -7.43,
    "inBasket": true
   },
   {
@@ -788,6 +800,15 @@
    "unrealised": 0,
    "net": 0.02,
    "inBasket": false
+  },
+  {
+   "q": "Will the 2-year Treasury yield hit 4.95% in 2027?",
+   "earned": 0.02,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.02,
+   "inBasket": true
   },
   {
    "q": "Will MrBeast's next video get less than 30 million views on day 1?",
@@ -839,9 +860,9 @@
    "earned": 0.07,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.07,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will the Fed increase interest rates by 25 bps after the June 2027 meeting?",
@@ -859,15 +880,6 @@
    "realised": 0.0,
    "unrealised": 0,
    "net": 0.1,
-   "inBasket": false
-  },
-  {
-   "q": "Will \"Sonic the Hedgehog 4\" Opening Weekend Box Office be between 60m and 70m?",
-   "earned": 0.11,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0,
-   "net": 0.11,
    "inBasket": false
   },
   {
@@ -896,6 +908,15 @@
    "unrealised": 0,
    "net": 0.13,
    "inBasket": false
+  },
+  {
+   "q": "Will \"Sonic the Hedgehog 4\" Opening Weekend Box Office be between 60m and 70m?",
+   "earned": 0.14,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.14,
+   "inBasket": true
   },
   {
    "q": "Will Argentina's monthly inflation in December 2026 be between 1.7% and 1.9%?",
@@ -1019,9 +1040,9 @@
    "earned": 0.43,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.43,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will \"Big Walk\" win Sit Back and Relax at the 2026 Steam Awards?",
@@ -1079,11 +1100,11 @@
   },
   {
    "q": "US x Iran effective ceasefire continues through January 31, 2027?",
-   "earned": 1.01,
+   "earned": 1.02,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -0.5,
-   "net": 0.51,
+   "net": 0.52,
    "inBasket": true
   },
   {
@@ -1186,15 +1207,6 @@
    "inBasket": false
   },
   {
-   "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31",
-   "earned": 0.88,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0,
-   "net": 0.88,
-   "inBasket": false
-  },
-  {
    "q": "Will the Ornn B200 Index be at least $7.00 on December 31, 2026?",
    "earned": 0.9,
    "fills": 0,
@@ -1204,12 +1216,12 @@
    "inBasket": false
   },
   {
-   "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
-   "earned": 3.47,
-   "fills": 1,
+   "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31",
+   "earned": 0.9,
+   "fills": 0,
    "realised": 0.0,
-   "unrealised": -2.5,
-   "net": 0.97,
+   "unrealised": 0.0,
+   "net": 0.9,
    "inBasket": true
   },
   {
@@ -1276,13 +1288,22 @@
    "inBasket": false
   },
   {
+   "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
+   "earned": 3.47,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": 1.0,
+   "net": 4.47,
+   "inBasket": true
+  },
+  {
    "q": "Will the Houthis successfully target shipping by December 31, 2026?",
-   "earned": 3.28,
+   "earned": 3.44,
    "fills": 2,
    "realised": 2.0,
-   "unrealised": 0.0,
-   "net": 5.28,
-   "inBasket": true
+   "unrealised": 0,
+   "net": 5.44,
+   "inBasket": false
   },
   {
    "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
@@ -1304,38 +1325,20 @@
   },
   {
    "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
-   "earned": 3.65,
+   "earned": 3.66,
    "fills": 1,
    "realised": 0.0,
    "unrealised": 9.0,
-   "net": 12.65,
+   "net": 12.66,
    "inBasket": true
   },
   {
    "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
-   "earned": 13.81,
+   "earned": 13.87,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 0.05,
-   "net": 13.86,
-   "inBasket": true
-  },
-  {
-   "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
-   "earned": 21.61,
-   "fills": 3,
-   "realised": -1.0,
-   "unrealised": -6.65,
-   "net": 13.96,
-   "inBasket": true
-  },
-  {
-   "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-   "earned": 9.29,
-   "fills": 3,
-   "realised": -0.8,
-   "unrealised": 6.25,
-   "net": 14.74,
+   "unrealised": 0.3,
+   "net": 14.17,
    "inBasket": true
   },
   {
@@ -1346,6 +1349,24 @@
    "unrealised": 0,
    "net": 16.0,
    "inBasket": false
+  },
+  {
+   "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
+   "earned": 21.61,
+   "fills": 3,
+   "realised": -1.0,
+   "unrealised": -1.2,
+   "net": 19.41,
+   "inBasket": true
+  },
+  {
+   "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
+   "earned": 9.32,
+   "fills": 3,
+   "realised": -0.8,
+   "unrealised": 15.3,
+   "net": 23.82,
+   "inBasket": true
   }
  ],
  "byMarketNote": "Per-market rewards counted from Dec 24 (earlier rewards of rotated-out markets were not attributed); fills and closed P/L back-filled from the start."
