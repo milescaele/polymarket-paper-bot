@@ -1,5 +1,5 @@
 {
- "generated": 1798216592.1461647,
+ "generated": 1798218394.9815571,
  "stake": 10.0,
  "resetAt": 1798020600,
  "active": [
@@ -7,46 +7,46 @@
  ],
  "all": {
   "late_fav|default": {
-   "trades": 347,
-   "settled": 346,
-   "wins": 335,
-   "pnl": 28.93,
-   "staked": 3460.0,
-   "fees": 7.24,
-   "roi": 0.0084,
-   "hit": 0.9682
+   "trades": 351,
+   "settled": 350,
+   "wins": 338,
+   "pnl": 20.2,
+   "staked": 3500.0,
+   "fees": 7.33,
+   "roi": 0.0058,
+   "hit": 0.9657
   },
   "late_fav|tuned": {
-   "trades": 267,
-   "settled": 266,
-   "wins": 250,
-   "pnl": 20.41,
-   "staked": 2660.0,
-   "fees": 9.4,
-   "roi": 0.0077,
-   "hit": 0.9398
+   "trades": 272,
+   "settled": 271,
+   "wins": 254,
+   "pnl": 16.06,
+   "staked": 2710.0,
+   "fees": 9.73,
+   "roi": 0.0059,
+   "hit": 0.9373
   }
  },
  "last24h": {
   "late_fav|default": {
    "trades": 146,
    "settled": 145,
-   "wins": 139,
-   "pnl": -3.53,
+   "wins": 138,
+   "pnl": -13.97,
    "staked": 1450.0,
-   "fees": 2.98,
-   "roi": -0.0024,
-   "hit": 0.9586
+   "fees": 2.99,
+   "roi": -0.0096,
+   "hit": 0.9517
   },
   "late_fav|tuned": {
-   "trades": 141,
-   "settled": 140,
+   "trades": 142,
+   "settled": 141,
    "wins": 127,
-   "pnl": -0.68,
-   "staked": 1400.0,
-   "fees": 6.71,
-   "roi": -0.0005,
-   "hit": 0.9071
+   "pnl": -6.53,
+   "staked": 1410.0,
+   "fees": 6.97,
+   "roi": -0.0046,
+   "hit": 0.9007
   }
  },
  "params": {
@@ -60,7 +60,7 @@
    "lo": 0.85,
    "hi": 0.95,
    "tmin": 120,
-   "tmax": 270
+   "tmax": 290
   }
  },
  "rule": null,
@@ -482,12 +482,29 @@
      }
     }
    }
+  },
+  {
+   "ts": 1798217187.098625,
+   "markets": 370,
+   "report": {
+    "late_fav": {
+     "fit_best": 0.0272,
+     "val_best": 0.0105,
+     "val_default": 0.0048,
+     "adopted": {
+      "lo": 0.85,
+      "hi": 0.95,
+      "tmin": 120,
+      "tmax": 290
+     }
+    }
+   }
   }
  ],
  "health": {
   "run_started": 1798205760.606819,
-  "loops": 10820,
-  "errors": 1,
-  "last_error": "13:50:10 ReadTimeout: HTTPSConnectionPool(host='gamma-api.polymarket.com', port=443): Read timed out. (read timeout=10)"
+  "loops": 12612,
+  "errors": 2,
+  "last_error": "16:50:10 ReadTimeout: HTTPSConnectionPool(host='gamma-api.polymarket.com', port=443): Read timed out. (read timeout=10)"
  }
 }
