@@ -1,18 +1,18 @@
 {
- "generated": 1798199945.5190792,
+ "generated": 1798201756.2622504,
  "started": 1798025239.7721448,
- "days": 2.022,
- "rewards": 225.63,
+ "days": 2.043,
+ "rewards": 227.01,
  "realised": -25.6,
- "unrealised": -63.9,
- "total": 136.13,
- "capital": 1500.0,
- "perDay": 67.32,
+ "unrealised": -65.15,
+ "total": 136.26,
+ "capital": 1600.0,
+ "perDay": 66.69,
  "fills": 40,
  "rewardsByDay": {
   "2026-12-23": 95.43,
   "2026-12-24": 75.17,
-  "2026-12-25": 55.03
+  "2026-12-25": 56.4
  },
  "markets": [
   {
@@ -20,7 +20,7 @@
    "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
    "rate": 100,
    "mid": 0.405,
-   "earned": 0.98,
+   "earned": 0.99,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -47,13 +47,13 @@
    "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
    "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt7-and-2pt9",
    "rate": 110,
-   "mid": 0.602,
-   "earned": 13.51,
+   "mid": 0.601,
+   "earned": 13.53,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.625,
+    "ask": 0.624,
     "n": 100
    }
   },
@@ -113,22 +113,18 @@
    "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
    "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
    "rate": 285,
-   "mid": 0.185,
-   "earned": 5.29,
+   "mid": 0.218,
+   "earned": 5.32,
    "yesPos": 0,
    "noPos": 100,
-   "quotes": {
-    "bid": 0.163,
-    "ask": null,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
    "slug": "will-canadas-gdp-growth-rate-mom-in-november-2026-be-between-0pt0-and-0pt1",
    "rate": 51,
    "mid": 0.32,
-   "earned": 3.61,
+   "earned": 3.62,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -141,8 +137,8 @@
    "q": "Will Trump sign the chip export bill from December 29 to 31?",
    "slug": "will-trump-sign-the-chip-export-bill-december-29-31",
    "rate": 25,
-   "mid": 0.365,
-   "earned": 0.81,
+   "mid": 0.37,
+   "earned": 0.88,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -156,7 +152,7 @@
    "slug": "will-jensen-huang-say-alpamayo-during-his-ces-2027-keynote",
    "rate": 38,
    "mid": 0.51,
-   "earned": 0.48,
+   "earned": 0.5,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -169,52 +165,52 @@
    "q": "Will \"Emily in Paris: Season 6\" be the top US Netflix show this week?",
    "slug": "will-emily-in-paris-season-6-be-the-top-us-netflix-show-this-week-20261229",
    "rate": 64,
-   "mid": 0.521,
+   "mid": 0.546,
    "earned": 0.95,
    "yesPos": 100,
    "noPos": 0,
    "quotes": null
   },
   {
-   "q": "McEntee's Republican nomination odds hit 12% by March 31?",
-   "slug": "mcentees-republican-nomination-odds-hit-12-by-march-31-2027",
-   "rate": 200,
-   "mid": 0.45,
-   "earned": 0.43,
+   "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential e",
+   "slug": "will-marine-le-pen-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-aude",
+   "rate": 100,
+   "mid": 0.76,
+   "earned": 0.02,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.72,
+    "ask": 0.8,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will there be 4 or more North Korea tests in December 2026?",
+   "slug": "will-there-be-4-or-more-north-korea-tests-in-december-2026",
+   "rate": 45,
+   "mid": 0.44,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
     "bid": 0.41,
-    "ask": 0.49,
+    "ask": 0.47,
     "n": 100
    }
   },
   {
-   "q": "Will \"Emily in Paris: Season 6\" be the #2 US Netflix show this week?",
-   "slug": "will-emily-in-paris-season-6-be-the-2-us-netflix-show-this-week-20261229",
-   "rate": 56,
-   "mid": 0.424,
-   "earned": 0.63,
+   "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+   "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
+   "rate": 285,
+   "mid": 0.28,
+   "earned": 0.02,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.401,
-    "ask": 0.447,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31",
-   "slug": "section-232-rate-on-canadian-aluminum-end-of-2027-above-20-to-40",
-   "rate": 92,
-   "mid": 0.375,
-   "earned": 0.53,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.35,
-    "ask": 0.4,
-    "n": 100
+    "bid": 0.25,
+    "ask": 0.31,
+    "n": 200
    }
   }
  ],
@@ -693,29 +689,29 @@
   "dfrac": 0.5,
   "dfracB": 0.3,
   "since": 1798190765.1896846,
-  "rewards": 27.49,
+  "rewards": 31.95,
   "realised": 0,
-  "unrealised": 4.9,
-  "total": 32.39,
+  "unrealised": 7.45,
+  "total": 39.4,
   "fills": 1,
   "rewardsByDay": {
-   "2026-12-25": 27.49
+   "2026-12-25": 31.95
   },
   "A_since": {
-   "rewards": 55.03,
+   "rewards": 56.4,
    "fills": 3
   }
  },
  "classSplit": {
   "since": 1798190765.189686,
   "data": {
-   "earned": 7.1,
+   "earned": 7.55,
    "fills": 3,
    "markout": 20.5,
    "nmk": 2
   },
   "other": {
-   "earned": 3.06,
+   "earned": 3.98,
    "fills": 0,
    "markout": 0.0,
    "nmk": 0
@@ -742,20 +738,20 @@
   },
   {
    "q": "Will Trump sign the chip export bill from December 29 to 31?",
-   "earned": 1.17,
+   "earned": 1.23,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -9.5,
-   "net": -8.33,
+   "unrealised": -10.0,
+   "net": -8.77,
    "inBasket": true
   },
   {
    "q": "Will Jensen Huang say \"Alpamayo\" during his CES 2027 keynote?",
-   "earned": 0.48,
+   "earned": 0.5,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -8.0,
-   "net": -7.52,
+   "net": -7.5,
    "inBasket": true
   },
   {
@@ -804,6 +800,15 @@
    "inBasket": false
   },
   {
+   "q": "Will there be 4 or more North Korea tests in December 2026?",
+   "earned": 0.01,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.01,
+   "inBasket": true
+  },
+  {
    "q": "Will Mexico\u2019s December unemployment rate be greater than or equal to 2.8%?",
    "earned": 0.02,
    "fills": 0,
@@ -811,6 +816,15 @@
    "unrealised": 0,
    "net": 0.02,
    "inBasket": false
+  },
+  {
+   "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential e",
+   "earned": 0.02,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.02,
+   "inBasket": true
   },
   {
    "q": "Will MrBeast's next video get less than 30 million views on day 1?",
@@ -1029,15 +1043,6 @@
    "inBasket": false
   },
   {
-   "q": "McEntee's Republican nomination odds hit 12% by March 31?",
-   "earned": 0.43,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.43,
-   "inBasket": true
-  },
-  {
    "q": "Will \"Big Walk\" win Sit Back and Relax at the 2026 Steam Awards?",
    "earned": 0.45,
    "fills": 0,
@@ -1065,15 +1070,6 @@
    "inBasket": false
   },
   {
-   "q": "US x Iran effective ceasefire continues through January 31, 2027?",
-   "earned": 0.98,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -0.5,
-   "net": 0.48,
-   "inBasket": true
-  },
-  {
    "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French president",
    "earned": 0.48,
    "fills": 0,
@@ -1081,6 +1077,15 @@
    "unrealised": 0,
    "net": 0.48,
    "inBasket": false
+  },
+  {
+   "q": "US x Iran effective ceasefire continues through January 31, 2027?",
+   "earned": 0.99,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -0.5,
+   "net": 0.49,
+   "inBasket": true
   },
   {
    "q": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
@@ -1099,15 +1104,6 @@
    "unrealised": 0,
    "net": 0.53,
    "inBasket": false
-  },
-  {
-   "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31",
-   "earned": 0.53,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.53,
-   "inBasket": true
   },
   {
    "q": "McEntee's Republican nomination odds hit 15% by March 31?",
@@ -1191,6 +1187,24 @@
    "inBasket": false
   },
   {
+   "q": "McEntee's Republican nomination odds hit 12% by March 31?",
+   "earned": 0.85,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0,
+   "net": 0.85,
+   "inBasket": false
+  },
+  {
+   "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31",
+   "earned": 0.88,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0,
+   "net": 0.88,
+   "inBasket": false
+  },
+  {
    "q": "Will the Ornn B200 Index be at least $7.00 on December 31, 2026?",
    "earned": 0.9,
    "fills": 0,
@@ -1255,12 +1269,12 @@
   },
   {
    "q": "Will \"Emily in Paris: Season 6\" be the #2 US Netflix show this week?",
-   "earned": 2.33,
+   "earned": 2.74,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 2.33,
-   "inBasket": true
+   "unrealised": 0,
+   "net": 2.74,
+   "inBasket": false
   },
   {
    "q": "Will the Houthis successfully target shipping by December 31, 2026?",
@@ -1273,20 +1287,11 @@
   },
   {
    "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
-   "earned": 15.22,
+   "earned": 15.24,
    "fills": 6,
    "realised": -10.0,
-   "unrealised": 0,
-   "net": 5.22,
-   "inBasket": false
-  },
-  {
-   "q": "Will \"Emily in Paris: Season 6\" be the top US Netflix show this week?",
-   "earned": 0.95,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 6.2,
-   "net": 7.15,
+   "unrealised": 0.0,
+   "net": 5.24,
    "inBasket": true
   },
   {
@@ -1299,21 +1304,30 @@
    "inBasket": false
   },
   {
+   "q": "Will \"Emily in Paris: Season 6\" be the top US Netflix show this week?",
+   "earned": 0.95,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": 8.75,
+   "net": 9.7,
+   "inBasket": true
+  },
+  {
    "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
-   "earned": 3.61,
+   "earned": 3.62,
    "fills": 1,
    "realised": 0.0,
    "unrealised": 9.0,
-   "net": 12.61,
+   "net": 12.62,
    "inBasket": true
   },
   {
    "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
-   "earned": 13.51,
+   "earned": 13.53,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 0.3,
-   "net": 13.81,
+   "unrealised": 0.25,
+   "net": 13.78,
    "inBasket": true
   },
   {
@@ -1336,11 +1350,11 @@
   },
   {
    "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-   "earned": 8.88,
+   "earned": 8.91,
    "fills": 3,
    "realised": -0.8,
-   "unrealised": 15.45,
-   "net": 23.53,
+   "unrealised": 12.2,
+   "net": 20.31,
    "inBasket": true
   }
  ],
