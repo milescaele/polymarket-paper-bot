@@ -1,17 +1,18 @@
 {
- "generated": 1798155326.7236884,
+ "generated": 1798157178.9058104,
  "started": 1798025239.7721448,
- "days": 1.506,
- "rewards": 168.68,
+ "days": 1.527,
+ "rewards": 170.88,
  "realised": -43.6,
- "unrealised": -18.3,
- "total": 106.78,
+ "unrealised": -25.4,
+ "total": 101.88,
  "capital": 1700.0,
- "perDay": 70.92,
+ "perDay": 66.71,
  "fills": 31,
  "rewardsByDay": {
   "2026-12-23": 95.43,
-  "2026-12-24": 73.25
+  "2026-12-24": 75.17,
+  "2026-12-25": 0.27
  },
  "markets": [
   {
@@ -56,15 +57,11 @@
    "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
    "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt7-and-2pt9",
    "rate": 124,
-   "mid": 0.598,
-   "earned": 11.16,
+   "mid": 0.569,
+   "earned": 11.78,
    "yesPos": 100,
    "noPos": 0,
-   "quotes": {
-    "bid": null,
-    "ask": 0.621,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
@@ -85,7 +82,7 @@
    "slug": "b300-average-rental-price-in-december-2026-above-10pt50",
    "rate": 285,
    "mid": 0.205,
-   "earned": 7.8,
+   "earned": 8.01,
    "yesPos": 0,
    "noPos": 200,
    "quotes": {
@@ -99,20 +96,16 @@
    "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
    "rate": 285,
    "mid": 0.235,
-   "earned": 6.25,
+   "earned": 6.55,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": {
-    "bid": 0.21,
-    "ask": 0.26,
-    "n": 200
-   }
+   "quotes": null
   },
   {
    "q": "Will \"Raising The Cannons: Season 1\" be the #2 global Netflix show this week?",
    "slug": "will-raising-the-cannons-season-1-be-the-2-global-netflix-show-this-week-20261229",
    "rate": 120,
-   "mid": 0.53,
+   "mid": 0.54,
    "earned": 3.2,
    "yesPos": 0,
    "noPos": 100,
@@ -122,12 +115,12 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-us-netflix-movie-this-week-20261229",
    "rate": 96,
-   "mid": 0.115,
-   "earned": 6.31,
+   "mid": 0.11,
+   "earned": 6.89,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.08,
+    "bid": 0.07,
     "ask": 0.15,
     "n": 100
    }
@@ -136,7 +129,7 @@
    "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
    "slug": "will-ultimate-christmas-bing-crosby-be-the-billboard-200-1-album-for-the-week-of-january-2",
    "rate": 100,
-   "mid": 0.77,
+   "mid": 0.775,
    "earned": 5.0,
    "yesPos": 0,
    "noPos": 0,
@@ -146,26 +139,22 @@
    "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
    "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
    "rate": 285,
-   "mid": 0.275,
-   "earned": 2.3,
+   "mid": 0.301,
+   "earned": 2.36,
    "yesPos": 0,
    "noPos": 100,
-   "quotes": {
-    "bid": 0.252,
-    "ask": null,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will the Houthis successfully target shipping by December 31, 2026?",
    "slug": "will-the-houthis-successfully-target-shipping-by-december-31-2026",
    "rate": 100,
-   "mid": 0.47,
-   "earned": 0.74,
+   "mid": 0.475,
+   "earned": 0.88,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.43,
+    "bid": 0.44,
     "ask": null,
     "n": 100
    }
@@ -175,7 +164,7 @@
    "slug": "will-canadas-gdp-growth-rate-mom-in-november-2026-be-between-0pt0-and-0pt1",
    "rate": 51,
    "mid": 0.315,
-   "earned": 0.16,
+   "earned": 0.17,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -188,13 +177,13 @@
    "q": "Will Core PCE YoY be 3.3% in December?",
    "slug": "will-core-pce-yoy-be-3pt3-in-december",
    "rate": 75,
-   "mid": 0.31,
-   "earned": 0.01,
+   "mid": 0.32,
+   "earned": 0.26,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.28,
-    "ask": 0.34,
+    "bid": 0.29,
+    "ask": 0.35,
     "n": 100
    }
   },
@@ -202,15 +191,11 @@
    "q": "By Dec 31, 2027: \u2191 40%",
    "slug": "will-the-kospi-close-at-or-above-745977-by-december-31-2027",
    "rate": 40,
-   "mid": 0.38,
-   "earned": 0.01,
+   "mid": 0.35,
+   "earned": 0.03,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": {
-    "bid": 0.34,
-    "ask": 0.42,
-    "n": 100
-   }
+   "quotes": null
   }
  ],
  "markout1h": {
@@ -639,27 +624,28 @@
   "dfrac": 0.5,
   "dfracB": 0.7,
   "since": 1798098540.383038,
-  "rewards": 21.32,
+  "rewards": 22.2,
   "realised": 0.0,
-  "unrealised": -85.8,
-  "total": -64.48,
+  "unrealised": -89.95,
+  "total": -67.75,
   "fills": 10,
   "rewardsByDay": {
-   "2026-12-24": 21.32
+   "2026-12-24": 22.11,
+   "2026-12-25": 0.09
   },
   "A_since": {
-   "rewards": 73.25,
+   "rewards": 75.45,
    "fills": 9
   }
  },
  "byMarket": [
   {
    "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
-   "earned": 6.25,
+   "earned": 6.55,
    "fills": 4,
    "realised": -26.0,
    "unrealised": 0.0,
-   "net": -19.75,
+   "net": -19.45,
    "inBasket": true
   },
   {
@@ -676,17 +662,8 @@
    "earned": 3.2,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -14.0,
-   "net": -10.8,
-   "inBasket": true
-  },
-  {
-   "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
-   "earned": 7.8,
-   "fills": 5,
-   "realised": -4.0,
-   "unrealised": -11.0,
-   "net": -7.2,
+   "unrealised": -15.0,
+   "net": -11.8,
    "inBasket": true
   },
   {
@@ -699,12 +676,21 @@
    "inBasket": true
   },
   {
+   "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+   "earned": 8.01,
+   "fills": 5,
+   "realised": -4.0,
+   "unrealised": -11.0,
+   "net": -6.99,
+   "inBasket": true
+  },
+  {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
-   "earned": 6.31,
+   "earned": 6.89,
    "fills": 2,
    "realised": -10.0,
    "unrealised": 0.0,
-   "net": -3.69,
+   "net": -3.11,
    "inBasket": true
   },
   {
@@ -735,24 +721,6 @@
    "inBasket": false
   },
   {
-   "q": "Will Core PCE YoY be 3.3% in December?",
-   "earned": 0.01,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.01,
-   "inBasket": true
-  },
-  {
-   "q": "By Dec 31, 2027: \u2191 40%",
-   "earned": 0.01,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.01,
-   "inBasket": true
-  },
-  {
    "q": "Will Mexico\u2019s December unemployment rate be greater than or equal to 2.8%?",
    "earned": 0.02,
    "fills": 0,
@@ -769,6 +737,15 @@
    "unrealised": 0,
    "net": 0.03,
    "inBasket": false
+  },
+  {
+   "q": "By Dec 31, 2027: \u2191 40%",
+   "earned": 0.03,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.03,
+   "inBasket": true
   },
   {
    "q": "Will the Ornn H100 Index be between $2.75 and $3.00 on December 31, 2026?",
@@ -877,6 +854,15 @@
    "unrealised": 0,
    "net": 0.23,
    "inBasket": false
+  },
+  {
+   "q": "Will Core PCE YoY be 3.3% in December?",
+   "earned": 0.26,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.26,
+   "inBasket": true
   },
   {
    "q": "Will \"How to Fish\" win Better With Friends at the 2026 Steam Awards?",
@@ -1105,38 +1091,38 @@
   },
   {
    "q": "Will the Houthis successfully target shipping by December 31, 2026?",
-   "earned": 1.81,
+   "earned": 1.95,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 3.0,
-   "net": 4.81,
+   "unrealised": 2.5,
+   "net": 4.45,
    "inBasket": true
   },
   {
    "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
-   "earned": 0.16,
+   "earned": 0.17,
    "fills": 1,
    "realised": 0.0,
    "unrealised": 8.5,
-   "net": 8.66,
+   "net": 8.67,
    "inBasket": true
   },
   {
    "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
-   "earned": 11.16,
+   "earned": 11.78,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -0.1,
-   "net": 11.06,
+   "unrealised": -3.05,
+   "net": 8.73,
    "inBasket": true
   },
   {
    "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-   "earned": 5.89,
+   "earned": 5.95,
    "fills": 3,
    "realised": -0.8,
-   "unrealised": 6.55,
-   "net": 11.64,
+   "unrealised": 3.9,
+   "net": 9.05,
    "inBasket": true
   },
   {
