@@ -1,18 +1,18 @@
 {
- "generated": 1798228300.070831,
+ "generated": 1798230150.5004084,
  "started": 1798025239.7721448,
- "days": 2.35,
- "rewards": 239.91,
- "realised": -27.9,
- "unrealised": -106.6,
- "total": 105.41,
+ "days": 2.372,
+ "rewards": 241.19,
+ "realised": -9.3,
+ "unrealised": -116.55,
+ "total": 115.34,
  "capital": 1500.0,
- "perDay": 44.85,
- "fills": 41,
+ "perDay": 48.63,
+ "fills": 42,
  "rewardsByDay": {
   "2026-12-23": 95.43,
   "2026-12-24": 75.17,
-  "2026-12-25": 69.3
+  "2026-12-25": 70.59
  },
  "markets": [
   {
@@ -33,13 +33,13 @@
    "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
    "slug": "next-gemini-neon-4pt1-released-by-december-31-2026",
    "rate": 25,
-   "mid": 0.061,
+   "mid": 0.059,
    "earned": 1.34,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.094,
+    "ask": 0.092,
     "n": 100
    }
   },
@@ -47,15 +47,11 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20261229",
    "rate": 133,
-   "mid": 0.73,
-   "earned": 4.87,
+   "mid": 0.675,
+   "earned": 4.96,
    "yesPos": 0,
    "noPos": 100,
-   "quotes": {
-    "bid": 0.69,
-    "ask": null,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will \"Raising The Cannons: Season 1\" be the #2 global Netflix show this week?",
@@ -75,13 +71,13 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-us-netflix-movie-this-week-20261229",
    "rate": 96,
-   "mid": 0.03,
+   "mid": 0.032,
    "earned": 9.59,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.063,
+    "ask": 0.065,
     "n": 100
    }
   },
@@ -89,12 +85,12 @@
    "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
    "slug": "will-ultimate-christmas-bing-crosby-be-the-billboard-200-1-album-for-the-week-of-january-2",
    "rate": 100,
-   "mid": 0.921,
+   "mid": 0.922,
    "earned": 21.61,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.888,
+    "bid": 0.889,
     "ask": null,
     "n": 100
    }
@@ -103,22 +99,18 @@
    "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
    "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
    "rate": 285,
-   "mid": 0.181,
-   "earned": 6.1,
+   "mid": 0.145,
+   "earned": 6.17,
    "yesPos": 0,
-   "noPos": 100,
-   "quotes": {
-    "bid": 0.158,
-    "ask": null,
-    "n": 100
-   }
+   "noPos": 0,
+   "quotes": null
   },
   {
    "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
    "slug": "will-canadas-gdp-growth-rate-mom-in-november-2026-be-between-0pt0-and-0pt1",
    "rate": 51,
    "mid": 0.33,
-   "earned": 4.48,
+   "earned": 4.71,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -131,7 +123,7 @@
    "q": "Will Trump sign the chip export bill from December 29 to 31?",
    "slug": "will-trump-sign-the-chip-export-bill-december-29-31",
    "rate": 25,
-   "mid": 0.39,
+   "mid": 0.385,
    "earned": 0.93,
    "yesPos": 0,
    "noPos": 100,
@@ -142,7 +134,7 @@
    "slug": "will-jensen-huang-say-alpamayo-during-his-ces-2027-keynote",
    "rate": 38,
    "mid": 0.51,
-   "earned": 0.68,
+   "earned": 0.69,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -170,7 +162,7 @@
    "slug": "will-alicia-keys-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
    "mid": 0.445,
-   "earned": 1.17,
+   "earned": 1.6,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -184,7 +176,7 @@
    "slug": "will-blue-ivy-carter-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
    "mid": 0.385,
-   "earned": 0.46,
+   "earned": 0.53,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -201,23 +193,19 @@
    "earned": 0.02,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": {
-    "bid": 0.63,
-    "ask": 0.69,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will the Houthis successfully target shipping by December 31, 2026?",
    "slug": "will-the-houthis-successfully-target-shipping-by-december-31-2026",
    "rate": 100,
-   "mid": 0.61,
-   "earned": 0.01,
+   "mid": 0.605,
+   "earned": 0.38,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
     "bid": 0.57,
-    "ask": 0.65,
+    "ask": 0.64,
     "n": 100
    }
   }
@@ -227,16 +215,6 @@
   "avg": -0.0386
  },
  "recentFills": [
-  {
-   "ts": 1798044380.0790784,
-   "cid": "0x02be85a5e1592404f32347ecef552a94bf008000000000000000000000000000",
-   "q": "Will Alex Pereira fight Ciryl Gane next?",
-   "side": "YES",
-   "price": 0.53,
-   "n": 100,
-   "why": "best ask 0.53 <= our bid",
-   "markout": -0.015
-  },
   {
    "ts": 1798044740.098436,
    "cid": "0xc2f06bac7d0cca90da955eb02c9e726235ab42456e8ce88f1f0a3b50fb5d9e3b",
@@ -552,6 +530,16 @@
    "why": "best bid 0.605 >= our ask",
    "mid": 0.629,
    "markout": -0.0475
+  },
+  {
+   "ts": 1798230090.493775,
+   "cid": "0xca11df505aed6755468d30e5277e4d8e3a20d53b17b75a400a7c470e0815c06a",
+   "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
+   "side": "YES",
+   "price": 0.154,
+   "n": 100,
+   "why": "best ask 0.151 <= our bid",
+   "mid": 0.1455
   }
  ],
  "closed": [
@@ -674,6 +662,14 @@
    "n": 100,
    "pnl": -2.3,
    "how": "merged YES+NO"
+  },
+  {
+   "ts": 1798230090.4937835,
+   "cid": "0xca11df505aed6755468d30e5277e4d8e3a20d53b17b75a400a7c470e0815c06a",
+   "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
+   "n": 100,
+   "pnl": 18.6,
+   "how": "merged YES+NO"
   }
  ],
  "cfg": {
@@ -707,29 +703,29 @@
   "dfrac": 0.5,
   "dfracB": 0.3,
   "since": 1798190765.1896846,
-  "rewards": 79.89,
-  "realised": -1.7,
-  "unrealised": -41.8,
-  "total": 36.39,
-  "fills": 6,
+  "rewards": 84.11,
+  "realised": 5.2,
+  "unrealised": -46.9,
+  "total": 42.41,
+  "fills": 7,
   "rewardsByDay": {
-   "2026-12-25": 79.89
+   "2026-12-25": 84.11
   },
   "A_since": {
-   "rewards": 69.3,
-   "fills": 4
+   "rewards": 70.59,
+   "fills": 5
   }
  },
  "classSplit": {
   "since": 1798190765.189686,
   "data": {
-   "earned": 12.99,
-   "fills": 3,
+   "earned": 13.15,
+   "fills": 4,
    "markout": 20.5,
    "nmk": 2
   },
   "other": {
-   "earned": 11.44,
+   "earned": 12.56,
    "fills": 1,
    "markout": -4.75,
    "nmk": 1
@@ -768,8 +764,8 @@
    "earned": 1.29,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -12.0,
-   "net": -10.71,
+   "unrealised": -11.5,
+   "net": -10.21,
    "inBasket": true
   },
   {
@@ -777,17 +773,17 @@
    "earned": 9.59,
    "fills": 3,
    "realised": -10.0,
-   "unrealised": -9.0,
-   "net": -9.41,
+   "unrealised": -8.8,
+   "net": -9.21,
    "inBasket": true
   },
   {
    "q": "Will Jensen Huang say \"Alpamayo\" during his CES 2027 keynote?",
-   "earned": 0.68,
+   "earned": 0.69,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -8.0,
-   "net": -7.32,
+   "net": -7.31,
    "inBasket": true
   },
   {
@@ -795,8 +791,8 @@
    "earned": 1.34,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -3.3,
-   "net": -1.96,
+   "unrealised": -3.45,
+   "net": -2.11,
    "inBasket": true
   },
   {
@@ -1115,15 +1111,6 @@
    "inBasket": false
   },
   {
-   "q": "Will Blue Ivy Carter appear at the 2027 Big Game halftime show?",
-   "earned": 0.46,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.46,
-   "inBasket": true
-  },
-  {
    "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French president",
    "earned": 0.48,
    "fills": 0,
@@ -1158,6 +1145,15 @@
    "unrealised": 0,
    "net": 0.53,
    "inBasket": false
+  },
+  {
+   "q": "Will Blue Ivy Carter appear at the 2027 Big Game halftime show?",
+   "earned": 0.53,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.53,
+   "inBasket": true
   },
   {
    "q": "Will Rihanna appear at the 2027 Big Game halftime show?",
@@ -1304,15 +1300,6 @@
    "inBasket": false
   },
   {
-   "q": "Will Alicia Keys appear at the 2027 Big Game halftime show?",
-   "earned": 1.17,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 1.17,
-   "inBasket": true
-  },
-  {
    "q": "Will \"The Murder of JonBen\u00e9t Ramsey: Limited Series\" be the #2 global Netflix show this we",
    "earned": 1.22,
    "fills": 0,
@@ -1338,6 +1325,15 @@
    "unrealised": 0,
    "net": 1.33,
    "inBasket": false
+  },
+  {
+   "q": "Will Alicia Keys appear at the 2027 Big Game halftime show?",
+   "earned": 1.6,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 1.6,
+   "inBasket": true
   },
   {
    "q": "Will Trump veto the chip export bill?",
@@ -1368,11 +1364,11 @@
   },
   {
    "q": "Will the Houthis successfully target shipping by December 31, 2026?",
-   "earned": 3.46,
+   "earned": 3.82,
    "fills": 2,
    "realised": 2.0,
    "unrealised": 0.0,
-   "net": 5.46,
+   "net": 5.82,
    "inBasket": true
   },
   {
@@ -1403,30 +1399,21 @@
    "inBasket": false
   },
   {
-   "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
-   "earned": 4.87,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 9.0,
-   "net": 13.87,
-   "inBasket": true
-  },
-  {
-   "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
-   "earned": 4.48,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 10.0,
-   "net": 14.48,
-   "inBasket": true
-  },
-  {
    "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
    "earned": 21.61,
    "fills": 3,
    "realised": -1.0,
-   "unrealised": -6.1,
-   "net": 14.51,
+   "unrealised": -6.2,
+   "net": 14.41,
+   "inBasket": true
+  },
+  {
+   "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
+   "earned": 4.71,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": 10.0,
+   "net": 14.71,
    "inBasket": true
   },
   {
@@ -1439,12 +1426,21 @@
    "inBasket": false
   },
   {
+   "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
+   "earned": 4.96,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": 14.5,
+   "net": 19.46,
+   "inBasket": true
+  },
+  {
    "q": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-   "earned": 9.69,
-   "fills": 3,
-   "realised": -0.8,
-   "unrealised": 15.9,
-   "net": 24.79,
+   "earned": 9.76,
+   "fills": 4,
+   "realised": 17.8,
+   "unrealised": 0.0,
+   "net": 27.56,
    "inBasket": true
   }
  ],
