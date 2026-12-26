@@ -1,19 +1,19 @@
 {
- "generated": 1798250686.7678792,
+ "generated": 1798252546.7693012,
  "started": 1798025239.7721448,
- "days": 2.609,
- "rewards": 262.63,
- "realised": -9.3,
- "unrealised": -140.25,
- "total": 113.08,
- "capital": 1600.0,
- "perDay": 43.34,
- "fills": 43,
+ "days": 2.631,
+ "rewards": 264.94,
+ "realised": -14.9,
+ "unrealised": -125.7,
+ "total": 124.34,
+ "capital": 1500.0,
+ "perDay": 47.26,
+ "fills": 45,
  "rewardsByDay": {
   "2026-12-23": 95.43,
   "2026-12-24": 75.17,
   "2026-12-25": 82.96,
-  "2026-12-26": 9.06
+  "2026-12-26": 11.37
  },
  "markets": [
   {
@@ -21,7 +21,7 @@
    "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
    "rate": 100,
    "mid": 0.425,
-   "earned": 1.14,
+   "earned": 1.15,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -34,29 +34,21 @@
    "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
    "slug": "next-gemini-neon-4pt1-released-by-december-31-2026",
    "rate": 25,
-   "mid": 0.038,
+   "mid": 0.106,
    "earned": 1.34,
    "yesPos": 100,
    "noPos": 0,
-   "quotes": {
-    "bid": null,
-    "ask": 0.071,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20261229",
    "rate": 133,
-   "mid": 0.785,
-   "earned": 6.26,
+   "mid": 0.805,
+   "earned": 6.62,
    "yesPos": 0,
    "noPos": 100,
-   "quotes": {
-    "bid": 0.75,
-    "ask": null,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will \"Raising The Cannons: Season 1\" be the #2 global Netflix show this week?",
@@ -76,13 +68,13 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-us-netflix-movie-this-week-20261229",
    "rate": 96,
-   "mid": 0.022,
+   "mid": 0.021,
    "earned": 9.59,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.055,
+    "ask": 0.054,
     "n": 100
    }
   },
@@ -101,7 +93,7 @@
    "slug": "will-canadas-gdp-growth-rate-mom-in-november-2026-be-between-0pt0-and-0pt1",
    "rate": 51,
    "mid": 0.315,
-   "earned": 6.22,
+   "earned": 6.32,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -125,7 +117,7 @@
    "slug": "will-jensen-huang-say-alpamayo-during-his-ces-2027-keynote",
    "rate": 38,
    "mid": 0.51,
-   "earned": 0.82,
+   "earned": 0.83,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -153,7 +145,7 @@
    "slug": "will-alicia-keys-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
    "mid": 0.445,
-   "earned": 10.0,
+   "earned": 10.9,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -166,41 +158,53 @@
    "q": "Will Blue Ivy Carter appear at the 2027 Big Game halftime show?",
    "slug": "will-blue-ivy-carter-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
-   "mid": 0.315,
+   "mid": 0.33,
    "earned": 1.24,
    "yesPos": 0,
    "noPos": 0,
    "quotes": null
   },
   {
-   "q": "US strike on Cuba by December 31?",
-   "slug": "us-strike-on-cuba-by-december-31",
-   "rate": 4000,
-   "mid": 0.208,
-   "earned": 1.09,
-   "yesPos": 0,
-   "noPos": 200,
-   "quotes": null
-  },
-  {
-   "q": "US x Cuba military clash in 2026?",
-   "slug": "us-x-cuba-military-clash-in-2026",
-   "rate": 75,
-   "mid": 0.167,
-   "earned": 0.29,
+   "q": "Will Sheikh Hasina return to Bangladesh by March 31, 2027?",
+   "slug": "will-sheikh-hasina-return-to-bangladesh-by-march-31",
+   "rate": 200,
+   "mid": 0.505,
+   "earned": 0.15,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": null
+   "quotes": {
+    "bid": 0.47,
+    "ask": 0.54,
+    "n": 100
+   }
   },
   {
-   "q": "Will \"Sonic the Hedgehog 4\" Opening Weekend Box Office be between 60m and 70m?",
-   "slug": "will-sonic-the-hedgehog-4-opening-weekend-box-office-be-between-60m-and-70m",
-   "rate": 88,
-   "mid": 0.31,
-   "earned": 0,
+   "q": "Miguel D\u00edaz-Canel out as leader of Cuba by December 31?",
+   "slug": "miguel-daz-canel-out-as-leader-of-cuba-by-december-31-113-682",
+   "rate": 150,
+   "mid": 0.134,
+   "earned": 0.1,
+   "yesPos": 100,
+   "noPos": 0,
+   "quotes": {
+    "bid": null,
+    "ask": 0.152,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will ISM Services PMI be between 53.0 and 53.9 in December?",
+   "slug": "will-ism-services-pmi-be-between-53pt0-and-53pt9-in-december",
+   "rate": 50,
+   "mid": 0.21,
+   "earned": 0.04,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": null
+   "quotes": {
+    "bid": 0.18,
+    "ask": 0.24,
+    "n": 100
+   }
   }
  ],
  "markout1h": {
@@ -208,28 +212,6 @@
   "avg": -0.0389
  },
  "recentFills": [
-  {
-   "ts": 1798054878.8770509,
-   "cid": "0x4b23afdee2cc1032cf6785ebbfae7b4d9910c1c92dd7f7d5efd712270cb4e022",
-   "q": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $3",
-   "side": "NO",
-   "price": 0.503,
-   "n": 100,
-   "why": "best bid 0.506 >= our ask",
-   "mid": 0.5355,
-   "markout": -0.1
-  },
-  {
-   "ts": 1798057567.5669682,
-   "cid": "0x73991c82042b5b751e3d398b8793b4454c405eb82f9d0964bf8ad7740cd48b39",
-   "q": "Will South Korea\u2019s 2026 Annual Inflation be between 2.7% and 2.9%?",
-   "side": "YES",
-   "price": 0.599,
-   "n": 100,
-   "why": "best ask 0.576 <= our bid",
-   "mid": 0.564,
-   "markout": -0.03
-  },
   {
    "ts": 1798063327.6092224,
    "cid": "0x013044e954f5bcbdd47220e11664cd7f4d000000000000000000000000000000",
@@ -534,6 +516,26 @@
    "why": "best bid 0.182 >= our ask",
    "mid": 0.1845,
    "markout": -0.05
+  },
+  {
+   "ts": 1798252306.762113,
+   "cid": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
+   "q": "US strike on Cuba by December 31?",
+   "side": "YES",
+   "price": 0.191,
+   "n": 200,
+   "why": "best ask 0.183 <= our bid",
+   "mid": 0.1795
+  },
+  {
+   "ts": 1798252486.764519,
+   "cid": "0x115374e9cb26f7c375f35cdfec08167024dbfc5a20f339806d81236ed25ab781",
+   "q": "Miguel D\u00edaz-Canel out as leader of Cuba by December 31?",
+   "side": "YES",
+   "price": 0.125,
+   "n": 100,
+   "why": "best ask 0.112 <= our bid",
+   "mid": 0.111
   }
  ],
  "closed": [
@@ -664,6 +666,14 @@
    "n": 100,
    "pnl": 18.6,
    "how": "merged YES+NO"
+  },
+  {
+   "ts": 1798252306.762122,
+   "cid": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
+   "q": "US strike on Cuba by December 31?",
+   "n": 200,
+   "pnl": -5.6,
+   "how": "merged YES+NO"
   }
  ],
  "cfg": {
@@ -697,31 +707,31 @@
   "dfrac": 0.5,
   "dfracB": 0.3,
   "since": 1798190765.1896846,
-  "rewards": 124.46,
-  "realised": 5.2,
-  "unrealised": -68.7,
-  "total": 60.96,
-  "fills": 10,
+  "rewards": 128.25,
+  "realised": -2.4,
+  "unrealised": -59.45,
+  "total": 66.4,
+  "fills": 12,
   "rewardsByDay": {
    "2026-12-25": 111.44,
-   "2026-12-26": 13.02
+   "2026-12-26": 16.81
   },
   "A_since": {
-   "rewards": 92.03,
-   "fills": 6
+   "rewards": 94.34,
+   "fills": 8
   }
  },
  "classSplit": {
   "since": 1798190765.189686,
   "data": {
-   "earned": 15.71,
+   "earned": 16.08,
    "fills": 4,
    "markout": 20.5,
    "nmk": 2
   },
   "other": {
-   "earned": 31.44,
-   "fills": 2,
+   "earned": 33.39,
+   "fills": 4,
    "markout": -14.75,
    "nmk": 2
   }
@@ -768,44 +778,35 @@
    "earned": 9.59,
    "fills": 3,
    "realised": -10.0,
-   "unrealised": -9.75,
-   "net": -10.16,
-   "inBasket": true
-  },
-  {
-   "q": "US strike on Cuba by December 31?",
-   "earned": 1.09,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -9.0,
-   "net": -7.91,
+   "unrealised": -9.85,
+   "net": -10.26,
    "inBasket": true
   },
   {
    "q": "Will Jensen Huang say \"Alpamayo\" during his CES 2027 keynote?",
-   "earned": 0.82,
+   "earned": 0.83,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -8.0,
-   "net": -7.18,
+   "net": -7.17,
    "inBasket": true
   },
   {
-   "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
-   "earned": 1.34,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -5.6,
-   "net": -4.26,
-   "inBasket": true
+   "q": "US strike on Cuba by December 31?",
+   "earned": 1.69,
+   "fills": 2,
+   "realised": -5.6,
+   "unrealised": 0,
+   "net": -3.91,
+   "inBasket": false
   },
   {
    "q": "US x Iran effective ceasefire continues through January 31, 2027?",
-   "earned": 1.14,
+   "earned": 1.15,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -2.5,
-   "net": -1.36,
+   "net": -1.35,
    "inBasket": true
   },
   {
@@ -879,6 +880,15 @@
    "unrealised": 0,
    "net": 0.04,
    "inBasket": false
+  },
+  {
+   "q": "Will ISM Services PMI be between 53.0 and 53.9 in December?",
+   "earned": 0.04,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.04,
+   "inBasket": true
   },
   {
    "q": "Will the 2-year Treasury yield dip below 4.10% in 2027?",
@@ -960,6 +970,15 @@
    "unrealised": 0,
    "net": 0.15,
    "inBasket": false
+  },
+  {
+   "q": "Will Sheikh Hasina return to Bangladesh by March 31, 2027?",
+   "earned": 0.15,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.15,
+   "inBasket": true
   },
   {
    "q": "Will Jensen Huang say \"Mercedes-Benz\" during his CES 2027 keynote?",
@@ -1065,9 +1084,9 @@
    "earned": 0.34,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.34,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will \"Raising The Cannons: Season 1\" be the top US Netflix show this week?",
@@ -1331,6 +1350,15 @@
    "inBasket": false
   },
   {
+   "q": "Miguel D\u00edaz-Canel out as leader of Cuba by December 31?",
+   "earned": 0.1,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": 0.85,
+   "net": 0.95,
+   "inBasket": true
+  },
+  {
    "q": "Will the total domestic gross for \"Dune: Part Three\" be between $250M and $275M by January",
    "earned": 0.99,
    "fills": 0,
@@ -1412,13 +1440,22 @@
    "inBasket": false
   },
   {
+   "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
+   "earned": 1.34,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": 1.2,
+   "net": 2.54,
+   "inBasket": true
+  },
+  {
    "q": "US x Cuba military clash in 2026?",
-   "earned": 3.44,
+   "earned": 3.47,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 3.44,
-   "inBasket": true
+   "unrealised": 0,
+   "net": 3.47,
+   "inBasket": false
   },
   {
    "q": "Will \"Emily in Paris: Season 6\" be the #2 US Netflix show this week?",
@@ -1458,20 +1495,20 @@
   },
   {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
-   "earned": 6.26,
+   "earned": 6.62,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 3.5,
-   "net": 9.76,
+   "unrealised": 1.5,
+   "net": 8.12,
    "inBasket": true
   },
   {
    "q": "Will Alicia Keys appear at the 2027 Big Game halftime show?",
-   "earned": 10.0,
+   "earned": 10.9,
    "fills": 0,
    "realised": 0.0,
    "unrealised": 0.0,
-   "net": 10.0,
+   "net": 10.9,
    "inBasket": true
   },
   {
@@ -1494,11 +1531,11 @@
   },
   {
    "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
-   "earned": 6.22,
+   "earned": 6.32,
    "fills": 1,
    "realised": 0.0,
    "unrealised": 8.5,
-   "net": 14.72,
+   "net": 14.82,
    "inBasket": true
   },
   {
