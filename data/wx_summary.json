@@ -1,5 +1,5 @@
 {
- "generated": 1798308984.0381846,
+ "generated": 1798311073.5536606,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 0,
  "staked": 0,
  "pnl": 0,
- "open": 11,
+ "open": 12,
  "byRule": {},
  "recent": [
   {
@@ -190,6 +190,22 @@
    "stake": 20.0,
    "fee": 0.02,
    "askSize": 30.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798309230.4896054,
+   "cid": "0x022f8f53e42e93edcf79e16c5d33a9cfa9000b00000000000000000000000900",
+   "slug": "highest-temperature-in-buenos-aires-on-december-26-2026",
+   "icao": "SAEZ",
+   "bucket": "31\u00b0C",
+   "rule": "late",
+   "maxSoFar": 30,
+   "localHour": 15.33,
+   "price": 0.938,
+   "shares": 21.322,
+   "stake": 20.0,
+   "fee": 0.0124,
+   "askSize": 45.28,
    "status": "open"
   }
  ],
