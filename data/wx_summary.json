@@ -1,5 +1,5 @@
 {
- "generated": 1798313056.162746,
+ "generated": 1798315463.7142367,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 0,
  "staked": 0,
  "pnl": 0,
- "open": 13,
+ "open": 15,
  "byRule": {},
  "recent": [
   {
@@ -223,7 +223,39 @@
    "fee": 0.012,
    "askSize": 75.31,
    "status": "open"
+  },
+  {
+   "ts": 1798313428.6161113,
+   "cid": "0x028670b49ff36905269846a6168e2698e1000b00000000000000000000000600",
+   "slug": "highest-temperature-in-nyc-on-december-26-2026",
+   "icao": "KLGA",
+   "bucket": "48\u00b0F to 49\u00b0F",
+   "rule": "late",
+   "maxSoFar": 47,
+   "localHour": 14.5,
+   "price": 0.84,
+   "shares": 23.81,
+   "stake": 20.0,
+   "fee": 0.032,
+   "askSize": 26.63,
+   "status": "open"
+  },
+  {
+   "ts": 1798315215.3820782,
+   "cid": "0x02a0beeeada60655f0d1e428c12f488150000b00000000000000000000000700",
+   "slug": "highest-temperature-in-chicago-on-december-26-2026",
+   "icao": "KORD",
+   "bucket": "46\u00b0F to 47\u00b0F",
+   "rule": "late",
+   "maxSoFar": 44,
+   "localHour": 14.0,
+   "price": 0.948,
+   "shares": 21.097,
+   "stake": 20.0,
+   "fee": 0.0104,
+   "askSize": 35.63,
+   "status": "open"
   }
  ],
- "events": 128
+ "events": 127
 }
