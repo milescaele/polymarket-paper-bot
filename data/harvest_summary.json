@@ -1,5 +1,5 @@
 {
- "generated": 1798292595.3863592,
+ "generated": 1798294517.0464222,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -8,12 +8,19 @@
   "afterHours": 2.5,
   "maxHours": 12
  },
- "settled": 0,
- "won": 0,
- "staked": 0,
- "pnl": 0,
+ "settled": 2,
+ "won": 2,
+ "staked": 40.0,
+ "pnl": 3.32,
  "open": 6,
- "byTag": {},
+ "byTag": {
+  "tennis": {
+   "n": 2,
+   "won": 2,
+   "staked": 40.0,
+   "pnl": 3.33
+  }
+ },
  "recent": [
   {
    "ts": 1798282254.3767169,
@@ -81,7 +88,9 @@
    "hoursIn": 5.08,
    "askSize": 50.31,
    "other": 0.11,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798293054.5839808,
+   "pnl": 1.888
   },
   {
    "ts": 1798291134.385882,
@@ -98,7 +107,9 @@
    "hoursIn": 5.52,
    "askSize": 1065.95,
    "other": 0.08,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798294516.6073008,
+   "pnl": 1.435
   },
   {
    "ts": 1798291854.3866277,
@@ -115,6 +126,40 @@
    "hoursIn": 3.52,
    "askSize": 92.11,
    "other": 0.07,
+   "status": "open"
+  },
+  {
+   "ts": 1798294254.3890002,
+   "cid": "0x0148619e34c4a95846d54dd521c74ac821000000000000000000000000000000",
+   "tag": "esports",
+   "q": "Dota 2: Team Resilience vs Team Tidebound (BO3) - ESL Challenger China Playoffs",
+   "slug": "dota2-tr7-tt2-2026-12-26",
+   "side": "Team Tidebound",
+   "idx": 1,
+   "price": 0.97,
+   "shares": 20.619,
+   "stake": 20.0,
+   "fee": 0.03,
+   "hoursIn": 2.6,
+   "askSize": 668.9794,
+   "other": 0.04,
+   "status": "open"
+  },
+  {
+   "ts": 1798294516.6073203,
+   "cid": "0x01dc92f29dd4e06c5c4c64eb9aafe86233000000000000000000000000000000",
+   "tag": "esports",
+   "q": "Counter-Strike: RCSF x crazytime vs APG (BO3) - GLuck Community RAVE Playoffs",
+   "slug": "cs2-rcsfxc-apg1-2026-12-26",
+   "side": "APG",
+   "idx": 1,
+   "price": 0.94,
+   "shares": 21.277,
+   "stake": 20.0,
+   "fee": 0.06,
+   "hoursIn": 3.0,
+   "askSize": 59.99,
+   "other": 0.1,
    "status": "open"
   }
  ],
