@@ -1,5 +1,5 @@
 {
- "generated": 1798287858.2807486,
+ "generated": 1798290557.448907,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 0,
  "staked": 0,
  "pnl": 0,
- "open": 3,
+ "open": 5,
  "byRule": {},
  "recent": [
   {
@@ -62,6 +62,38 @@
    "stake": 20.0,
    "fee": 0.022,
    "askSize": 121.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798290145.5590575,
+   "cid": "0x02fde72dccdbbb8c7e2d78d1f7cba16f74000b00000000000000000000000500",
+   "slug": "highest-temperature-in-milan-on-december-26-2026",
+   "icao": "LIMC",
+   "bucket": "9\u00b0C",
+   "rule": "late",
+   "maxSoFar": 7,
+   "localHour": 14.03,
+   "price": 0.9,
+   "shares": 22.222,
+   "stake": 20.0,
+   "fee": 0.02,
+   "askSize": 40.31,
+   "status": "open"
+  },
+  {
+   "ts": 1798290147.9213476,
+   "cid": "0x02d9f33db78a6d3d777f956d672d4721e9000b00000000000000000000000a00",
+   "slug": "highest-temperature-in-madrid-on-december-26-2026",
+   "icao": "LEMD",
+   "bucket": "17\u00b0C or higher",
+   "rule": "late",
+   "maxSoFar": 12,
+   "localHour": 14.03,
+   "price": 0.93,
+   "shares": 21.505,
+   "stake": 20.0,
+   "fee": 0.014,
+   "askSize": 44.73,
    "status": "open"
   }
  ],
