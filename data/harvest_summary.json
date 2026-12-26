@@ -1,5 +1,5 @@
 {
- "generated": 1798286841.1198957,
+ "generated": 1798288762.0686603,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -12,7 +12,7 @@
  "won": 0,
  "staked": 0,
  "pnl": 0,
- "open": 2,
+ "open": 3,
  "byTag": {},
  "recent": [
   {
@@ -48,7 +48,24 @@
    "askSize": 40.0,
    "other": 0.75,
    "status": "open"
+  },
+  {
+   "ts": 1798287414.3821795,
+   "cid": "0x019f6e5b989be37bce963d90186f138f5d000000000000000000000000000000",
+   "tag": "tennis",
+   "q": "M15 Monastir: Ammar Elamin vs Pyotr Nesterov",
+   "slug": "itf-elamin1-nester1-2026-12-26",
+   "side": "Pyotr Nesterov",
+   "idx": 1,
+   "price": 0.97,
+   "shares": 20.619,
+   "stake": 20.0,
+   "fee": 0.03,
+   "hoursIn": 3.07,
+   "askSize": 44.0,
+   "other": 0.049,
+   "status": "open"
   }
  ],
- "watching": 1012
+ "watching": 1010
 }
