@@ -1,5 +1,5 @@
 {
- "generated": 1798281078.639702,
+ "generated": 1798282997.6002176,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -12,8 +12,26 @@
  "won": 0,
  "staked": 0,
  "pnl": 0,
- "open": 0,
+ "open": 1,
  "byTag": {},
- "recent": [],
- "watching": 994
+ "recent": [
+  {
+   "ts": 1798282254.3767169,
+   "cid": "0x012050c2bdf15734d5e4c4ac7f38513e3d000000000000000000000000000000",
+   "tag": "tennis",
+   "q": "UTR: Rena Tanaka vs. Junri Namigata",
+   "slug": "utr-tanaka-namigat-2026-12-26",
+   "side": "Rena Tanaka",
+   "idx": 0,
+   "price": 0.94,
+   "shares": 21.277,
+   "stake": 20.0,
+   "fee": 0.06,
+   "hoursIn": 9.02,
+   "askSize": 25.42,
+   "other": 0.33,
+   "status": "open"
+  }
+ ],
+ "watching": 996
 }
