@@ -1,5 +1,5 @@
 {
- "generated": 1798284917.655324,
+ "generated": 1798286841.1198957,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -12,7 +12,7 @@
  "won": 0,
  "staked": 0,
  "pnl": 0,
- "open": 1,
+ "open": 2,
  "byTag": {},
  "recent": [
   {
@@ -31,7 +31,24 @@
    "askSize": 25.42,
    "other": 0.33,
    "status": "open"
+  },
+  {
+   "ts": 1798285494.380162,
+   "cid": "0x017aa96a5c7ebdad0ff79d08ac7e22b65e000000000000000000000000000000",
+   "tag": "tennis",
+   "q": "UTR: Jesse de Jager vs. Riku Nakamoto",
+   "slug": "utr-dejager-nakamot-2026-12-26",
+   "side": "Riku Nakamoto",
+   "idx": 1,
+   "price": 0.94,
+   "shares": 21.277,
+   "stake": 20.0,
+   "fee": 0.06,
+   "hoursIn": 10.58,
+   "askSize": 40.0,
+   "other": 0.75,
+   "status": "open"
   }
  ],
- "watching": 1014
+ "watching": 1012
 }
