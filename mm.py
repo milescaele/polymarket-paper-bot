@@ -24,6 +24,8 @@ S = requests.Session(); C = 'https://clob.polymarket.com'; G = 'https://gamma-ap
 DATA = 'data'; STATE = f'{DATA}/mm_state.json'
 CFG = dict(markets=15, clip=100, dfrac=0.5, dfracB=0.7, minDays=4, stopDays=3, minRate=20, maxMinSize=200, bankroll=5000.0)
 now = time.time
+import re
+DATA_MKT = re.compile(r'netflix|billboard|box office|domestic gross|top us|#\d|global top|spotify|chart|rental price|gdp|cpi|inflation|rate in|say "|jobs report|unemployment', re.I)
 
 def load():
     if os.path.exists(STATE): return json.load(open(STATE))
@@ -84,6 +86,9 @@ def select():
         e = end_ts(m)
         if not m.get('accepting_orders') or rate < cfg['minRate'] or not e or e - now() < cfg['minDays'] * 86400: continue
         if (rw.get('min_size') or 0) > cfg['maxMinSize'] or not m.get('tokens'): continue
+        # skip markets settled by a scheduled data release (charts, box office, rankings, economic prints, 'will X say'):
+        # informed traders see the number first. Dec 23-26 paper fills: these lost $174 over 29 fills an hour later; all others +$1 over 12.
+        if DATA_MKT.search(m.get('question', '')): continue
         cand.append((m, rate, e))
     def ev(x):
         m, rate, e = x; b = book(m['tokens'][0]['token_id'])
