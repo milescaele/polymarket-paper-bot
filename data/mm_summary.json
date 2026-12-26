@@ -1,19 +1,19 @@
 {
- "generated": 1798278574.3304243,
+ "generated": 1798280425.078614,
  "started": 1798025239.7721448,
- "days": 2.932,
- "rewards": 284.97,
+ "days": 2.954,
+ "rewards": 287.14,
  "realised": -17.9,
- "unrealised": -139.0,
- "total": 128.07,
+ "unrealised": -138.0,
+ "total": 131.24,
  "capital": 1500.0,
- "perDay": 43.68,
+ "perDay": 44.44,
  "fills": 48,
  "rewardsByDay": {
   "2026-12-23": 95.43,
   "2026-12-24": 75.17,
   "2026-12-25": 82.96,
-  "2026-12-26": 31.4
+  "2026-12-26": 33.57
  },
  "markets": [
   {
@@ -21,7 +21,7 @@
    "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
    "rate": 100,
    "mid": 0.41,
-   "earned": 1.25,
+   "earned": 1.26,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -34,7 +34,7 @@
    "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
    "slug": "next-gemini-neon-4pt1-released-by-december-31-2026",
    "rate": 25,
-   "mid": 0.074,
+   "mid": 0.099,
    "earned": 1.34,
    "yesPos": 100,
    "noPos": 0,
@@ -44,8 +44,8 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20261229",
    "rate": 133,
-   "mid": 0.78,
-   "earned": 9.18,
+   "mid": 0.775,
+   "earned": 9.23,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -96,7 +96,7 @@
    "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
    "slug": "will-canadas-gdp-growth-rate-mom-in-november-2026-be-between-0pt0-and-0pt1",
    "rate": 51,
-   "mid": 0.225,
+   "mid": 0.22,
    "earned": 6.67,
    "yesPos": 100,
    "noPos": 0,
@@ -106,18 +106,22 @@
    "q": "Will Trump sign the chip export bill from December 29 to 31?",
    "slug": "will-trump-sign-the-chip-export-bill-december-29-31",
    "rate": 25,
-   "mid": 0.455,
+   "mid": 0.45,
    "earned": 1.18,
    "yesPos": 0,
    "noPos": 100,
-   "quotes": null
+   "quotes": {
+    "bid": 0.42,
+    "ask": null,
+    "n": 100
+   }
   },
   {
    "q": "Will Jensen Huang say \"Alpamayo\" during his CES 2027 keynote?",
    "slug": "will-jensen-huang-say-alpamayo-during-his-ces-2027-keynote",
    "rate": 38,
    "mid": 0.515,
-   "earned": 1.17,
+   "earned": 1.23,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -130,13 +134,13 @@
    "q": "Will \"Emily in Paris: Season 6\" be the top US Netflix show this week?",
    "slug": "will-emily-in-paris-season-6-be-the-top-us-netflix-show-this-week-20261229",
    "rate": 64,
-   "mid": 0.019,
+   "mid": 0.016,
    "earned": 0.95,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.052,
+    "ask": 0.049,
     "n": 100
    }
   },
@@ -145,7 +149,7 @@
    "slug": "will-alicia-keys-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
    "mid": 0.445,
-   "earned": 23.24,
+   "earned": 24.89,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -158,7 +162,7 @@
    "q": "Will Blue Ivy Carter appear at the 2027 Big Game halftime show?",
    "slug": "will-blue-ivy-carter-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
-   "mid": 0.255,
+   "mid": 0.345,
    "earned": 1.24,
    "yesPos": 0,
    "noPos": 0,
@@ -168,13 +172,13 @@
    "q": "Miguel D\u00edaz-Canel out as leader of Cuba by December 31?",
    "slug": "miguel-daz-canel-out-as-leader-of-cuba-by-december-31-113-682",
    "rate": 150,
-   "mid": 0.102,
-   "earned": 0.77,
+   "mid": 0.105,
+   "earned": 0.79,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.119,
+    "ask": 0.123,
     "n": 100
    }
   },
@@ -182,13 +186,13 @@
    "q": "Will Sheikh Hasina return to Bangladesh by December 31?",
    "slug": "will-sheikh-hasina-return-to-bangladesh-by-december-31",
    "rate": 200,
-   "mid": 0.2,
-   "earned": 1.85,
+   "mid": 0.195,
+   "earned": 2.24,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
     "bid": 0.16,
-    "ask": 0.24,
+    "ask": 0.23,
     "n": 100
    }
   },
@@ -196,15 +200,11 @@
    "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31",
    "slug": "section-232-rate-on-canadian-aluminum-end-of-2027-above-20-to-40",
    "rate": 97,
-   "mid": 0.365,
-   "earned": 0.42,
+   "mid": 0.345,
+   "earned": 0.43,
    "yesPos": 100,
    "noPos": 0,
-   "quotes": {
-    "bid": null,
-    "ask": 0.39,
-    "n": 100
-   }
+   "quotes": null
   }
  ],
  "markout1h": {
@@ -717,30 +717,30 @@
   "dfrac": 0.5,
   "dfracB": 0.3,
   "since": 1798190765.1896846,
-  "rewards": 159.07,
+  "rewards": 161.7,
   "realised": 3.6,
-  "unrealised": -68.3,
-  "total": 94.37,
-  "fills": 21,
+  "unrealised": -58.75,
+  "total": 106.55,
+  "fills": 22,
   "rewardsByDay": {
    "2026-12-25": 111.44,
-   "2026-12-26": 47.63
+   "2026-12-26": 50.26
   },
   "A_since": {
-   "rewards": 114.36,
+   "rewards": 116.54,
    "fills": 11
   }
  },
  "classSplit": {
   "since": 1798190765.189686,
   "data": {
-   "earned": 18.9,
+   "earned": 18.96,
    "fills": 4,
    "markout": 20.5,
    "nmk": 2
   },
   "other": {
-   "earned": 50.59,
+   "earned": 52.7,
    "fills": 7,
    "markout": -11.45,
    "nmk": 6
@@ -761,17 +761,17 @@
    "earned": 0.95,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -43.95,
-   "net": -43.0,
+   "unrealised": -44.3,
+   "net": -43.35,
    "inBasket": true
   },
   {
    "q": "Will Trump sign the chip export bill from December 29 to 31?",
-   "earned": 1.53,
+   "earned": 1.54,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -18.5,
-   "net": -16.97,
+   "unrealised": -18.0,
+   "net": -16.46,
    "inBasket": true
   },
   {
@@ -794,11 +794,11 @@
   },
   {
    "q": "Will Jensen Huang say \"Alpamayo\" during his CES 2027 keynote?",
-   "earned": 1.17,
+   "earned": 1.23,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -7.5,
-   "net": -6.33,
+   "net": -6.27,
    "inBasket": true
   },
   {
@@ -812,20 +812,11 @@
   },
   {
    "q": "Miguel D\u00edaz-Canel out as leader of Cuba by December 31?",
-   "earned": 0.77,
+   "earned": 0.79,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -2.35,
-   "net": -1.58,
-   "inBasket": true
-  },
-  {
-   "q": "Will Sheikh Hasina return to Bangladesh by December 31?",
-   "earned": 1.85,
-   "fills": 2,
-   "realised": -3.0,
-   "unrealised": 0.0,
-   "net": -1.15,
+   "unrealised": -1.95,
+   "net": -1.16,
    "inBasket": true
   },
   {
@@ -838,12 +829,12 @@
    "inBasket": false
   },
   {
-   "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
-   "earned": 1.34,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -2.0,
-   "net": -0.66,
+   "q": "Will Sheikh Hasina return to Bangladesh by December 31?",
+   "earned": 2.24,
+   "fills": 2,
+   "realised": -3.0,
+   "unrealised": 0.0,
+   "net": -0.76,
    "inBasket": true
   },
   {
@@ -1019,11 +1010,11 @@
   },
   {
    "q": "US x Iran effective ceasefire continues through January 31, 2027?",
-   "earned": 1.25,
+   "earned": 1.26,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -1.0,
-   "net": 0.25,
+   "net": 0.26,
    "inBasket": true
   },
   {
@@ -1459,6 +1450,15 @@
    "inBasket": false
   },
   {
+   "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
+   "earned": 1.34,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": 0.45,
+   "net": 1.79,
+   "inBasket": true
+  },
+  {
    "q": "Will the average Ornn H100 rental price in January 2027 be above $2.60?",
    "earned": 1.99,
    "fills": 0,
@@ -1466,6 +1466,15 @@
    "unrealised": 0,
    "net": 1.99,
    "inBasket": false
+  },
+  {
+   "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31",
+   "earned": 1.75,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": 0.5,
+   "net": 2.25,
+   "inBasket": true
   },
   {
    "q": "US x Cuba military clash in 2026?",
@@ -1486,21 +1495,12 @@
    "inBasket": false
   },
   {
-   "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31",
-   "earned": 1.74,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 2.5,
-   "net": 4.24,
-   "inBasket": true
-  },
-  {
    "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
    "earned": 6.67,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -0.5,
-   "net": 6.17,
+   "unrealised": -1.0,
+   "net": 5.67,
    "inBasket": true
   },
   {
@@ -1550,11 +1550,11 @@
   },
   {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
-   "earned": 9.18,
+   "earned": 9.23,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 4.0,
-   "net": 13.18,
+   "unrealised": 4.5,
+   "net": 13.73,
    "inBasket": true
   },
   {
@@ -1568,11 +1568,11 @@
   },
   {
    "q": "Will Alicia Keys appear at the 2027 Big Game halftime show?",
-   "earned": 23.24,
+   "earned": 24.89,
    "fills": 0,
    "realised": 0.0,
    "unrealised": 0.0,
-   "net": 23.24,
+   "net": 24.89,
    "inBasket": true
   },
   {
