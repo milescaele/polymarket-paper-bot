@@ -1,19 +1,19 @@
 {
- "generated": 1798278546.5993614,
+ "generated": 1798278574.3304243,
  "started": 1798025239.7721448,
  "days": 2.932,
- "rewards": 284.93,
+ "rewards": 284.97,
  "realised": -17.9,
  "unrealised": -139.0,
- "total": 128.03,
+ "total": 128.07,
  "capital": 1500.0,
- "perDay": 43.67,
+ "perDay": 43.68,
  "fills": 48,
  "rewardsByDay": {
   "2026-12-23": 95.43,
   "2026-12-24": 75.17,
   "2026-12-25": 82.96,
-  "2026-12-26": 31.37
+  "2026-12-26": 31.4
  },
  "markets": [
   {
@@ -34,7 +34,7 @@
    "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
    "slug": "next-gemini-neon-4pt1-released-by-december-31-2026",
    "rate": 25,
-   "mid": 0.073,
+   "mid": 0.074,
    "earned": 1.34,
    "yesPos": 100,
    "noPos": 0,
@@ -45,7 +45,7 @@
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20261229",
    "rate": 133,
    "mid": 0.78,
-   "earned": 9.17,
+   "earned": 9.18,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -145,7 +145,7 @@
    "slug": "will-alicia-keys-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
    "mid": 0.445,
-   "earned": 23.22,
+   "earned": 23.24,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -158,7 +158,7 @@
    "q": "Will Blue Ivy Carter appear at the 2027 Big Game halftime show?",
    "slug": "will-blue-ivy-carter-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
-   "mid": 0.25,
+   "mid": 0.255,
    "earned": 1.24,
    "yesPos": 0,
    "noPos": 0,
@@ -174,7 +174,7 @@
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.12,
+    "ask": 0.119,
     "n": 100
    }
   },
@@ -182,12 +182,12 @@
    "q": "Will Sheikh Hasina return to Bangladesh by December 31?",
    "slug": "will-sheikh-hasina-return-to-bangladesh-by-december-31",
    "rate": 200,
-   "mid": 0.205,
+   "mid": 0.2,
    "earned": 1.85,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.17,
+    "bid": 0.16,
     "ask": 0.24,
     "n": 100
    }
@@ -717,17 +717,17 @@
   "dfrac": 0.5,
   "dfracB": 0.3,
   "since": 1798190765.1896846,
-  "rewards": 159.02,
+  "rewards": 159.07,
   "realised": 3.6,
-  "unrealised": -69.2,
-  "total": 93.42,
+  "unrealised": -68.3,
+  "total": 94.37,
   "fills": 21,
   "rewardsByDay": {
    "2026-12-25": 111.44,
-   "2026-12-26": 47.58
+   "2026-12-26": 47.63
   },
   "A_since": {
-   "rewards": 114.33,
+   "rewards": 114.36,
    "fills": 11
   }
  },
@@ -740,7 +740,7 @@
    "nmk": 2
   },
   "other": {
-   "earned": 50.55,
+   "earned": 50.59,
    "fills": 7,
    "markout": -11.45,
    "nmk": 6
@@ -815,8 +815,8 @@
    "earned": 0.77,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -2.25,
-   "net": -1.48,
+   "unrealised": -2.35,
+   "net": -1.58,
    "inBasket": true
   },
   {
@@ -842,8 +842,8 @@
    "earned": 1.34,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -2.1,
-   "net": -0.76,
+   "unrealised": -2.0,
+   "net": -0.66,
    "inBasket": true
   },
   {
@@ -1550,11 +1550,11 @@
   },
   {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
-   "earned": 9.17,
+   "earned": 9.18,
    "fills": 1,
    "realised": 0.0,
    "unrealised": 4.0,
-   "net": 13.17,
+   "net": 13.18,
    "inBasket": true
   },
   {
@@ -1568,11 +1568,11 @@
   },
   {
    "q": "Will Alicia Keys appear at the 2027 Big Game halftime show?",
-   "earned": 23.22,
+   "earned": 23.24,
    "fills": 0,
    "realised": 0.0,
    "unrealised": 0.0,
-   "net": 23.22,
+   "net": 23.24,
    "inBasket": true
   },
   {
