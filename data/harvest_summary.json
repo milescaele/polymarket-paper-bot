@@ -1,5 +1,5 @@
 {
- "generated": 1798319475.080892,
+ "generated": 1798321399.5189388,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -12,7 +12,7 @@
  "won": 9,
  "staked": 180.0,
  "pnl": 11.05,
- "open": 6,
+ "open": 7,
  "byTag": {
   "tennis": {
    "n": 3,
@@ -300,7 +300,24 @@
    "askSize": 7590.5867,
    "other": 0.05,
    "status": "open"
+  },
+  {
+   "ts": 1798321143.7742972,
+   "cid": "0x01983baa6e8e4cc9d8c2244435f52c6df9000000000000000000000000000000",
+   "tag": "cfb",
+   "q": "James Madison vs. Pittsburgh",
+   "slug": "cfb-jmad-pitt-2026-12-26",
+   "side": "James Madison",
+   "idx": 0,
+   "price": 0.93,
+   "shares": 21.505,
+   "stake": 20.0,
+   "fee": 0.07,
+   "hoursIn": 2.65,
+   "askSize": 6573.15,
+   "other": 0.08,
+   "status": "open"
   }
  ],
- "watching": 1076
+ "watching": 1075
 }
