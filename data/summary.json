@@ -1,5 +1,5 @@
 {
- "generated": 1798267428.7242475,
+ "generated": 1798269236.8323445,
  "stake": 10.0,
  "resetAt": 1798020600,
  "active": [
@@ -7,46 +7,46 @@
  ],
  "all": {
   "late_fav|default": {
-   "trades": 431,
-   "settled": 429,
-   "wins": 412,
-   "pnl": 0.17,
-   "staked": 4290.0,
-   "fees": 8.95,
-   "roi": 0.0,
-   "hit": 0.9604
+   "trades": 436,
+   "settled": 434,
+   "wins": 417,
+   "pnl": 2.16,
+   "staked": 4340.0,
+   "fees": 9.05,
+   "roi": 0.0005,
+   "hit": 0.9608
   },
   "late_fav|tuned": {
-   "trades": 328,
-   "settled": 327,
-   "wins": 304,
-   "pnl": 2.09,
-   "staked": 3270.0,
-   "fees": 12.18,
-   "roi": 0.0006,
-   "hit": 0.9297
+   "trades": 331,
+   "settled": 330,
+   "wins": 307,
+   "pnl": 6.77,
+   "staked": 3300.0,
+   "fees": 12.39,
+   "roi": 0.0021,
+   "hit": 0.9303
   }
  },
  "last24h": {
-  "late_fav|tuned": {
-   "trades": 147,
-   "settled": 146,
-   "wins": 129,
-   "pnl": -14.96,
-   "staked": 1460.0,
-   "fees": 8.15,
-   "roi": -0.0102,
-   "hit": 0.8836
-  },
   "late_fav|default": {
-   "trades": 154,
-   "settled": 152,
-   "wins": 144,
-   "pnl": -21.76,
-   "staked": 1520.0,
-   "fees": 3.12,
-   "roi": -0.0143,
-   "hit": 0.9474
+   "trades": 155,
+   "settled": 153,
+   "wins": 145,
+   "pnl": -21.4,
+   "staked": 1530.0,
+   "fees": 3.13,
+   "roi": -0.014,
+   "hit": 0.9477
+  },
+  "late_fav|tuned": {
+   "trades": 145,
+   "settled": 144,
+   "wins": 128,
+   "pnl": -6.74,
+   "staked": 1440.0,
+   "fees": 8.04,
+   "roi": -0.0047,
+   "hit": 0.8889
   }
  },
  "params": {
@@ -468,7 +468,7 @@
  ],
  "health": {
   "run_started": 1798263820.2655575,
-  "loops": 3596,
+  "loops": 5404,
   "errors": 2,
   "last_error": "06:05:10 ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
  }
