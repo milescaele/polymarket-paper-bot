@@ -1,5 +1,5 @@
 {
- "generated": 1798315638.4181805,
+ "generated": 1798317552.1916475,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -12,7 +12,7 @@
  "won": 8,
  "staked": 160.0,
  "pnl": 9.62,
- "open": 6,
+ "open": 7,
  "byTag": {
   "tennis": {
    "n": 3,
@@ -281,7 +281,24 @@
    "askSize": 30.61,
    "other": 0.08,
    "status": "open"
+  },
+  {
+   "ts": 1798315863.769126,
+   "cid": "0x0148cfee67222478e5c8a2615c5262ee73000000000000000000000000000000",
+   "tag": "cfb",
+   "q": "Virginia vs. Northwestern",
+   "slug": "cfb-vir-nw-2026-12-26",
+   "side": "Northwestern",
+   "idx": 1,
+   "price": 0.96,
+   "shares": 20.833,
+   "stake": 20.0,
+   "fee": 0.04,
+   "hoursIn": 3.18,
+   "askSize": 7590.5867,
+   "other": 0.05,
+   "status": "open"
   }
  ],
- "watching": 1081
+ "watching": 1082
 }
