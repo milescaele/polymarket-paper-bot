@@ -1,19 +1,19 @@
 {
- "generated": 1798313271.3762915,
+ "generated": 1798315131.3680038,
  "started": 1798025239.7721448,
- "days": 3.334,
- "rewards": 324.12,
+ "days": 3.355,
+ "rewards": 324.26,
  "realised": -12.9,
- "unrealised": -142.5,
- "total": 168.72,
+ "unrealised": -138.0,
+ "total": 173.36,
  "capital": 1500.0,
- "perDay": 50.61,
+ "perDay": 51.67,
  "fills": 50,
  "rewardsByDay": {
   "2026-12-23": 95.43,
   "2026-12-24": 75.17,
   "2026-12-25": 82.96,
-  "2026-12-26": 70.55
+  "2026-12-26": 70.69
  },
  "markets": [
   {
@@ -40,7 +40,7 @@
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.096,
+    "ask": 0.097,
     "n": 100
    }
   },
@@ -48,7 +48,7 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20261229",
    "rate": 133,
-   "mid": 0.81,
+   "mid": 0.815,
    "earned": 10.6,
    "yesPos": 0,
    "noPos": 100,
@@ -58,23 +58,27 @@
    "q": "Will \"Raising The Cannons: Season 1\" be the #2 global Netflix show this week?",
    "slug": "will-raising-the-cannons-season-1-be-the-2-global-netflix-show-this-week-20261229",
    "rate": 120,
-   "mid": 0.935,
+   "mid": 0.94,
    "earned": 4.2,
    "yesPos": 0,
    "noPos": 100,
-   "quotes": null
+   "quotes": {
+    "bid": 0.9,
+    "ask": null,
+    "n": 100
+   }
   },
   {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-us-netflix-movie-this-week-20261229",
    "rate": 96,
-   "mid": 0.02,
+   "mid": 0.023,
    "earned": 9.59,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.053,
+    "ask": 0.056,
     "n": 100
    }
   },
@@ -82,7 +86,7 @@
    "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
    "slug": "will-ultimate-christmas-bing-crosby-be-the-billboard-200-1-album-for-the-week-of-january-2",
    "rate": 100,
-   "mid": 0.948,
+   "mid": 0.94,
    "earned": 21.61,
    "yesPos": 0,
    "noPos": 100,
@@ -92,18 +96,22 @@
    "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
    "slug": "will-canadas-gdp-growth-rate-mom-in-november-2026-be-between-0pt0-and-0pt1",
    "rate": 51,
-   "mid": 0.24,
-   "earned": 7.18,
+   "mid": 0.265,
+   "earned": 7.2,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": null
+   "quotes": {
+    "bid": 0.24,
+    "ask": 0.29,
+    "n": 100
+   }
   },
   {
    "q": "Will Trump sign the chip export bill from December 29 to 31?",
    "slug": "will-trump-sign-the-chip-export-bill-december-29-31",
    "rate": 25,
-   "mid": 0.45,
-   "earned": 1.35,
+   "mid": 0.405,
+   "earned": 1.37,
    "yesPos": 0,
    "noPos": 100,
    "quotes": null
@@ -113,7 +121,7 @@
    "slug": "will-jensen-huang-say-alpamayo-during-his-ces-2027-keynote",
    "rate": 38,
    "mid": 0.515,
-   "earned": 1.74,
+   "earned": 1.81,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -126,13 +134,13 @@
    "q": "Will \"Emily in Paris: Season 6\" be the top US Netflix show this week?",
    "slug": "will-emily-in-paris-season-6-be-the-top-us-netflix-show-this-week-20261229",
    "rate": 64,
-   "mid": 0.028,
+   "mid": 0.025,
    "earned": 0.95,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.06,
+    "ask": 0.058,
     "n": 100
    }
   },
@@ -140,7 +148,7 @@
    "q": "Will Alicia Keys appear at the 2027 Big Game halftime show?",
    "slug": "will-alicia-keys-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
-   "mid": 0.455,
+   "mid": 0.445,
    "earned": 55.86,
    "yesPos": 0,
    "noPos": 0,
@@ -150,7 +158,7 @@
    "q": "Will Blue Ivy Carter appear at the 2027 Big Game halftime show?",
    "slug": "will-blue-ivy-carter-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
-   "mid": 0.295,
+   "mid": 0.33,
    "earned": 1.28,
    "yesPos": 0,
    "noPos": 0,
@@ -160,11 +168,15 @@
    "q": "Miguel D\u00edaz-Canel out as leader of Cuba by December 31?",
    "slug": "miguel-daz-canel-out-as-leader-of-cuba-by-december-31-113-682",
    "rate": 150,
-   "mid": 0.096,
+   "mid": 0.095,
    "earned": 1.08,
    "yesPos": 100,
    "noPos": 0,
-   "quotes": null
+   "quotes": {
+    "bid": null,
+    "ask": 0.113,
+    "n": 100
+   }
   },
   {
    "q": "Will Sheikh Hasina return to Bangladesh by December 31?",
@@ -181,7 +193,7 @@
    "slug": "section-232-rate-on-canadian-aluminum-end-of-2027-above-20-to-40",
    "rate": 97,
    "mid": 0.355,
-   "earned": 0.81,
+   "earned": 0.83,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -709,17 +721,17 @@
   "dfrac": 0.5,
   "dfracB": 0.3,
   "since": 1798190765.1896846,
-  "rewards": 208.72,
+  "rewards": 209.8,
   "realised": 11.6,
-  "unrealised": -63.6,
-  "total": 156.72,
+  "unrealised": -64.35,
+  "total": 157.05,
   "fills": 25,
   "rewardsByDay": {
    "2026-12-25": 111.44,
-   "2026-12-26": 97.28
+   "2026-12-26": 98.36
   },
   "A_since": {
-   "rewards": 153.51,
+   "rewards": 153.65,
    "fills": 13
   }
  },
@@ -732,7 +744,7 @@
    "nmk": 2
   },
   "other": {
-   "earned": 88.3,
+   "earned": 88.44,
    "fills": 9,
    "markout": -0.45,
    "nmk": 8
@@ -744,8 +756,8 @@
    "earned": 4.2,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -54.5,
-   "net": -50.3,
+   "unrealised": -55.0,
+   "net": -50.8,
    "inBasket": true
   },
   {
@@ -753,17 +765,8 @@
    "earned": 0.95,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -43.15,
-   "net": -42.2,
-   "inBasket": true
-  },
-  {
-   "q": "Will Trump sign the chip export bill from December 29 to 31?",
-   "earned": 1.7,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -18.0,
-   "net": -16.3,
+   "unrealised": -43.35,
+   "net": -42.4,
    "inBasket": true
   },
   {
@@ -776,21 +779,30 @@
    "inBasket": false
   },
   {
+   "q": "Will Trump sign the chip export bill from December 29 to 31?",
+   "earned": 1.72,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -13.5,
+   "net": -11.78,
+   "inBasket": true
+  },
+  {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
    "earned": 9.59,
    "fills": 3,
    "realised": -10.0,
-   "unrealised": -10.0,
-   "net": -10.41,
+   "unrealised": -9.7,
+   "net": -10.11,
    "inBasket": true
   },
   {
    "q": "Will Jensen Huang say \"Alpamayo\" during his CES 2027 keynote?",
-   "earned": 1.74,
+   "earned": 1.81,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -7.5,
-   "net": -5.76,
+   "net": -5.69,
    "inBasket": true
   },
   {
@@ -807,8 +819,8 @@
    "earned": 1.08,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -2.95,
-   "net": -1.87,
+   "unrealised": -3.0,
+   "net": -1.92,
    "inBasket": true
   },
   {
@@ -816,8 +828,8 @@
    "earned": 1.34,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -3.05,
-   "net": -1.71,
+   "unrealised": -3.0,
+   "net": -1.66,
    "inBasket": true
   },
   {
@@ -1470,11 +1482,11 @@
   },
   {
    "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31",
-   "earned": 2.12,
+   "earned": 2.15,
    "fills": 1,
    "realised": 0.0,
    "unrealised": 1.5,
-   "net": 3.62,
+   "net": 3.65,
    "inBasket": true
   },
   {
@@ -1518,8 +1530,17 @@
    "earned": 10.6,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 1.0,
-   "net": 11.6,
+   "unrealised": 0.5,
+   "net": 11.1,
+   "inBasket": true
+  },
+  {
+   "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
+   "earned": 7.2,
+   "fills": 2,
+   "realised": 5.0,
+   "unrealised": 0.0,
+   "net": 12.2,
    "inBasket": true
   },
   {
@@ -1527,17 +1548,8 @@
    "earned": 21.61,
    "fills": 3,
    "realised": -1.0,
-   "unrealised": -8.85,
-   "net": 11.76,
-   "inBasket": true
-  },
-  {
-   "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
-   "earned": 7.18,
-   "fills": 2,
-   "realised": 5.0,
-   "unrealised": 0.0,
-   "net": 12.18,
+   "unrealised": -7.95,
+   "net": 12.66,
    "inBasket": true
   },
   {
