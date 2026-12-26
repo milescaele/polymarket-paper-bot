@@ -1,5 +1,5 @@
 {
- "generated": 1798304118.7530322,
+ "generated": 1798306031.6097617,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -12,7 +12,7 @@
  "won": 6,
  "staked": 120.0,
  "pnl": 6.94,
- "open": 3,
+ "open": 4,
  "byTag": {
   "tennis": {
    "n": 3,
@@ -192,7 +192,24 @@
    "askSize": 40.99,
    "other": 0.07,
    "status": "open"
+  },
+  {
+   "ts": 1798305183.7582333,
+   "cid": "0x018f6db245dfff6b86bcd15a01b9f1fff3000000000000000000000000000000",
+   "tag": "esports",
+   "q": "Dota 2: Zero Tenacity vs Spirit Academy (BO3) - CIS Battle Playoffs",
+   "slug": "dota2-z10-spirit1-2026-12-26",
+   "side": "Zero Tenacity",
+   "idx": 0,
+   "price": 0.91,
+   "shares": 21.978,
+   "stake": 20.0,
+   "fee": 0.09,
+   "hoursIn": 2.72,
+   "askSize": 10034.08,
+   "other": 0.12,
+   "status": "open"
   }
  ],
- "watching": 980
+ "watching": 964
 }
