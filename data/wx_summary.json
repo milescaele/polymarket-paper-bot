@@ -1,5 +1,5 @@
 {
- "generated": 1798285410.2796977,
+ "generated": 1798287858.2807486,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,8 +13,57 @@
  "won": 0,
  "staked": 0,
  "pnl": 0,
- "open": 0,
+ "open": 3,
  "byRule": {},
- "recent": [],
- "events": 145
+ "recent": [
+  {
+   "ts": 1798287150.2095299,
+   "cid": "0x0271b2b0a1604f314024710a74f95f639c000b00000000000000000000000700",
+   "slug": "highest-temperature-in-moscow-on-december-26-2026",
+   "icao": "UUWW",
+   "bucket": "-1\u00b0C",
+   "rule": "late",
+   "maxSoFar": -2,
+   "localHour": 15.2,
+   "price": 0.91,
+   "shares": 21.978,
+   "stake": 20.0,
+   "fee": 0.018,
+   "askSize": 25.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798287161.5449915,
+   "cid": "0x026554081777c98cfe9b1b6541688bf5ff000b00000000000000000000000700",
+   "slug": "highest-temperature-in-cape-town-on-december-26-2026",
+   "icao": "FACT",
+   "bucket": "26\u00b0C",
+   "rule": "late",
+   "maxSoFar": 24,
+   "localHour": 14.2,
+   "price": 0.95,
+   "shares": 21.053,
+   "stake": 20.0,
+   "fee": 0.01,
+   "askSize": 25.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798287725.4027083,
+   "cid": "0x02af395846bf36a238e0fffd0d94d8721c000b00000000000000000000000800",
+   "slug": "highest-temperature-in-ankara-on-december-26-2026",
+   "icao": "LTAC",
+   "bucket": "11\u00b0C",
+   "rule": "late",
+   "maxSoFar": 10,
+   "localHour": 15.37,
+   "price": 0.89,
+   "shares": 22.472,
+   "stake": 20.0,
+   "fee": 0.022,
+   "askSize": 121.0,
+   "status": "open"
+  }
+ ],
+ "events": 144
 }
