@@ -72,7 +72,7 @@ async function load() {
   render();
 }
 function render() {
-  $('#upd').textContent = 'Last saved ' + new Date(S.generated * 1000).toLocaleString() + ' · ' + T.length + ' paper trades' + (S.resetAt ? ' since the reset on ' + new Date(S.resetAt * 1000).toLocaleString([], {month:'short', day:'numeric', hour:'2-digit', minute:'2-digit'}) + ' (only the strategy that made money is running; the earlier record is in data/archive_trades.json)' : '');
+  $('#upd').textContent = 'Retired on Dec 26, 2026 (no edge after 764 trades: +$8.93 on about $7,640 staked); this is its final record. Last saved ' + new Date(S.generated * 1000).toLocaleString() + ' · ' + T.length + ' paper trades' + (S.resetAt ? ' since the reset on ' + new Date(S.resetAt * 1000).toLocaleString([], {month:'short', day:'numeric', hour:'2-digit', minute:'2-digit'}) + ' (only the strategy that made money is running; the earlier record is in data/archive_trades.json)' : '');
   const all = Object.values(S.all); const pnl = all.reduce((a, o) => a + o.pnl, 0), st = all.reduce((a, o) => a + o.staked, 0);
   const best = Object.entries(S.all).filter(([, o]) => o.settled >= 20).sort((a, b) => b[1].roi - a[1].roi)[0];
   const rule = S.rule || {};
@@ -80,7 +80,7 @@ function render() {
     [`<span class="${pnl >= 0 ? 'pos' : 'neg'}">${money(pnl)}</span>`, `All strategies together, on $${st.toFixed(0)} staked`],
     [best ? `<span class="${best[1].roi >= 0 ? 'pos' : 'neg'}">${pct(best[1].roi)}</span>` : '–', best ? 'Best return: ' + label(best[0]).replace(/<[^>]+>/g, ' ') : 'Best return'],
     S.rule ? [`<span class="${(rule.realised || 0) >= 0 ? 'pos' : 'neg'}">${money(rule.realised || 0)}</span>`, `Your rule ${rule.halted ? '(stopped: losses passed $5)' : '(running)'}`]
-           : [String((S.active || []).map(k => NAMES[k] || k).join(', ') || '–'), 'Strategy running'],
+           : [String((S.active || []).map(k => NAMES[k] || k).join(', ') || '–'), 'Strategy (retired Dec 26)'],
     [String(T.filter(t => t.pnl != null).length), 'Trades settled']
   ].map(([v, t]) => `<div class="kpi"><div class="v">${v}</div><div class="t">${t}</div></div>`).join('');
   const r24 = S.last24h || {};
