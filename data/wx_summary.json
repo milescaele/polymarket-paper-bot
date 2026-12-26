@@ -1,5 +1,5 @@
 {
- "generated": 1798315463.7142367,
+ "generated": 1798317766.8765295,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 0,
  "staked": 0,
  "pnl": 0,
- "open": 15,
+ "open": 16,
  "byRule": {},
  "recent": [
   {
@@ -254,6 +254,22 @@
    "stake": 20.0,
    "fee": 0.0104,
    "askSize": 35.63,
+   "status": "open"
+  },
+  {
+   "ts": 1798317668.217535,
+   "cid": "0x02e47322fe786cc888c3a0f4e00075105f000b00000000000000000000000800",
+   "slug": "highest-temperature-in-mexico-city-on-december-26-2026",
+   "icao": "MMMX",
+   "bucket": "23\u00b0C",
+   "rule": "late",
+   "maxSoFar": 21,
+   "localHour": 14.68,
+   "price": 0.75,
+   "shares": 26.667,
+   "stake": 20.0,
+   "fee": 0.05,
+   "askSize": 35.0,
    "status": "open"
   }
  ],
