@@ -1,5 +1,5 @@
 {
- "generated": 1798311073.5536606,
+ "generated": 1798313056.162746,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 0,
  "staked": 0,
  "pnl": 0,
- "open": 12,
+ "open": 13,
  "byRule": {},
  "recent": [
   {
@@ -207,7 +207,23 @@
    "fee": 0.0124,
    "askSize": 45.28,
    "status": "open"
+  },
+  {
+   "ts": 1798311657.1867352,
+   "cid": "0x02269d258c661697699ffe04ed57abd95a000b00000000000000000000000600",
+   "slug": "highest-temperature-in-miami-on-december-26-2026",
+   "icao": "KMIA",
+   "bucket": "76\u00b0F to 77\u00b0F",
+   "rule": "late",
+   "maxSoFar": 75,
+   "localHour": 14.0,
+   "price": 0.94,
+   "shares": 21.277,
+   "stake": 20.0,
+   "fee": 0.012,
+   "askSize": 75.31,
+   "status": "open"
   }
  ],
- "events": 129
+ "events": 128
 }
