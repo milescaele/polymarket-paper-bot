@@ -1,5 +1,5 @@
 {
- "generated": 1798311791.4796963,
+ "generated": 1798313717.26656,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -12,7 +12,7 @@
  "won": 8,
  "staked": 160.0,
  "pnl": 9.62,
- "open": 5,
+ "open": 6,
  "byTag": {
   "tennis": {
    "n": 3,
@@ -264,7 +264,24 @@
    "askSize": 2000.0,
    "other": 0.7,
    "status": "open"
+  },
+  {
+   "ts": 1798313583.7667482,
+   "cid": "0x013c2e40890c7f457f66a388ef29585e31000000000000000000000000000000",
+   "tag": "esports",
+   "q": "Dota 2: Daxak Club vs GPK Club (BO3) - Winline Star Series Playoffs",
+   "slug": "dota2-daxakc-gpkclu-2026-12-26",
+   "side": "GPK Club",
+   "idx": 1,
+   "price": 0.93,
+   "shares": 21.505,
+   "stake": 20.0,
+   "fee": 0.07,
+   "hoursIn": 3.55,
+   "askSize": 30.61,
+   "other": 0.08,
+   "status": "open"
   }
  ],
- "watching": 971
+ "watching": 983
 }
