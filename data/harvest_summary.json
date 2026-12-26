@@ -1,5 +1,5 @@
 {
- "generated": 1798290683.3289216,
+ "generated": 1798292595.3863592,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -12,7 +12,7 @@
  "won": 0,
  "staked": 0,
  "pnl": 0,
- "open": 4,
+ "open": 6,
  "byTag": {},
  "recent": [
   {
@@ -82,7 +82,41 @@
    "askSize": 50.31,
    "other": 0.11,
    "status": "open"
+  },
+  {
+   "ts": 1798291134.385882,
+   "cid": "0x01433bd7fb8ff28f61bc8ee7bb4c7a5948000000000000000000000000000000",
+   "tag": "tennis",
+   "q": "W15 Antalya: Ilay Yoruk vs Sara Victoria Balan",
+   "slug": "itf-yoruk1-balan1-2026-12-26",
+   "side": "Sara Victoria Balan",
+   "idx": 1,
+   "price": 0.93,
+   "shares": 21.505,
+   "stake": 20.0,
+   "fee": 0.07,
+   "hoursIn": 5.52,
+   "askSize": 1065.95,
+   "other": 0.08,
+   "status": "open"
+  },
+  {
+   "ts": 1798291854.3866277,
+   "cid": "0x01afd41d6c4658275022a8ddb2e58d37c3000000000000000000000000000000",
+   "tag": "esports",
+   "q": "Dota 2: RISE vs Froglings (BO3) - EPL Masters Playoffs",
+   "slug": "dota2-rise1-frogli-2026-12-26",
+   "side": "RISE",
+   "idx": 0,
+   "price": 0.94,
+   "shares": 21.277,
+   "stake": 20.0,
+   "fee": 0.06,
+   "hoursIn": 3.52,
+   "askSize": 92.11,
+   "other": 0.07,
+   "status": "open"
   }
  ],
- "watching": 1007
+ "watching": 1006
 }
