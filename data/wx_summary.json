@@ -1,5 +1,5 @@
 {
- "generated": 1798304720.5707285,
+ "generated": 1798306942.334367,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 0,
  "staked": 0,
  "pnl": 0,
- "open": 10,
+ "open": 11,
  "byRule": {},
  "recent": [
   {
@@ -174,6 +174,22 @@
    "stake": 20.0,
    "fee": 0.05,
    "askSize": 40.72,
+   "status": "open"
+  },
+  {
+   "ts": 1798306230.0286818,
+   "cid": "0x0231f8a850dcddaa8af607a1e9128b2d9d000b00000000000000000000000800",
+   "slug": "highest-temperature-in-sao-paulo-on-december-26-2026",
+   "icao": "SBGR",
+   "bucket": "37\u00b0C",
+   "rule": "late",
+   "maxSoFar": 36,
+   "localHour": 14.5,
+   "price": 0.9,
+   "shares": 22.222,
+   "stake": 20.0,
+   "fee": 0.02,
+   "askSize": 30.0,
    "status": "open"
   }
  ],
