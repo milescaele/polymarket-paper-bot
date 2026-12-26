@@ -1,5 +1,5 @@
 {
- "generated": 1798319751.3578606,
+ "generated": 1798322034.319011,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -9,12 +9,19 @@
   "lateHi": 0.95,
   "deadHi": 0.985
  },
- "settled": 0,
- "won": 0,
- "staked": 0,
- "pnl": 0,
- "open": 16,
- "byRule": {},
+ "settled": 1,
+ "won": 1,
+ "staked": 20.0,
+ "pnl": 1.96,
+ "open": 17,
+ "byRule": {
+  "late": {
+   "n": 1,
+   "won": 1,
+   "staked": 20.0,
+   "pnl": 1.96
+  }
+ },
  "recent": [
   {
    "ts": 1798287150.2095299,
@@ -30,7 +37,9 @@
    "stake": 20.0,
    "fee": 0.018,
    "askSize": 25.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798321174.01825,
+   "pnl": 1.96
   },
   {
    "ts": 1798287161.5449915,
@@ -271,7 +280,39 @@
    "fee": 0.05,
    "askSize": 35.0,
    "status": "open"
+  },
+  {
+   "ts": 1798320026.4682207,
+   "cid": "0x0268d835ddbf4175e27fcd827484c196ca000b00000000000000000000000700",
+   "slug": "highest-temperature-in-austin-on-december-26-2026",
+   "icao": "KAUS",
+   "bucket": "76\u00b0F to 77\u00b0F",
+   "rule": "late",
+   "maxSoFar": 74,
+   "localHour": 15.33,
+   "price": 0.95,
+   "shares": 21.053,
+   "stake": 20.0,
+   "fee": 0.01,
+   "askSize": 26.93,
+   "status": "open"
+  },
+  {
+   "ts": 1798320604.6283946,
+   "cid": "0x022da4a658d9210dc0b23db6f4ddcf2777000b00000000000000000000000800",
+   "slug": "highest-temperature-in-dallas-on-december-26-2026",
+   "icao": "KDAL",
+   "bucket": "72\u00b0F to 73\u00b0F",
+   "rule": "late",
+   "maxSoFar": 71,
+   "localHour": 15.5,
+   "price": 0.861,
+   "shares": 23.229,
+   "stake": 20.0,
+   "fee": 0.0278,
+   "askSize": 201.43,
+   "status": "open"
   }
  ],
- "events": 127
+ "events": 125
 }
