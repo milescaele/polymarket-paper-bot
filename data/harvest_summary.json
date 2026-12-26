@@ -1,5 +1,5 @@
 {
- "generated": 1798306031.6097617,
+ "generated": 1798307963.667381,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -12,7 +12,7 @@
  "won": 6,
  "staked": 120.0,
  "pnl": 6.94,
- "open": 4,
+ "open": 7,
  "byTag": {
   "tennis": {
    "n": 3,
@@ -209,7 +209,58 @@
    "askSize": 10034.08,
    "other": 0.12,
    "status": "open"
+  },
+  {
+   "ts": 1798306263.943786,
+   "cid": "0x02757bf42a202d89298c36b2973df0f56f000300000000000000000000000000",
+   "tag": "soccer",
+   "q": "Will Truro City win on 2026-12-26?",
+   "slug": "nls-tru-tor-2026-12-26",
+   "side": "Yes",
+   "idx": 0,
+   "price": 0.9,
+   "shares": 22.222,
+   "stake": 20.0,
+   "fee": 0.1,
+   "hoursIn": 2.52,
+   "askSize": 1000.0,
+   "other": 0.9,
+   "status": "open"
+  },
+  {
+   "ts": 1798306263.943786,
+   "cid": "0x02757bf42a202d89298c36b2973df0f56f000300000000000000000000000100",
+   "tag": "soccer",
+   "q": "Will Truro City vs. Torquay United end in a draw?",
+   "slug": "nls-tru-tor-2026-12-26",
+   "side": "No",
+   "idx": 1,
+   "price": 0.9,
+   "shares": 22.222,
+   "stake": 20.0,
+   "fee": 0.1,
+   "hoursIn": 2.52,
+   "askSize": 2000.0,
+   "other": 0.83,
+   "status": "open"
+  },
+  {
+   "ts": 1798306263.943786,
+   "cid": "0x02757bf42a202d89298c36b2973df0f56f000300000000000000000000000200",
+   "tag": "soccer",
+   "q": "Will Torquay United win on 2026-12-26?",
+   "slug": "nls-tru-tor-2026-12-26",
+   "side": "No",
+   "idx": 1,
+   "price": 0.95,
+   "shares": 21.053,
+   "stake": 20.0,
+   "fee": 0.05,
+   "hoursIn": 2.52,
+   "askSize": 2000.0,
+   "other": 0.7,
+   "status": "open"
   }
  ],
- "watching": 964
+ "watching": 890
 }
