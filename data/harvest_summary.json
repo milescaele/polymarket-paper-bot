@@ -1,5 +1,5 @@
 {
- "generated": 1798367303.3398404,
+ "generated": 1798369220.9015982,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -12,7 +12,7 @@
  "won": 20,
  "staked": 420.0,
  "pnl": 6.03,
- "open": 4,
+ "open": 5,
  "byTag": {
   "tennis": {
    "n": 6,
@@ -512,7 +512,24 @@
    "askSize": 30.0,
    "other": 0.5,
    "status": "open"
+  },
+  {
+   "ts": 1798368011.2734668,
+   "cid": "0x01e9826e339a4e9067bb7cf7d8f948ff2f000000000000000000000000000000",
+   "tag": "tennis",
+   "q": "UTR: Kotaro Mochizuki vs. Kodai Abe",
+   "slug": "utr-mochizu-abe-2026-12-27",
+   "side": "Kotaro Mochizuki",
+   "idx": 0,
+   "price": 0.94,
+   "shares": 21.277,
+   "stake": 20.0,
+   "fee": 0.06,
+   "hoursIn": 3.92,
+   "askSize": 50.0,
+   "other": null,
+   "status": "open"
   }
  ],
- "watching": 1075
+ "watching": 573
 }
