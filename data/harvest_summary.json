@@ -1,5 +1,5 @@
 {
- "generated": 1798341815.6104345,
+ "generated": 1798343748.5205796,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -8,17 +8,17 @@
   "afterHours": 2.5,
   "maxHours": 12
  },
- "settled": 16,
+ "settled": 17,
  "won": 16,
- "staked": 320.0,
- "pnl": 20.73,
- "open": 4,
+ "staked": 340.0,
+ "pnl": 0.67,
+ "open": 5,
  "byTag": {
   "tennis": {
-   "n": 4,
+   "n": 5,
    "won": 4,
-   "staked": 80.0,
-   "pnl": 5.13
+   "staked": 100.0,
+   "pnl": -14.92
   },
   "esports": {
    "n": 6,
@@ -80,7 +80,9 @@
    "hoursIn": 10.58,
    "askSize": 40.0,
    "other": 0.75,
-   "status": "open"
+   "status": "lost",
+   "settledAt": 1798342527.6023607,
+   "pnl": -20.06
   },
   {
    "ts": 1798287414.3821795,
@@ -417,7 +419,41 @@
    "status": "won",
    "settledAt": 1798341087.5382948,
    "pnl": 1.217
+  },
+  {
+   "ts": 1798342287.3451917,
+   "cid": "0x01e5b3d190e6e0cc258856319c94640d3c000000000000000000000000000000",
+   "tag": "nba",
+   "q": "Suns vs. Mavericks",
+   "slug": "nba-phx-dal-2026-12-26",
+   "side": "Mavericks",
+   "idx": 1,
+   "price": 0.93,
+   "shares": 21.505,
+   "stake": 20.0,
+   "fee": 0.07,
+   "hoursIn": 2.52,
+   "askSize": 3428.44,
+   "other": 0.08,
+   "status": "open"
+  },
+  {
+   "ts": 1798342287.3451917,
+   "cid": "0x0135607c588e423d8f188973046cae1720000000000000000000000000000000",
+   "tag": "nhl",
+   "q": "Columbus Blue Jackets vs. Washington Capitals",
+   "slug": "nhl-cbj-wsh-2026-12-26",
+   "side": "Washington Capitals",
+   "idx": 1,
+   "price": 0.918,
+   "shares": 21.786,
+   "stake": 20.0,
+   "fee": 0.082,
+   "hoursIn": 2.52,
+   "askSize": 150.13,
+   "other": 0.084,
+   "status": "open"
   }
  ],
- "watching": 1046
+ "watching": 1044
 }
