@@ -1,20 +1,20 @@
 {
- "generated": 1798344764.4195073,
+ "generated": 1798346616.4039223,
  "started": 1798025239.7721448,
- "days": 3.698,
- "rewards": 329.97,
+ "days": 3.72,
+ "rewards": 330.26,
  "realised": -4.9,
- "unrealised": -158.85,
- "total": 166.22,
+ "unrealised": -166.55,
+ "total": 158.81,
  "capital": 1500.0,
- "perDay": 44.95,
+ "perDay": 42.69,
  "fills": 52,
  "rewardsByDay": {
   "2026-12-23": 95.43,
   "2026-12-24": 75.17,
   "2026-12-25": 82.96,
   "2026-12-26": 72.97,
-  "2026-12-27": 3.43
+  "2026-12-27": 3.72
  },
  "markets": [
   {
@@ -41,7 +41,7 @@
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.087,
+    "ask": 0.086,
     "n": 100
    }
   },
@@ -49,7 +49,7 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20261229",
    "rate": 133,
-   "mid": 0.815,
+   "mid": 0.85,
    "earned": 10.84,
    "yesPos": 0,
    "noPos": 100,
@@ -69,7 +69,7 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-us-netflix-movie-this-week-20261229",
    "rate": 96,
-   "mid": 0.026,
+   "mid": 0.023,
    "earned": 9.59,
    "yesPos": 100,
    "noPos": 0,
@@ -79,7 +79,7 @@
    "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
    "slug": "will-ultimate-christmas-bing-crosby-be-the-billboard-200-1-album-for-the-week-of-january-2",
    "rate": 100,
-   "mid": 0.955,
+   "mid": 0.954,
    "earned": 21.61,
    "yesPos": 0,
    "noPos": 100,
@@ -89,7 +89,7 @@
    "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
    "slug": "will-canadas-gdp-growth-rate-mom-in-november-2026-be-between-0pt0-and-0pt1",
    "rate": 51,
-   "mid": 0.295,
+   "mid": 0.29,
    "earned": 9.84,
    "yesPos": 100,
    "noPos": 0,
@@ -99,7 +99,7 @@
    "q": "Will Trump sign the chip export bill from December 29 to 31?",
    "slug": "will-trump-sign-the-chip-export-bill-december-29-31",
    "rate": 25,
-   "mid": 0.365,
+   "mid": 0.4,
    "earned": 1.42,
    "yesPos": 0,
    "noPos": 100,
@@ -110,7 +110,7 @@
    "slug": "will-jensen-huang-say-alpamayo-during-his-ces-2027-keynote",
    "rate": 38,
    "mid": 0.255,
-   "earned": 2.33,
+   "earned": 2.37,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -123,7 +123,7 @@
    "q": "Will \"Emily in Paris: Season 6\" be the top US Netflix show this week?",
    "slug": "will-emily-in-paris-season-6-be-the-top-us-netflix-show-this-week-20261229",
    "rate": 64,
-   "mid": 0.026,
+   "mid": 0.025,
    "earned": 0.95,
    "yesPos": 100,
    "noPos": 0,
@@ -133,7 +133,7 @@
    "q": "Will Alicia Keys appear at the 2027 Big Game halftime show?",
    "slug": "will-alicia-keys-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
-   "mid": 0.505,
+   "mid": 0.44,
    "earned": 55.86,
    "yesPos": 0,
    "noPos": 0,
@@ -143,7 +143,7 @@
    "q": "Will Blue Ivy Carter appear at the 2027 Big Game halftime show?",
    "slug": "will-blue-ivy-carter-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
-   "mid": 0.295,
+   "mid": 0.335,
    "earned": 1.28,
    "yesPos": 0,
    "noPos": 0,
@@ -153,7 +153,7 @@
    "q": "Miguel D\u00edaz-Canel out as leader of Cuba by December 31?",
    "slug": "miguel-daz-canel-out-as-leader-of-cuba-by-december-31-113-682",
    "rate": 150,
-   "mid": 0.08,
+   "mid": 0.081,
    "earned": 1.08,
    "yesPos": 100,
    "noPos": 0,
@@ -168,7 +168,7 @@
    "slug": "section-232-rate-on-canadian-aluminum-end-of-2027-above-20-to-40",
    "rate": 97,
    "mid": 0.415,
-   "earned": 1.24,
+   "earned": 1.27,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -181,13 +181,13 @@
    "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31",
    "slug": "section-232-rate-on-canadian-aluminum-end-of-2027-above-40-to-50",
    "rate": 105,
-   "mid": 0.455,
-   "earned": 0.01,
+   "mid": 0.465,
+   "earned": 0.23,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.43,
-    "ask": 0.48,
+    "bid": 0.44,
+    "ask": 0.49,
     "n": 100
    }
   }
@@ -717,18 +717,18 @@
   "dfrac": 0.5,
   "dfracB": 0.3,
   "since": 1798190765.1896846,
-  "rewards": 224.54,
+  "rewards": 225.16,
   "realised": 16.6,
-  "unrealised": -72.9,
-  "total": 168.24,
+  "unrealised": -78.9,
+  "total": 162.86,
   "fills": 33,
   "rewardsByDay": {
    "2026-12-25": 111.44,
    "2026-12-26": 104.88,
-   "2026-12-27": 8.21
+   "2026-12-27": 8.84
   },
   "A_since": {
-   "rewards": 159.37,
+   "rewards": 159.65,
    "fills": 15
   }
  },
@@ -741,7 +741,7 @@
    "nmk": 2
   },
   "other": {
-   "earned": 93.91,
+   "earned": 94.2,
    "fills": 11,
    "markout": 3.05,
    "nmk": 9
@@ -762,17 +762,17 @@
    "earned": 0.95,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -43.3,
-   "net": -42.35,
+   "unrealised": -43.35,
+   "net": -42.4,
    "inBasket": true
   },
   {
    "q": "Will Jensen Huang say \"Alpamayo\" during his CES 2027 keynote?",
-   "earned": 2.33,
+   "earned": 2.37,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -33.5,
-   "net": -31.17,
+   "net": -31.13,
    "inBasket": true
   },
   {
@@ -785,21 +785,21 @@
    "inBasket": false
   },
   {
-   "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
-   "earned": 9.59,
-   "fills": 3,
-   "realised": -10.0,
-   "unrealised": -9.45,
-   "net": -9.86,
-   "inBasket": true
-  },
-  {
    "q": "Will Trump sign the chip export bill from December 29 to 31?",
    "earned": 1.77,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -9.5,
-   "net": -7.73,
+   "unrealised": -13.0,
+   "net": -11.23,
+   "inBasket": true
+  },
+  {
+   "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
+   "earned": 9.59,
+   "fills": 3,
+   "realised": -10.0,
+   "unrealised": -9.7,
+   "net": -10.11,
    "inBasket": true
   },
   {
@@ -816,8 +816,8 @@
    "earned": 1.08,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -4.5,
-   "net": -3.42,
+   "unrealised": -4.45,
+   "net": -3.37,
    "inBasket": true
   },
   {
@@ -825,8 +825,8 @@
    "earned": 1.34,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -4.0,
-   "net": -2.66,
+   "unrealised": -4.05,
+   "net": -2.71,
    "inBasket": true
   },
   {
@@ -1136,15 +1136,6 @@
    "inBasket": false
   },
   {
-   "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31",
-   "earned": 0.34,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.34,
-   "inBasket": true
-  },
-  {
    "q": "Will \"Raising The Cannons: Season 1\" be the top US Netflix show this week?",
    "earned": 0.35,
    "fills": 0,
@@ -1278,6 +1269,15 @@
    "unrealised": 0,
    "net": 0.55,
    "inBasket": false
+  },
+  {
+   "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31",
+   "earned": 0.55,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.55,
+   "inBasket": true
   },
   {
    "q": "Will China\u2019s CPI increase by between 0.5% and 0.6% over the 12 month period ending in Dece",
@@ -1523,6 +1523,15 @@
    "inBasket": false
   },
   {
+   "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
+   "earned": 10.84,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -3.0,
+   "net": 7.84,
+   "inBasket": true
+  },
+  {
    "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
    "earned": 11.86,
    "fills": 6,
@@ -1533,11 +1542,11 @@
   },
   {
    "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31",
-   "earned": 2.55,
+   "earned": 2.58,
    "fills": 1,
    "realised": 0.0,
    "unrealised": 7.5,
-   "net": 10.05,
+   "net": 10.08,
    "inBasket": true
   },
   {
@@ -1554,17 +1563,8 @@
    "earned": 21.61,
    "fills": 3,
    "realised": -1.0,
-   "unrealised": -9.5,
-   "net": 11.11,
-   "inBasket": true
-  },
-  {
-   "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
-   "earned": 10.84,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 0.5,
-   "net": 11.34,
+   "unrealised": -9.4,
+   "net": 11.21,
    "inBasket": true
   },
   {
@@ -1590,8 +1590,8 @@
    "earned": 9.84,
    "fills": 3,
    "realised": 5.0,
-   "unrealised": 5.5,
-   "net": 20.34,
+   "unrealised": 5.0,
+   "net": 19.84,
    "inBasket": true
   },
   {
