@@ -1,5 +1,5 @@
 {
- "generated": 1798408163.1467237,
+ "generated": 1798410085.5154097,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -8,11 +8,11 @@
   "afterHours": 2.5,
   "maxHours": 12
  },
- "settled": 31,
- "won": 27,
- "staked": 620.0,
- "pnl": -44.06,
- "open": 8,
+ "settled": 34,
+ "won": 30,
+ "staked": 680.0,
+ "pnl": -39.65,
+ "open": 5,
  "byTag": {
   "tennis": {
    "n": 9,
@@ -21,10 +21,10 @@
    "pnl": -74.36
   },
   "esports": {
-   "n": 12,
-   "won": 12,
-   "staked": 240.0,
-   "pnl": 16.06
+   "n": 14,
+   "won": 14,
+   "staked": 280.0,
+   "pnl": 19.84
   },
   "cfb": {
    "n": 2,
@@ -45,10 +45,10 @@
    "pnl": 8.37
   },
   "nfl": {
-   "n": 1,
-   "won": 1,
-   "staked": 20.0,
-   "pnl": 1.22
+   "n": 2,
+   "won": 2,
+   "staked": 40.0,
+   "pnl": 1.85
   }
  },
  "recent": [
@@ -665,7 +665,9 @@
    "hoursIn": 3.21,
    "askSize": 234.0,
    "other": 0.15,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798408380.2706082,
+   "pnl": 2.122
   },
   {
    "ts": 1798399834.9361684,
@@ -701,7 +703,9 @@
    "hoursIn": 5.01,
    "askSize": 317.51,
    "other": 0.11,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798409126.6616917,
+   "pnl": 1.659
   },
   {
    "ts": 1798399954.936278,
@@ -775,8 +779,10 @@
    "hoursIn": 2.54,
    "askSize": 814.01,
    "other": 0.033,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798409126.6617033,
+   "pnl": 0.629
   }
  ],
- "watching": 1035
+ "watching": 1030
 }
