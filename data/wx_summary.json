@@ -1,5 +1,5 @@
 {
- "generated": 1798354550.4484303,
+ "generated": 1798356743.387843,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 13,
  "staked": 280.0,
  "pnl": 11.29,
- "open": 16,
+ "open": 18,
  "byRule": {
   "late": {
    "n": 14,
@@ -530,7 +530,39 @@
    "fee": 0.034,
    "askSize": 29.93,
    "status": "open"
+  },
+  {
+   "ts": 1798354877.1272476,
+   "cid": "0x023ab29d584aab3d20ce6cb73f1bf1f5f8000b00000000000000000000000400",
+   "slug": "highest-temperature-in-singapore-on-december-27-2026",
+   "icao": "WSSS",
+   "bucket": "28\u00b0C",
+   "rule": "late",
+   "maxSoFar": 27,
+   "localHour": 15.02,
+   "price": 0.947,
+   "shares": 21.119,
+   "stake": 20.0,
+   "fee": 0.0106,
+   "askSize": 21.71,
+   "status": "open"
+  },
+  {
+   "ts": 1798355442.220722,
+   "cid": "0x02069b44312f38fd5c5bf5ff8a8b628936000b00000000000000000000000400",
+   "slug": "highest-temperature-in-seoul-on-december-27-2026",
+   "icao": "RKSI",
+   "bucket": "2\u00b0C",
+   "rule": "late",
+   "maxSoFar": -3,
+   "localHour": 16.17,
+   "price": 0.72,
+   "shares": 27.778,
+   "stake": 20.0,
+   "fee": 0.056,
+   "askSize": 36.83,
+   "status": "open"
   }
  ],
- "events": 139
+ "events": 145
 }
