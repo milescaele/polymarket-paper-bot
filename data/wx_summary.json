@@ -1,5 +1,5 @@
 {
- "generated": 1798329068.8474753,
+ "generated": 1798331067.429291,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -9,17 +9,17 @@
   "lateHi": 0.95,
   "deadHi": 0.985
  },
- "settled": 3,
- "won": 2,
- "staked": 60.0,
- "pnl": -15.6,
- "open": 15,
+ "settled": 10,
+ "won": 9,
+ "staked": 200.0,
+ "pnl": 2.73,
+ "open": 8,
  "byRule": {
   "late": {
-   "n": 3,
-   "won": 2,
-   "staked": 60.0,
-   "pnl": -15.6
+   "n": 10,
+   "won": 9,
+   "staked": 200.0,
+   "pnl": 2.73
   }
  },
  "recent": [
@@ -91,7 +91,9 @@
    "stake": 20.0,
    "fee": 0.02,
    "askSize": 40.31,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798329602.0537684,
+   "pnl": 2.202
   },
   {
    "ts": 1798290147.9213476,
@@ -107,7 +109,9 @@
    "stake": 20.0,
    "fee": 0.014,
    "askSize": 44.73,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798329602.0537817,
+   "pnl": 1.491
   },
   {
    "ts": 1798290711.619838,
@@ -123,7 +127,9 @@
    "stake": 20.0,
    "fee": 0.03,
    "askSize": 42.44,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798329602.0537856,
+   "pnl": 3.499
   },
   {
    "ts": 1798290753.818797,
@@ -139,7 +145,9 @@
    "stake": 20.0,
    "fee": 0.012,
    "askSize": 25.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798329602.0537882,
+   "pnl": 1.265
   },
   {
    "ts": 1798290757.9287891,
@@ -155,7 +163,9 @@
    "stake": 20.0,
    "fee": 0.016,
    "askSize": 21.74,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798329602.0537908,
+   "pnl": 1.723
   },
   {
    "ts": 1798291331.3859425,
@@ -171,7 +181,9 @@
    "stake": 20.0,
    "fee": 0.0144,
    "askSize": 30.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798329602.053793,
+   "pnl": 1.5376
   },
   {
    "ts": 1798291333.4218528,
@@ -187,7 +199,9 @@
    "stake": 20.0,
    "fee": 0.05,
    "askSize": 40.72,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798329602.0537956,
+   "pnl": 6.617
   },
   {
    "ts": 1798306230.0286818,
@@ -318,5 +332,5 @@
    "status": "open"
   }
  ],
- "events": 120
+ "events": 114
 }
