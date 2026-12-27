@@ -1,5 +1,5 @@
 {
- "generated": 1798406801.529728,
+ "generated": 1798409204.4106555,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 32,
  "staked": 680.0,
  "pnl": 38.9,
- "open": 16,
+ "open": 17,
  "byRule": {
   "late": {
    "n": 34,
@@ -23,24 +23,6 @@
   }
  },
  "recent": [
-  {
-   "ts": 1798306230.0286818,
-   "cid": "0x0231f8a850dcddaa8af607a1e9128b2d9d000b00000000000000000000000800",
-   "slug": "highest-temperature-in-sao-paulo-on-december-26-2026",
-   "icao": "SBGR",
-   "bucket": "37\u00b0C",
-   "rule": "late",
-   "maxSoFar": 36,
-   "localHour": 14.5,
-   "price": 0.9,
-   "shares": 22.222,
-   "stake": 20.0,
-   "fee": 0.02,
-   "askSize": 30.0,
-   "status": "won",
-   "settledAt": 1798344000.9075627,
-   "pnl": 2.202
-  },
   {
    "ts": 1798309230.4896054,
    "cid": "0x022f8f53e42e93edcf79e16c5d33a9cfa9000b00000000000000000000000900",
@@ -710,7 +692,23 @@
    "fee": 0.03,
    "askSize": 33.32,
    "status": "open"
+  },
+  {
+   "ts": 1798409008.3096015,
+   "cid": "0x025ba9244217b967ec3a69e091ba1e6719000b00000000000000000000000500",
+   "slug": "highest-temperature-in-los-angeles-on-december-27-2026",
+   "icao": "KLAX",
+   "bucket": "72\u00b0F to 73\u00b0F",
+   "rule": "late",
+   "maxSoFar": 71,
+   "localHour": 14.05,
+   "price": 0.92,
+   "shares": 21.739,
+   "stake": 20.0,
+   "fee": 0.016,
+   "askSize": 47.69,
+   "status": "open"
   }
  ],
- "events": 127
+ "events": 123
 }
