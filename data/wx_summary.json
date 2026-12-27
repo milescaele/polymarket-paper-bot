@@ -1,5 +1,5 @@
 {
- "generated": 1798347933.4261394,
+ "generated": 1798350354.5216928,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 11,
  "staked": 240.0,
  "pnl": 6.25,
- "open": 8,
+ "open": 11,
  "byRule": {
   "late": {
    "n": 12,
@@ -366,7 +366,55 @@
    "fee": 0.03,
    "askSize": 60.0,
    "status": "open"
+  },
+  {
+   "ts": 1798348926.9886675,
+   "cid": "0x021a8d012a0dea2126c819f9c140c35ea5000b00000000000000000000000900",
+   "slug": "highest-temperature-in-tokyo-on-december-27-2026",
+   "icao": "RJTT",
+   "bucket": "10\u00b0C",
+   "rule": "late",
+   "maxSoFar": 9,
+   "localHour": 14.37,
+   "price": 0.883,
+   "shares": 22.65,
+   "stake": 20.0,
+   "fee": 0.0234,
+   "askSize": 56.16,
+   "status": "open"
+  },
+  {
+   "ts": 1798350096.022313,
+   "cid": "0x02069b44312f38fd5c5bf5ff8a8b628936000b00000000000000000000000200",
+   "slug": "highest-temperature-in-seoul-on-december-27-2026",
+   "icao": "RKSI",
+   "bucket": "0\u00b0C",
+   "rule": "late",
+   "maxSoFar": -3,
+   "localHour": 14.68,
+   "price": 0.941,
+   "shares": 21.254,
+   "stake": 20.0,
+   "fee": 0.0118,
+   "askSize": 27.13,
+   "status": "open"
+  },
+  {
+   "ts": 1798350096.3363607,
+   "cid": "0x02069b44312f38fd5c5bf5ff8a8b628936000b00000000000000000000000500",
+   "slug": "highest-temperature-in-seoul-on-december-27-2026",
+   "icao": "RKSI",
+   "bucket": "3\u00b0C",
+   "rule": "late",
+   "maxSoFar": -3,
+   "localHour": 14.68,
+   "price": 0.73,
+   "shares": 27.397,
+   "stake": 20.0,
+   "fee": 0.054,
+   "askSize": 60.0,
+   "status": "open"
   }
  ],
- "events": 111
+ "events": 141
 }
