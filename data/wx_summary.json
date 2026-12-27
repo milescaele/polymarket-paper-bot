@@ -1,5 +1,5 @@
 {
- "generated": 1798385028.169809,
+ "generated": 1798386053.940552,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -9,17 +9,17 @@
   "lateHi": 0.95,
   "deadHi": 0.985
  },
- "settled": 19,
- "won": 18,
- "staked": 380.0,
- "pnl": 28.45,
- "open": 23,
+ "settled": 26,
+ "won": 24,
+ "staked": 520.0,
+ "pnl": 26.11,
+ "open": 16,
  "byRule": {
   "late": {
-   "n": 19,
-   "won": 18,
-   "staked": 380.0,
-   "pnl": 28.44
+   "n": 26,
+   "won": 24,
+   "staked": 520.0,
+   "pnl": 26.09
   }
  },
  "recent": [
@@ -343,7 +343,9 @@
    "stake": 20.0,
    "fee": 0.03,
    "askSize": 60.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798386053.939467,
+   "pnl": 3.499
   },
   {
    "ts": 1798348926.9886675,
@@ -359,7 +361,9 @@
    "stake": 20.0,
    "fee": 0.0234,
    "askSize": 56.16,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798386053.9394803,
+   "pnl": 2.6266
   },
   {
    "ts": 1798350096.022313,
@@ -375,7 +379,9 @@
    "stake": 20.0,
    "fee": 0.0118,
    "askSize": 27.13,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798386053.9394832,
+   "pnl": 1.2422
   },
   {
    "ts": 1798350096.3363607,
@@ -391,7 +397,9 @@
    "stake": 20.0,
    "fee": 0.054,
    "askSize": 60.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798386053.9394855,
+   "pnl": 7.343
   },
   {
    "ts": 1798350676.996904,
@@ -407,7 +415,9 @@
    "stake": 20.0,
    "fee": 0.01,
    "askSize": 122.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798386053.9394875,
+   "pnl": 1.043
   },
   {
    "ts": 1798351295.3260508,
@@ -439,7 +449,9 @@
    "stake": 20.0,
    "fee": 0.018,
    "askSize": 26.79,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798386053.9394896,
+   "pnl": 1.96
   },
   {
    "ts": 1798351323.6458037,
@@ -535,7 +547,9 @@
    "stake": 20.0,
    "fee": 0.056,
    "askSize": 36.83,
-   "status": "open"
+   "status": "lost",
+   "settledAt": 1798386053.939493,
+   "pnl": -20.056
   },
   {
    "ts": 1798360239.2472546,
