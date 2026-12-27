@@ -1,5 +1,5 @@
 {
- "generated": 1798348810.9038992,
+ "generated": 1798350727.8941221,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -12,7 +12,7 @@
  "won": 18,
  "staked": 380.0,
  "pnl": 3.81,
- "open": 3,
+ "open": 4,
  "byTag": {
   "tennis": {
    "n": 5,
@@ -457,7 +457,24 @@
    "status": "won",
    "settledAt": 1798344695.7258081,
    "pnl": 1.704
+  },
+  {
+   "ts": 1798349628.8566089,
+   "cid": "0x01f169cf81b52419c421da804d1316b4d7000000000000000000000000000000",
+   "tag": "nhl",
+   "q": "Vancouver Canucks vs. Calgary Flames",
+   "slug": "nhl-van-cal-2026-12-26",
+   "side": "Calgary Flames",
+   "idx": 1,
+   "price": 0.93,
+   "shares": 21.505,
+   "stake": 20.0,
+   "fee": 0.07,
+   "hoursIn": 2.56,
+   "askSize": 442.0,
+   "other": 0.08,
+   "status": "open"
   }
  ],
- "watching": 1050
+ "watching": 1064
 }
