@@ -1,20 +1,20 @@
 {
- "generated": 1798341071.8796525,
+ "generated": 1798341104.7947474,
  "started": 1798025239.7721448,
- "days": 3.655,
- "rewards": 328.9,
+ "days": 3.656,
+ "rewards": 328.95,
  "realised": -4.9,
- "unrealised": -147.3,
- "total": 176.7,
+ "unrealised": -147.1,
+ "total": 176.95,
  "capital": 1500.0,
- "perDay": 48.34,
+ "perDay": 48.4,
  "fills": 52,
  "rewardsByDay": {
   "2026-12-23": 95.43,
   "2026-12-24": 75.17,
   "2026-12-25": 82.96,
   "2026-12-26": 72.97,
-  "2026-12-27": 2.36
+  "2026-12-27": 2.41
  },
  "markets": [
   {
@@ -69,7 +69,7 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top US Netflix movie this week?",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-us-netflix-movie-this-week-20261229",
    "rate": 96,
-   "mid": 0.028,
+   "mid": 0.026,
    "earned": 9.59,
    "yesPos": 100,
    "noPos": 0,
@@ -90,7 +90,7 @@
    "slug": "will-canadas-gdp-growth-rate-mom-in-november-2026-be-between-0pt0-and-0pt1",
    "rate": 51,
    "mid": 0.285,
-   "earned": 9.25,
+   "earned": 9.27,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -127,7 +127,7 @@
    "q": "Will \"Emily in Paris: Season 6\" be the top US Netflix show this week?",
    "slug": "will-emily-in-paris-season-6-be-the-top-us-netflix-show-this-week-20261229",
    "rate": 64,
-   "mid": 0.021,
+   "mid": 0.024,
    "earned": 0.95,
    "yesPos": 100,
    "noPos": 0,
@@ -147,7 +147,7 @@
    "q": "Will Blue Ivy Carter appear at the 2027 Big Game halftime show?",
    "slug": "will-blue-ivy-carter-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
-   "mid": 0.335,
+   "mid": 0.305,
    "earned": 1.28,
    "yesPos": 0,
    "noPos": 0,
@@ -178,16 +178,16 @@
    "quotes": null
   },
   {
-   "q": "Will Russia and Ukraine hold any diplomatic meeting by December 31, 2026?",
-   "slug": "will-russia-and-ukraine-hold-any-diplomatic-meeting-by-december-31-2026-20261215",
-   "rate": 25,
-   "mid": 0.585,
-   "earned": 0.17,
+   "q": "Will the Houthis successfully target shipping by December 31, 2026?",
+   "slug": "will-the-houthis-successfully-target-shipping-by-december-31-2026",
+   "rate": 100,
+   "mid": 0.745,
+   "earned": 0.04,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.55,
-    "ask": 0.62,
+    "bid": 0.71,
+    "ask": 0.78,
     "n": 100
    }
   }
@@ -717,18 +717,18 @@
   "dfrac": 0.5,
   "dfracB": 0.3,
   "since": 1798190765.1896846,
-  "rewards": 222.12,
+  "rewards": 222.21,
   "realised": 16.6,
-  "unrealised": -67.9,
-  "total": 170.82,
+  "unrealised": -70.6,
+  "total": 168.21,
   "fills": 32,
   "rewardsByDay": {
    "2026-12-25": 111.44,
    "2026-12-26": 104.88,
-   "2026-12-27": 5.8
+   "2026-12-27": 5.89
   },
   "A_since": {
-   "rewards": 158.29,
+   "rewards": 158.35,
    "fills": 15
   }
  },
@@ -741,7 +741,7 @@
    "nmk": 2
   },
   "other": {
-   "earned": 92.84,
+   "earned": 92.89,
    "fills": 11,
    "markout": 3.05,
    "nmk": 9
@@ -762,8 +762,8 @@
    "earned": 0.95,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -43.8,
-   "net": -42.85,
+   "unrealised": -43.5,
+   "net": -42.55,
    "inBasket": true
   },
   {
@@ -789,8 +789,8 @@
    "earned": 9.59,
    "fills": 3,
    "realised": -10.0,
-   "unrealised": -9.25,
-   "net": -9.66,
+   "unrealised": -9.35,
+   "net": -9.76,
    "inBasket": true
   },
   {
@@ -1005,9 +1005,9 @@
    "earned": 0.17,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.17,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will ISM Services PMI be between 53.0 and 53.9 in December?",
@@ -1506,12 +1506,12 @@
   },
   {
    "q": "Will the Houthis successfully target shipping by December 31, 2026?",
-   "earned": 4.4,
+   "earned": 4.44,
    "fills": 2,
    "realised": 2.0,
-   "unrealised": 0,
-   "net": 6.4,
-   "inBasket": false
+   "unrealised": 0.0,
+   "net": 6.44,
+   "inBasket": true
   },
   {
    "q": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
@@ -1587,11 +1587,11 @@
   },
   {
    "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
-   "earned": 9.25,
+   "earned": 9.27,
    "fills": 3,
    "realised": 5.0,
    "unrealised": 4.5,
-   "net": 18.75,
+   "net": 18.77,
    "inBasket": true
   },
   {
