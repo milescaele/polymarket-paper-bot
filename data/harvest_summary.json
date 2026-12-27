@@ -1,5 +1,5 @@
 {
- "generated": 1798373062.5461028,
+ "generated": 1798374987.2111473,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -12,7 +12,7 @@
  "won": 20,
  "staked": 440.0,
  "pnl": -14.03,
- "open": 4,
+ "open": 6,
  "byTag": {
   "tennis": {
    "n": 7,
@@ -531,7 +531,41 @@
    "status": "lost",
    "settledAt": 1798371143.3426461,
    "pnl": -20.06
+  },
+  {
+   "ts": 1798373171.2780511,
+   "cid": "0x01562ab23d39b52e13863c30547c5dc69a000000000000000000000000000000",
+   "tag": "esports",
+   "q": "Dota 2: Xtreme Gaming vs Team Tidebound (BO5) - ESL Challenger China Playoffs",
+   "slug": "dota2-xtreme-tt2-2026-12-27",
+   "side": "Xtreme Gaming",
+   "idx": 0,
+   "price": 0.97,
+   "shares": 20.619,
+   "stake": 20.0,
+   "fee": 0.03,
+   "hoursIn": 3.1,
+   "askSize": 40.0,
+   "other": 0.031,
+   "status": "open"
+  },
+  {
+   "ts": 1798374491.2792227,
+   "cid": "0x012364caff9d751a02499592c3c13de822000000000000000000000000000000",
+   "tag": "esports",
+   "q": "Counter-Strike: Team Shadowkek vs Team chopper (BO3) - BetBoom Streamers Battle Playoffs",
+   "slug": "cs2-shad-cho2-2026-12-27",
+   "side": "Team Shadowkek",
+   "idx": 0,
+   "price": 0.91,
+   "shares": 21.978,
+   "stake": 20.0,
+   "fee": 0.09,
+   "hoursIn": 2.97,
+   "askSize": 38.0,
+   "other": 0.1,
+   "status": "open"
   }
  ],
- "watching": 1058
+ "watching": 1064
 }
