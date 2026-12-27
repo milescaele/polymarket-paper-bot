@@ -1,5 +1,5 @@
 {
- "generated": 1798350354.5216928,
+ "generated": 1798352568.7029822,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -9,17 +9,17 @@
   "lateHi": 0.95,
   "deadHi": 0.985
  },
- "settled": 12,
- "won": 11,
- "staked": 240.0,
- "pnl": 6.25,
- "open": 11,
+ "settled": 14,
+ "won": 13,
+ "staked": 280.0,
+ "pnl": 11.29,
+ "open": 16,
  "byRule": {
   "late": {
-   "n": 12,
-   "won": 11,
-   "staked": 240.0,
-   "pnl": 6.24
+   "n": 14,
+   "won": 13,
+   "staked": 280.0,
+   "pnl": 11.28
   }
  },
  "recent": [
@@ -253,7 +253,9 @@
    "stake": 20.0,
    "fee": 0.012,
    "askSize": 75.31,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798352426.227919,
+   "pnl": 1.265
   },
   {
    "ts": 1798313428.6161113,
@@ -269,7 +271,9 @@
    "stake": 20.0,
    "fee": 0.032,
    "askSize": 26.63,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798352426.2279322,
+   "pnl": 3.778
   },
   {
    "ts": 1798315215.3820782,
@@ -414,7 +418,119 @@
    "fee": 0.054,
    "askSize": 60.0,
    "status": "open"
+  },
+  {
+   "ts": 1798350676.996904,
+   "cid": "0x02069b44312f38fd5c5bf5ff8a8b628936000b00000000000000000000000600",
+   "slug": "highest-temperature-in-seoul-on-december-27-2026",
+   "icao": "RKSI",
+   "bucket": "4\u00b0C",
+   "rule": "late",
+   "maxSoFar": -3,
+   "localHour": 14.85,
+   "price": 0.95,
+   "shares": 21.053,
+   "stake": 20.0,
+   "fee": 0.01,
+   "askSize": 122.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798351295.3260508,
+   "cid": "0x0220584a16a952cc5617bbed59599c1aee000b00000000000000000000000700",
+   "slug": "highest-temperature-in-beijing-on-december-27-2026",
+   "icao": "ZBAA",
+   "bucket": "5\u00b0C",
+   "rule": "late",
+   "maxSoFar": 3,
+   "localHour": 14.02,
+   "price": 0.95,
+   "shares": 21.053,
+   "stake": 20.0,
+   "fee": 0.01,
+   "askSize": 90.52,
+   "status": "open"
+  },
+  {
+   "ts": 1798351317.9356573,
+   "cid": "0x026444f606929e2b7925682ba46e10fdf0000b00000000000000000000000600",
+   "slug": "highest-temperature-in-busan-on-december-27-2026",
+   "icao": "RKPK",
+   "bucket": "3\u00b0C",
+   "rule": "late",
+   "maxSoFar": 2,
+   "localHour": 15.02,
+   "price": 0.91,
+   "shares": 21.978,
+   "stake": 20.0,
+   "fee": 0.018,
+   "askSize": 26.79,
+   "status": "open"
+  },
+  {
+   "ts": 1798351323.6458037,
+   "cid": "0x02eb7e3d2d5aaf21193589b7fbdcd4822f000b00000000000000000000000700",
+   "slug": "highest-temperature-in-guangzhou-on-december-27-2026",
+   "icao": "ZGGG",
+   "bucket": "16\u00b0C",
+   "rule": "late",
+   "maxSoFar": 14,
+   "localHour": 14.03,
+   "price": 0.93,
+   "shares": 21.505,
+   "stake": 20.0,
+   "fee": 0.014,
+   "askSize": 76.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798351912.8798728,
+   "cid": "0x02c78a6a264d943dccb66cfa74b0fcd70f000b00000000000000000000000600",
+   "slug": "highest-temperature-in-shenzhen-on-december-27-2026",
+   "icao": "ZGSZ",
+   "bucket": "16\u00b0C",
+   "rule": "late",
+   "maxSoFar": 14,
+   "localHour": 14.18,
+   "price": 0.94,
+   "shares": 21.277,
+   "stake": 20.0,
+   "fee": 0.012,
+   "askSize": 35.84,
+   "status": "open"
+  },
+  {
+   "ts": 1798351978.1852617,
+   "cid": "0x027b2ffdc46dd95926dffa1f5d40741c66000b00000000000000000000000500",
+   "slug": "highest-temperature-in-manila-on-december-27-2026",
+   "icao": "RPLL",
+   "bucket": "30\u00b0C",
+   "rule": "late",
+   "maxSoFar": 29,
+   "localHour": 14.2,
+   "price": 0.94,
+   "shares": 21.277,
+   "stake": 20.0,
+   "fee": 0.012,
+   "askSize": 103.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798352527.604214,
+   "cid": "0x02cce8ebd7cef185d7f408a1a812b0f996000b00000000000000000000000500",
+   "slug": "highest-temperature-in-kuala-lumpur-on-december-27-2026",
+   "icao": "WMKK",
+   "bucket": "30\u00b0C",
+   "rule": "late",
+   "maxSoFar": 29,
+   "localHour": 14.37,
+   "price": 0.83,
+   "shares": 24.096,
+   "stake": 20.0,
+   "fee": 0.034,
+   "askSize": 29.93,
+   "status": "open"
   }
  ],
- "events": 141
+ "events": 139
 }
