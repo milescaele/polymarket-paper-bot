@@ -1,5 +1,5 @@
 {
- "generated": 1798360330.3534048,
+ "generated": 1798362250.79437,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -12,7 +12,7 @@
  "won": 20,
  "staked": 420.0,
  "pnl": 6.03,
- "open": 3,
+ "open": 4,
  "byTag": {
   "tennis": {
    "n": 6,
@@ -495,7 +495,24 @@
    "status": "won",
    "settledAt": 1798359371.6315205,
    "pnl": 0.793
+  },
+  {
+   "ts": 1798360789.2886333,
+   "cid": "0x0159d365f52aec8923fd07924e78224632000000000000000000000000000000",
+   "tag": "tennis",
+   "q": "M25 Bali: Ethan David Zapp vs Yu Tanaka",
+   "slug": "itf-zapp1-tanaka1-2026-12-27",
+   "side": "Yu Tanaka",
+   "idx": 1,
+   "price": 0.96,
+   "shares": 20.833,
+   "stake": 20.0,
+   "fee": 0.04,
+   "hoursIn": 2.53,
+   "askSize": 30.0,
+   "other": 0.5,
+   "status": "open"
   }
  ],
- "watching": 1050
+ "watching": 1080
 }
