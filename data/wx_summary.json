@@ -1,5 +1,5 @@
 {
- "generated": 1798391226.0622606,
+ "generated": 1798393632.8900244,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 30,
  "staked": 640.0,
  "pnl": 36.34,
- "open": 10,
+ "open": 11,
  "byRule": {
   "late": {
    "n": 32,
@@ -23,24 +23,6 @@
   }
  },
  "recent": [
-  {
-   "ts": 1798287725.4027083,
-   "cid": "0x02af395846bf36a238e0fffd0d94d8721c000b00000000000000000000000800",
-   "slug": "highest-temperature-in-ankara-on-december-26-2026",
-   "icao": "LTAC",
-   "bucket": "11\u00b0C",
-   "rule": "late",
-   "maxSoFar": 10,
-   "localHour": 15.37,
-   "price": 0.89,
-   "shares": 22.472,
-   "stake": 20.0,
-   "fee": 0.022,
-   "askSize": 121.0,
-   "status": "won",
-   "settledAt": 1798323574.0482793,
-   "pnl": 2.45
-  },
   {
    "ts": 1798290145.5590575,
    "cid": "0x02fde72dccdbbb8c7e2d78d1f7cba16f74000b00000000000000000000000500",
@@ -721,6 +703,22 @@
    "stake": 20.0,
    "fee": 0.03,
    "askSize": 28.79,
+   "status": "open"
+  },
+  {
+   "ts": 1798393399.4170635,
+   "cid": "0x02bfab4b858d009e3b109a20074a44321c000b00000000000000000000000700",
+   "slug": "highest-temperature-in-buenos-aires-on-december-27-2026",
+   "icao": "SAEZ",
+   "bucket": "29\u00b0C",
+   "rule": "late",
+   "maxSoFar": 27,
+   "localHour": 14.72,
+   "price": 0.88,
+   "shares": 22.727,
+   "stake": 20.0,
+   "fee": 0.024,
+   "askSize": 25.0,
    "status": "open"
   }
  ],
