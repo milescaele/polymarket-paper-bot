@@ -1,5 +1,5 @@
 {
- "generated": 1798337989.0045195,
+ "generated": 1798339895.3513582,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -12,7 +12,7 @@
  "won": 12,
  "staked": 240.0,
  "pnl": 14.28,
- "open": 5,
+ "open": 8,
  "byTag": {
   "tennis": {
    "n": 3,
@@ -352,7 +352,58 @@
    "status": "won",
    "settledAt": 1798336767.5694106,
    "pnl": 1.003
+  },
+  {
+   "ts": 1798338687.3415031,
+   "cid": "0x01a7ee7c0cfd43fa50ef905b5f4a4adbff000000000000000000000000000000",
+   "tag": "nhl",
+   "q": "Detroit Red Wings vs. Nashville Predators",
+   "slug": "nhl-det-nsh-2026-12-26",
+   "side": "Nashville Predators",
+   "idx": 1,
+   "price": 0.9,
+   "shares": 22.222,
+   "stake": 20.0,
+   "fee": 0.1,
+   "hoursIn": 2.52,
+   "askSize": 5739.35,
+   "other": 0.11,
+   "status": "open"
+  },
+  {
+   "ts": 1798339527.3422837,
+   "cid": "0x0181c49ea3f0c6f790f3dcc14a9ac6c9dd000000000000000000000000000000",
+   "tag": "nhl",
+   "q": "Toronto Maple Leafs vs. Montreal Canadiens",
+   "slug": "nhl-tor-mon-2026-12-26",
+   "side": "Montreal Canadiens",
+   "idx": 1,
+   "price": 0.91,
+   "shares": 21.978,
+   "stake": 20.0,
+   "fee": 0.09,
+   "hoursIn": 2.76,
+   "askSize": 8962.028034,
+   "other": 0.1,
+   "status": "open"
+  },
+  {
+   "ts": 1798339647.5713174,
+   "cid": "0x01e275adab2a094c3f7729c7e400613ff3000000000000000000000000000000",
+   "tag": "nhl",
+   "q": "Winnipeg Jets vs. Minnesota Wild",
+   "slug": "nhl-wpg-min-2026-12-26",
+   "side": "Winnipeg Jets",
+   "idx": 0,
+   "price": 0.94,
+   "shares": 21.277,
+   "stake": 20.0,
+   "fee": 0.06,
+   "hoursIn": 2.79,
+   "askSize": 1000.0,
+   "other": 0.08,
+   "status": "open"
   }
  ],
- "watching": 1053
+ "watching": 1051
 }
