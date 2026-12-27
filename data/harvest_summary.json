@@ -1,5 +1,5 @@
 {
- "generated": 1798354571.88609,
+ "generated": 1798356491.6416347,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -12,7 +12,7 @@
  "won": 19,
  "staked": 400.0,
  "pnl": 5.24,
- "open": 3,
+ "open": 4,
  "byTag": {
   "tennis": {
    "n": 5,
@@ -476,7 +476,24 @@
    "status": "won",
    "settledAt": 1798351429.0843554,
    "pnl": 1.435
+  },
+  {
+   "ts": 1798355988.8626783,
+   "cid": "0x01b09f68e10d49891063472f9790846817000000000000000000000000000000",
+   "tag": "tennis",
+   "q": "W35 Pune: Victoria Milovanova vs Sahaja Yamalapalli",
+   "slug": "itf-milova2-yamala1-2026-12-27",
+   "side": "Sahaja Yamalapalli",
+   "idx": 1,
+   "price": 0.96,
+   "shares": 20.833,
+   "stake": 20.0,
+   "fee": 0.04,
+   "hoursIn": 2.62,
+   "askSize": 1679.69,
+   "other": 0.05,
+   "status": "open"
   }
  ],
- "watching": 1056
+ "watching": 1053
 }
