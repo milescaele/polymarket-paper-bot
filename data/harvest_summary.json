@@ -1,5 +1,5 @@
 {
- "generated": 1798380739.1636095,
+ "generated": 1798382659.8138902,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -12,7 +12,7 @@
  "won": 21,
  "staked": 460.0,
  "pnl": -12.14,
- "open": 6,
+ "open": 7,
  "byTag": {
   "tennis": {
    "n": 7,
@@ -584,7 +584,24 @@
    "askSize": 7416.49,
    "other": 0.07,
    "status": "open"
+  },
+  {
+   "ts": 1798381811.2877555,
+   "cid": "0x01a8a4c073dc116af855bff454ee14e621000000000000000000000000000000",
+   "tag": "esports",
+   "q": "Valorant: FUT Esports vs Eternal Fire (BO5) - TESFED Turkish Cup Playoffs",
+   "slug": "val-fut1-ef-2026-12-27",
+   "side": "FUT Esports",
+   "idx": 0,
+   "price": 0.92,
+   "shares": 21.739,
+   "stake": 20.0,
+   "fee": 0.08,
+   "hoursIn": 2.5,
+   "askSize": 91.196988,
+   "other": 0.09,
+   "status": "open"
   }
  ],
- "watching": 1051
+ "watching": 1048
 }
