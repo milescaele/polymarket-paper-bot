@@ -1,5 +1,5 @@
 {
- "generated": 1798358579.714849,
+ "generated": 1798360949.0108624,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 17,
  "staked": 360.0,
  "pnl": 23.24,
- "open": 14,
+ "open": 15,
  "byRule": {
   "late": {
    "n": 18,
@@ -569,6 +569,22 @@
    "stake": 20.0,
    "fee": 0.056,
    "askSize": 36.83,
+   "status": "open"
+  },
+  {
+   "ts": 1798360239.2472546,
+   "cid": "0x0242a151693fc61d846a959f51964bf351000b00000000000000000000000600",
+   "slug": "highest-temperature-in-lucknow-on-december-27-2026",
+   "icao": "VILK",
+   "bucket": "25\u00b0C",
+   "rule": "late",
+   "maxSoFar": 24,
+   "localHour": 14.0,
+   "price": 0.93,
+   "shares": 21.505,
+   "stake": 20.0,
+   "fee": 0.014,
+   "askSize": 25.13,
    "status": "open"
   }
  ],
