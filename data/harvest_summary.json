@@ -1,5 +1,5 @@
 {
- "generated": 1798334135.255475,
+ "generated": 1798336057.8115003,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -12,7 +12,7 @@
  "won": 11,
  "staked": 220.0,
  "pnl": 13.28,
- "open": 5,
+ "open": 6,
  "byTag": {
   "tennis": {
    "n": 3,
@@ -327,6 +327,23 @@
    "status": "won",
    "settledAt": 1798333175.1548765,
    "pnl": 1.435
+  },
+  {
+   "ts": 1798335107.6660507,
+   "cid": "0x01d4676b8ce3b46aab0b8d76371d98056c000000000000000000000000000000",
+   "tag": "nba",
+   "q": "Pelicans vs. Nets",
+   "slug": "nba-nop-bkn-2026-12-26",
+   "side": "Nets",
+   "idx": 1,
+   "price": 0.95,
+   "shares": 21.053,
+   "stake": 20.0,
+   "fee": 0.05,
+   "hoursIn": 2.53,
+   "askSize": 2925.73792,
+   "other": 0.06,
+   "status": "open"
   }
  ],
  "watching": 1056
