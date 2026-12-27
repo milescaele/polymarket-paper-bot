@@ -21,7 +21,7 @@ try:
     from timezonefinder import TimezoneFinder; TF = TimezoneFinder()
 except Exception: TF = None
 def bucket(t):
-    t = (t or '').replace('–', '-'); u = 'F' if '°F' in t else 'C'; n = [int(x) for x in re.findall(r'-?\d+', t)]
+    t = (t or '').replace('–', '-'); u = 'F' if '°F' in t else 'C'; n = [int(x) for x in re.findall(r'(?<!\d)-?\d+', t)]  # '40-41°F' is 40..41, not 40 and -41
     if not n: return None
     if 'below' in t or 'lower' in t: return u, -999, n[0]
     if 'higher' in t or 'above' in t: return u, n[0], 999
