@@ -1,5 +1,5 @@
 {
- "generated": 1798413925.7859893,
+ "generated": 1798415844.610329,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -12,7 +12,7 @@
  "won": 30,
  "staked": 680.0,
  "pnl": -39.65,
- "open": 5,
+ "open": 6,
  "byTag": {
   "tennis": {
    "n": 9,
@@ -782,6 +782,23 @@
    "status": "won",
    "settledAt": 1798409126.6617033,
    "pnl": 0.629
+  },
+  {
+   "ts": 1798414620.1091628,
+   "cid": "0x015d6fefa2235c13a58b6881921d4dba8b000000000000000000000000000000",
+   "tag": "nfl",
+   "q": "Titans vs. Raiders",
+   "slug": "nfl-ten-lv-2026-12-27",
+   "side": "Raiders",
+   "idx": 1,
+   "price": 0.961,
+   "shares": 20.812,
+   "stake": 20.0,
+   "fee": 0.039,
+   "hoursIn": 2.53,
+   "askSize": 1181.22,
+   "other": 0.04,
+   "status": "open"
   }
  ],
  "watching": 1024
