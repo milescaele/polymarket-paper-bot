@@ -1,5 +1,5 @@
 {
- "generated": 1798395413.862131,
+ "generated": 1798397321.1273582,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -12,7 +12,7 @@
  "won": 24,
  "staked": 520.0,
  "pnl": -8.89,
- "open": 4,
+ "open": 6,
  "byTag": {
   "tennis": {
    "n": 7,
@@ -607,7 +607,41 @@
    "status": "won",
    "settledAt": 1798388691.709751,
    "pnl": 1.659
+  },
+  {
+   "ts": 1798395754.9322708,
+   "cid": "0x0166f39ec26e88d2583562cee79a401964000000000000000000000000000000",
+   "tag": "tennis",
+   "q": "M25 Marrakech: Preston Brown vs mehdi tahiri alaoui",
+   "slug": "itf-brown3-alaoui2-2026-12-27",
+   "side": "Preston Brown",
+   "idx": 0,
+   "price": 0.95,
+   "shares": 21.053,
+   "stake": 20.0,
+   "fee": 0.05,
+   "hoursIn": 3.38,
+   "askSize": 30.0,
+   "other": null,
+   "status": "open"
+  },
+  {
+   "ts": 1798397320.8952718,
+   "cid": "0x0189283937c1dcd756b5469a5ccc7ecab1000000000000000000000000000000",
+   "tag": "esports",
+   "q": "Dota 2: LEGION vs Yellow Submarine (BO3) - EPL Masters Playoffs",
+   "slug": "dota2-legion1-yes-2026-12-27",
+   "side": "LEGION",
+   "idx": 0,
+   "price": 0.9,
+   "shares": 22.222,
+   "stake": 20.0,
+   "fee": 0.1,
+   "hoursIn": 2.81,
+   "askSize": 260.95556,
+   "other": 0.11,
+   "status": "open"
   }
  ],
- "watching": 1067
+ "watching": 1057
 }
