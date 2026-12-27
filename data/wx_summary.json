@@ -1,5 +1,5 @@
 {
- "generated": 1798345315.0949867,
+ "generated": 1798347933.4261394,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 11,
  "staked": 240.0,
  "pnl": 6.25,
- "open": 7,
+ "open": 8,
  "byRule": {
   "late": {
    "n": 12,
@@ -349,6 +349,22 @@
    "stake": 20.0,
    "fee": 0.0416,
    "askSize": 80.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798347677.2543495,
+   "cid": "0x02069b44312f38fd5c5bf5ff8a8b628936000b00000000000000000000000300",
+   "slug": "highest-temperature-in-seoul-on-december-27-2026",
+   "icao": "RKSI",
+   "bucket": "1\u00b0C",
+   "rule": "late",
+   "maxSoFar": -3,
+   "localHour": 14.02,
+   "price": 0.85,
+   "shares": 23.529,
+   "stake": 20.0,
+   "fee": 0.03,
+   "askSize": 60.0,
    "status": "open"
   }
  ],
