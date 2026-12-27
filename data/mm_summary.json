@@ -1,20 +1,20 @@
 {
- "generated": 1798361256.4227197,
+ "generated": 1798361496.1193643,
  "started": 1798025239.7721448,
- "days": 3.889,
- "rewards": 332.39,
+ "days": 3.892,
+ "rewards": 332.42,
  "realised": -11.9,
- "unrealised": -152.05,
- "total": 168.44,
+ "unrealised": -150.65,
+ "total": 169.87,
  "capital": 1500.0,
- "perDay": 43.31,
+ "perDay": 43.65,
  "fills": 56,
  "rewardsByDay": {
   "2026-12-23": 95.43,
   "2026-12-24": 75.17,
   "2026-12-25": 82.96,
   "2026-12-26": 72.97,
-  "2026-12-27": 5.85
+  "2026-12-27": 5.88
  },
  "markets": [
   {
@@ -89,7 +89,7 @@
    "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
    "slug": "will-canadas-gdp-growth-rate-mom-in-november-2026-be-between-0pt0-and-0pt1",
    "rate": 51,
-   "mid": 0.27,
+   "mid": 0.285,
    "earned": 9.84,
    "yesPos": 100,
    "noPos": 0,
@@ -99,7 +99,7 @@
    "q": "Will Trump sign the chip export bill from December 29 to 31?",
    "slug": "will-trump-sign-the-chip-export-bill-december-29-31",
    "rate": 25,
-   "mid": 0.415,
+   "mid": 0.41,
    "earned": 1.67,
    "yesPos": 0,
    "noPos": 100,
@@ -123,7 +123,7 @@
    "q": "Will \"Emily in Paris: Season 6\" be the top US Netflix show this week?",
    "slug": "will-emily-in-paris-season-6-be-the-top-us-netflix-show-this-week-20261229",
    "rate": 64,
-   "mid": 0.025,
+   "mid": 0.019,
    "earned": 0.95,
    "yesPos": 100,
    "noPos": 0,
@@ -181,13 +181,13 @@
    "q": "Will the Houthis successfully target shipping by December 31, 2026?",
    "slug": "will-the-houthis-successfully-target-shipping-by-december-31-2026",
    "rate": 100,
-   "mid": 0.84,
-   "earned": 0.37,
+   "mid": 0.85,
+   "earned": 0.4,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.8,
-    "ask": 0.88,
+    "bid": 0.81,
+    "ask": 0.89,
     "n": 100
    }
   }
@@ -732,18 +732,18 @@
   "dfrac": 0.5,
   "dfracB": 0.3,
   "since": 1798190765.1896846,
-  "rewards": 229.35,
+  "rewards": 229.43,
   "realised": 15.6,
-  "unrealised": -72.95,
-  "total": 172.0,
+  "unrealised": -73.55,
+  "total": 171.48,
   "fills": 37,
   "rewardsByDay": {
    "2026-12-25": 111.44,
    "2026-12-26": 104.88,
-   "2026-12-27": 13.03
+   "2026-12-27": 13.11
   },
   "A_since": {
-   "rewards": 161.78,
+   "rewards": 161.82,
    "fills": 19
   }
  },
@@ -756,7 +756,7 @@
    "nmk": 2
   },
   "other": {
-   "earned": 96.33,
+   "earned": 96.36,
    "fills": 15,
    "markout": -1.45,
    "nmk": 12
@@ -777,8 +777,8 @@
    "earned": 0.95,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -43.35,
-   "net": -42.4,
+   "unrealised": -43.95,
+   "net": -43.0,
    "inBasket": true
   },
   {
@@ -804,8 +804,8 @@
    "earned": 2.03,
    "fills": 3,
    "realised": -11.0,
-   "unrealised": -4.5,
-   "net": -13.47,
+   "unrealised": -4.0,
+   "net": -12.97,
    "inBasket": true
   },
   {
@@ -1539,11 +1539,11 @@
   },
   {
    "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31",
-   "earned": 2.75,
+   "earned": 2.76,
    "fills": 1,
    "realised": 0.0,
    "unrealised": 5.5,
-   "net": 8.25,
+   "net": 8.26,
    "inBasket": true
   },
   {
@@ -1566,11 +1566,11 @@
   },
   {
    "q": "Will the Houthis successfully target shipping by December 31, 2026?",
-   "earned": 6.14,
+   "earned": 6.17,
    "fills": 4,
    "realised": 6.0,
    "unrealised": 0.0,
-   "net": 12.14,
+   "net": 12.17,
    "inBasket": true
   },
   {
@@ -1605,8 +1605,8 @@
    "earned": 9.84,
    "fills": 3,
    "realised": 5.0,
-   "unrealised": 3.0,
-   "net": 17.84,
+   "unrealised": 4.5,
+   "net": 19.34,
    "inBasket": true
   },
   {
