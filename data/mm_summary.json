@@ -1,32 +1,32 @@
 {
- "generated": 1798355744.387508,
+ "generated": 1798357596.431422,
  "started": 1798025239.7721448,
- "days": 3.825,
- "rewards": 331.13,
- "realised": -15.9,
- "unrealised": -140.35,
- "total": 174.88,
+ "days": 3.847,
+ "rewards": 331.35,
+ "realised": -11.9,
+ "unrealised": -144.65,
+ "total": 174.8,
  "capital": 1500.0,
- "perDay": 45.72,
- "fills": 54,
+ "perDay": 45.44,
+ "fills": 55,
  "rewardsByDay": {
   "2026-12-23": 95.43,
   "2026-12-24": 75.17,
   "2026-12-25": 82.96,
   "2026-12-26": 72.97,
-  "2026-12-27": 4.59
+  "2026-12-27": 4.8
  },
  "markets": [
   {
    "q": "US x Iran effective ceasefire continues through January 31, 2027?",
    "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
    "rate": 100,
-   "mid": 0.435,
+   "mid": 0.445,
    "earned": 1.35,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.41,
+    "bid": 0.42,
     "ask": null,
     "n": 100
    }
@@ -41,7 +41,7 @@
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.087,
+    "ask": 0.086,
     "n": 100
    }
   },
@@ -49,7 +49,7 @@
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "slug": "will-the-further-mis-adventures-of-cliff-booth-be-the-top-global-netflix-movie-this-week-20261229",
    "rate": 133,
-   "mid": 0.8,
+   "mid": 0.815,
    "earned": 10.84,
    "yesPos": 0,
    "noPos": 100,
@@ -59,7 +59,7 @@
    "q": "Will \"Raising The Cannons: Season 1\" be the #2 global Netflix show this week?",
    "slug": "will-raising-the-cannons-season-1-be-the-2-global-netflix-show-this-week-20261229",
    "rate": 120,
-   "mid": 0.962,
+   "mid": 0.96,
    "earned": 4.2,
    "yesPos": 0,
    "noPos": 100,
@@ -89,7 +89,7 @@
    "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
    "slug": "will-canadas-gdp-growth-rate-mom-in-november-2026-be-between-0pt0-and-0pt1",
    "rate": 51,
-   "mid": 0.28,
+   "mid": 0.27,
    "earned": 9.84,
    "yesPos": 100,
    "noPos": 0,
@@ -99,22 +99,18 @@
    "q": "Will Trump sign the chip export bill from December 29 to 31?",
    "slug": "will-trump-sign-the-chip-export-bill-december-29-31",
    "rate": 25,
-   "mid": 0.37,
+   "mid": 0.34,
    "earned": 1.61,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": {
-    "bid": 0.34,
-    "ask": 0.4,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will Jensen Huang say \"Alpamayo\" during his CES 2027 keynote?",
    "slug": "will-jensen-huang-say-alpamayo-during-his-ces-2027-keynote",
    "rate": 38,
-   "mid": 0.39,
-   "earned": 2.5,
+   "mid": 0.395,
+   "earned": 2.54,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -127,7 +123,7 @@
    "q": "Will \"Emily in Paris: Season 6\" be the top US Netflix show this week?",
    "slug": "will-emily-in-paris-season-6-be-the-top-us-netflix-show-this-week-20261229",
    "rate": 64,
-   "mid": 0.027,
+   "mid": 0.024,
    "earned": 0.95,
    "yesPos": 100,
    "noPos": 0,
@@ -137,7 +133,7 @@
    "q": "Will Alicia Keys appear at the 2027 Big Game halftime show?",
    "slug": "will-alicia-keys-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
-   "mid": 0.44,
+   "mid": 0.49,
    "earned": 55.86,
    "yesPos": 0,
    "noPos": 0,
@@ -171,13 +167,13 @@
    "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31",
    "slug": "section-232-rate-on-canadian-aluminum-end-of-2027-above-20-to-40",
    "rate": 97,
-   "mid": 0.4,
-   "earned": 1.36,
+   "mid": 0.395,
+   "earned": 1.38,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.43,
+    "ask": 0.42,
     "n": 100
    }
   },
@@ -185,29 +181,18 @@
    "q": "Will the Houthis successfully target shipping by December 31, 2026?",
    "slug": "will-the-houthis-successfully-target-shipping-by-december-31-2026",
    "rate": 100,
-   "mid": 0.795,
-   "earned": 0.36,
-   "yesPos": 100,
+   "mid": 0.855,
+   "earned": 0.5,
+   "yesPos": 0,
    "noPos": 0,
    "quotes": null
   }
  ],
  "markout1h": {
-  "n": 46,
-  "avg": -0.028
+  "n": 47,
+  "avg": -0.0283
  },
  "recentFills": [
-  {
-   "ts": 1798115700.6712606,
-   "cid": "0x02be85a5e1592404f32347ecef552a94bf008000000000000000000000000000",
-   "q": "Will Alex Pereira fight Ciryl Gane next?",
-   "side": "NO",
-   "price": 0.51,
-   "n": 100,
-   "why": "best bid 0.55 >= our ask",
-   "mid": 0.605,
-   "markout": -0.03
-  },
   {
    "ts": 1798127595.5048301,
    "cid": "0xc2f06bac7d0cca90da955eb02c9e726235ab42456e8ce88f1f0a3b50fb5d9e3b",
@@ -520,7 +505,18 @@
    "price": 0.38,
    "n": 100,
    "why": "best ask 0.38 <= our bid",
-   "mid": 0.36
+   "mid": 0.36,
+   "markout": -0.04
+  },
+  {
+   "ts": 1798357116.4096384,
+   "cid": "0x018ac0a72a04707e8a9dd4867ea65d5e7a000000000000000000000000000000",
+   "q": "Will the Houthis successfully target shipping by December 31, 2026?",
+   "side": "NO",
+   "price": 0.17,
+   "n": 100,
+   "why": "best bid 0.83 >= our ask",
+   "mid": 0.855
   }
  ],
  "closed": [
@@ -691,6 +687,14 @@
    "n": 100,
    "pnl": -11.0,
    "how": "merged YES+NO"
+  },
+  {
+   "ts": 1798357116.4096465,
+   "cid": "0x018ac0a72a04707e8a9dd4867ea65d5e7a000000000000000000000000000000",
+   "q": "Will the Houthis successfully target shipping by December 31, 2026?",
+   "n": 100,
+   "pnl": 4.0,
+   "how": "merged YES+NO"
   }
  ],
  "cfg": {
@@ -724,19 +728,19 @@
   "dfrac": 0.5,
   "dfracB": 0.3,
   "since": 1798190765.1896846,
-  "rewards": 227.29,
-  "realised": 16.6,
-  "unrealised": -66.65,
-  "total": 177.24,
-  "fills": 35,
+  "rewards": 227.7,
+  "realised": 18.6,
+  "unrealised": -66.9,
+  "total": 179.4,
+  "fills": 36,
   "rewardsByDay": {
    "2026-12-25": 111.44,
    "2026-12-26": 104.88,
-   "2026-12-27": 10.97
+   "2026-12-27": 11.38
   },
   "A_since": {
-   "rewards": 160.53,
-   "fills": 17
+   "rewards": 160.74,
+   "fills": 18
   }
  },
  "classSplit": {
@@ -748,10 +752,10 @@
    "nmk": 2
   },
   "other": {
-   "earned": 95.07,
-   "fills": 13,
-   "markout": 4.05,
-   "nmk": 10
+   "earned": 95.28,
+   "fills": 14,
+   "markout": 0.05,
+   "nmk": 11
   }
  },
  "byMarket": [
@@ -760,8 +764,8 @@
    "earned": 4.2,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -57.15,
-   "net": -52.95,
+   "unrealised": -57.05,
+   "net": -52.85,
    "inBasket": true
   },
   {
@@ -769,17 +773,17 @@
    "earned": 0.95,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -43.2,
-   "net": -42.25,
+   "unrealised": -43.55,
+   "net": -42.6,
    "inBasket": true
   },
   {
    "q": "Will Jensen Huang say \"Alpamayo\" during his CES 2027 keynote?",
-   "earned": 2.5,
+   "earned": 2.54,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -20.0,
-   "net": -17.5,
+   "unrealised": -19.5,
+   "net": -16.96,
    "inBasket": true
   },
   {
@@ -802,11 +806,11 @@
   },
   {
    "q": "Will Trump sign the chip export bill from December 29 to 31?",
-   "earned": 1.96,
+   "earned": 1.97,
    "fills": 2,
    "realised": -11.0,
    "unrealised": 0.0,
-   "net": -9.04,
+   "net": -9.03,
    "inBasket": true
   },
   {
@@ -828,21 +832,21 @@
    "inBasket": true
   },
   {
-   "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
-   "earned": 1.34,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -4.0,
-   "net": -2.66,
-   "inBasket": true
-  },
-  {
    "q": "US x Iran effective ceasefire continues through January 31, 2027?",
    "earned": 1.35,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -3.5,
-   "net": -2.15,
+   "unrealised": -4.5,
+   "net": -3.15,
+   "inBasket": true
+  },
+  {
+   "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
+   "earned": 1.34,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -4.05,
+   "net": -2.71,
    "inBasket": true
   },
   {
@@ -1521,15 +1525,6 @@
    "inBasket": false
   },
   {
-   "q": "Will the Houthis successfully target shipping by December 31, 2026?",
-   "earned": 5.12,
-   "fills": 3,
-   "realised": 2.0,
-   "unrealised": 0.5,
-   "net": 7.62,
-   "inBasket": true
-  },
-  {
    "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
    "earned": 11.86,
    "fills": 6,
@@ -1540,11 +1535,11 @@
   },
   {
    "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31",
-   "earned": 2.67,
+   "earned": 2.69,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 6.0,
-   "net": 8.67,
+   "unrealised": 5.5,
+   "net": 8.19,
    "inBasket": true
   },
   {
@@ -1566,12 +1561,21 @@
    "inBasket": false
   },
   {
+   "q": "Will the Houthis successfully target shipping by December 31, 2026?",
+   "earned": 5.26,
+   "fills": 4,
+   "realised": 6.0,
+   "unrealised": 0.0,
+   "net": 11.26,
+   "inBasket": true
+  },
+  {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "earned": 10.84,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 2.0,
-   "net": 12.84,
+   "unrealised": 0.5,
+   "net": 11.34,
    "inBasket": true
   },
   {
@@ -1597,8 +1601,8 @@
    "earned": 9.84,
    "fills": 3,
    "realised": 5.0,
-   "unrealised": 4.0,
-   "net": 18.84,
+   "unrealised": 3.0,
+   "net": 17.84,
    "inBasket": true
   },
   {
