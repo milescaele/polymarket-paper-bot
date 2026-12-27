@@ -1,5 +1,5 @@
 {
- "generated": 1798403092.016157,
+ "generated": 1798405014.0011168,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -8,23 +8,23 @@
   "afterHours": 2.5,
   "maxHours": 12
  },
- "settled": 28,
- "won": 25,
- "staked": 560.0,
- "pnl": -26.87,
+ "settled": 30,
+ "won": 26,
+ "staked": 600.0,
+ "pnl": -45.28,
  "open": 9,
  "byTag": {
   "tennis": {
-   "n": 8,
+   "n": 9,
    "won": 5,
-   "staked": 160.0,
-   "pnl": -54.29
+   "staked": 180.0,
+   "pnl": -74.36
   },
   "esports": {
-   "n": 11,
-   "won": 11,
-   "staked": 220.0,
-   "pnl": 14.4
+   "n": 12,
+   "won": 12,
+   "staked": 240.0,
+   "pnl": 16.06
   },
   "cfb": {
    "n": 2,
@@ -712,7 +712,9 @@
    "hoursIn": 2.54,
    "askSize": 175.6,
    "other": 0.17,
-   "status": "open"
+   "status": "lost",
+   "settledAt": 1798403795.1218212,
+   "pnl": -20.07
   },
   {
    "ts": 1798399954.936278,
@@ -729,8 +731,44 @@
    "hoursIn": 2.71,
    "askSize": 509.5,
    "other": 0.1,
+   "status": "won",
+   "settledAt": 1798404515.1361203,
+   "pnl": 1.659
+  },
+  {
+   "ts": 1798403434.93958,
+   "cid": "0x018908525aa3c7517871654039a63c6180000000000000000000000000000000",
+   "tag": "nfl",
+   "q": "Panthers vs. Steelers",
+   "slug": "nfl-car-pit-2026-12-27",
+   "side": "Panthers",
+   "idx": 0,
+   "price": 0.94,
+   "shares": 21.277,
+   "stake": 20.0,
+   "fee": 0.06,
+   "hoursIn": 2.51,
+   "askSize": 25316.82,
+   "other": 0.07,
+   "status": "open"
+  },
+  {
+   "ts": 1798403554.9397058,
+   "cid": "0x01cf5052624a19d4b13d9b62f1b4a11952000000000000000000000000000000",
+   "tag": "nfl",
+   "q": "Browns vs. Ravens",
+   "slug": "nfl-cle-bal-2026-12-27",
+   "side": "Ravens",
+   "idx": 1,
+   "price": 0.968,
+   "shares": 20.661,
+   "stake": 20.0,
+   "fee": 0.032,
+   "hoursIn": 2.54,
+   "askSize": 814.01,
+   "other": 0.033,
    "status": "open"
   }
  ],
- "watching": 1063
+ "watching": 1048
 }
