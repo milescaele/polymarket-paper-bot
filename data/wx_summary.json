@@ -1,5 +1,5 @@
 {
- "generated": 1798333361.1090133,
+ "generated": 1798335657.4413497,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 9,
  "staked": 200.0,
  "pnl": 2.73,
- "open": 8,
+ "open": 9,
  "byRule": {
   "late": {
    "n": 10,
@@ -330,7 +330,23 @@
    "fee": 0.0278,
    "askSize": 201.43,
    "status": "open"
+  },
+  {
+   "ts": 1798333845.7311985,
+   "cid": "0x028c4e0bb00cd92dfa81b60d7c55df4894000b00000000000000000000000800",
+   "slug": "highest-temperature-in-wellington-on-december-27-2026",
+   "icao": "NZWN",
+   "bucket": "26\u00b0C",
+   "rule": "late",
+   "maxSoFar": 25,
+   "localHour": 14.17,
+   "price": 0.792,
+   "shares": 25.253,
+   "stake": 20.0,
+   "fee": 0.0416,
+   "askSize": 80.0,
+   "status": "open"
   }
  ],
- "events": 114
+ "events": 113
 }
