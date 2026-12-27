@@ -104,8 +104,9 @@ def select():
     with cf.ThreadPoolExecutor(12) as ex: R = [r for r in ex.map(ev, cand) if r]
     R.sort(key=lambda r: -r['est'])
     keep = {k: v for k, v in st['markets'].items() if v.get('yesPos', 0) or v.get('noPos', 0) or (v.get('B') or {}).get('yesPos', 0) or (v.get('B') or {}).get('noPos', 0)}
+    nheld = len(keep)                                   # markets kept only for held inventory don't use up quoting slots
     for r in R:
-        if len(keep) >= cfg['markets']: break
+        if len(keep) - nheld >= cfg['markets']: break
         if r['cid'] not in keep:
             old = st['markets'].get(r['cid'], {})
             keep[r['cid']] = {**r, 'yesPos': old.get('yesPos', 0), 'yesCost': old.get('yesCost', 0), 'noPos': old.get('noPos', 0), 'noCost': old.get('noCost', 0), 'quotes': None}
@@ -129,8 +130,11 @@ def quote_and_score(m, P, dfrac, bids, asks, bb, ba, tick, mid):
     v, n = m['v'], m['n']; d = dfrac * v / 100
     bid = math.floor((mid - d) / tick) * tick; ask = math.ceil((mid + d) / tick) * tick
     bid = min(bid, bb); ask = max(ask, ba)                  # never better than the best prices
-    bid = bid if P['yesPos'] < n and bid > 0 else None      # inventory cap: one clip each way
-    ask = ask if P['noPos'] < n and ask < 1 else None
+    if DATA_MKT.search(m.get('q', '')):                     # held from before the data-market exclusion: only quote to unwind
+        bid = bid if P['noPos'] > 0 and bid > 0 else None; ask = ask if P['yesPos'] > 0 and ask < 1 else None
+    else:
+        bid = bid if P['yesPos'] < n and bid > 0 else None      # inventory cap: one clip each way
+        ask = ask if P['noPos'] < n and ask < 1 else None
     P['quotes'] = dict(bid=round(bid, 4) if bid else None, ask=round(ask, 4) if ask else None, n=n)
     qb = ((v - (mid - bid) * 100) / v) ** 2 * n if bid and (mid - bid) * 100 <= v else 0
     qa = ((v - (ask - mid) * 100) / v) ** 2 * n if ask and (ask - mid) * 100 <= v else 0
