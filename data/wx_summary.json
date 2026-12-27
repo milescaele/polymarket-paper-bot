@@ -1,5 +1,5 @@
 {
- "generated": 1798360949.0108624,
+ "generated": 1798363297.3593152,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 17,
  "staked": 360.0,
  "pnl": 23.24,
- "open": 15,
+ "open": 16,
  "byRule": {
   "late": {
    "n": 18,
@@ -586,7 +586,23 @@
    "fee": 0.014,
    "askSize": 25.13,
    "status": "open"
+  },
+  {
+   "ts": 1798362107.5753806,
+   "cid": "0x025b45f0fdb0d6802bf7958e858ba3e2ab000b00000000000000000000000900",
+   "slug": "highest-temperature-in-karachi-on-december-27-2026",
+   "icao": "OPKC",
+   "bucket": "24\u00b0C",
+   "rule": "late",
+   "maxSoFar": 23,
+   "localHour": 14.02,
+   "price": 0.949,
+   "shares": 21.075,
+   "stake": 20.0,
+   "fee": 0.0102,
+   "askSize": 60.5,
+   "status": "open"
   }
  ],
- "events": 140
+ "events": 139
 }
