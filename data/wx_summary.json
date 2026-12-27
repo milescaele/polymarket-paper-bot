@@ -1,5 +1,5 @@
 {
- "generated": 1798401847.4528253,
+ "generated": 1798404131.890902,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 32,
  "staked": 680.0,
  "pnl": 38.9,
- "open": 14,
+ "open": 16,
  "byRule": {
   "late": {
    "n": 34,
@@ -23,42 +23,6 @@
   }
  },
  "recent": [
-  {
-   "ts": 1798291331.3859425,
-   "cid": "0x02fde72dccdbbb8c7e2d78d1f7cba16f74000b00000000000000000000000400",
-   "slug": "highest-temperature-in-milan-on-december-26-2026",
-   "icao": "LIMC",
-   "bucket": "8\u00b0C",
-   "rule": "late",
-   "maxSoFar": 7,
-   "localHour": 14.37,
-   "price": 0.928,
-   "shares": 21.552,
-   "stake": 20.0,
-   "fee": 0.0144,
-   "askSize": 30.0,
-   "status": "won",
-   "settledAt": 1798329602.053793,
-   "pnl": 1.5376
-  },
-  {
-   "ts": 1798291333.4218528,
-   "cid": "0x02d9f33db78a6d3d777f956d672d4721e9000b00000000000000000000000800",
-   "slug": "highest-temperature-in-madrid-on-december-26-2026",
-   "icao": "LEMD",
-   "bucket": "15\u00b0C",
-   "rule": "late",
-   "maxSoFar": 13,
-   "localHour": 14.37,
-   "price": 0.75,
-   "shares": 26.667,
-   "stake": 20.0,
-   "fee": 0.05,
-   "askSize": 40.72,
-   "status": "won",
-   "settledAt": 1798329602.0537956,
-   "pnl": 6.617
-  },
   {
    "ts": 1798306230.0286818,
    "cid": "0x0231f8a850dcddaa8af607a1e9128b2d9d000b00000000000000000000000800",
@@ -713,6 +677,38 @@
    "stake": 20.0,
    "fee": 0.0116,
    "askSize": 31.65,
+   "status": "open"
+  },
+  {
+   "ts": 1798402917.0358303,
+   "cid": "0x023627f021dac770161a6bb776ca21ca15000b00000000000000000000000500",
+   "slug": "highest-temperature-in-austin-on-december-27-2026",
+   "icao": "KAUS",
+   "bucket": "64\u00b0F to 65\u00b0F",
+   "rule": "late",
+   "maxSoFar": 62,
+   "localHour": 14.35,
+   "price": 0.95,
+   "shares": 21.053,
+   "stake": 20.0,
+   "fee": 0.01,
+   "askSize": 38.23,
+   "status": "open"
+  },
+  {
+   "ts": 1798402931.631717,
+   "cid": "0x025a0a5bbb30ffcb50f14f4d5af467d2a3000b00000000000000000000000700",
+   "slug": "highest-temperature-in-mexico-city-on-december-27-2026",
+   "icao": "MMMX",
+   "bucket": "19\u00b0C",
+   "rule": "late",
+   "maxSoFar": 17,
+   "localHour": 14.37,
+   "price": 0.85,
+   "shares": 23.529,
+   "stake": 20.0,
+   "fee": 0.03,
+   "askSize": 33.32,
    "status": "open"
   }
  ],
