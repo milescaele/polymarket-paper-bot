@@ -1,5 +1,5 @@
 {
- "generated": 1798378831.3279462,
+ "generated": 1798380739.1636095,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -8,10 +8,10 @@
   "afterHours": 2.5,
   "maxHours": 12
  },
- "settled": 22,
- "won": 20,
- "staked": 440.0,
- "pnl": -14.03,
+ "settled": 23,
+ "won": 21,
+ "staked": 460.0,
+ "pnl": -12.14,
  "open": 6,
  "byTag": {
   "tennis": {
@@ -21,10 +21,10 @@
    "pnl": -34.19
   },
   "esports": {
-   "n": 6,
-   "won": 6,
-   "staked": 120.0,
-   "pnl": 7.14
+   "n": 7,
+   "won": 7,
+   "staked": 140.0,
+   "pnl": 9.03
   },
   "cfb": {
    "n": 2,
@@ -564,8 +564,27 @@
    "hoursIn": 2.97,
    "askSize": 38.0,
    "other": 0.1,
+   "status": "won",
+   "settledAt": 1798380491.5962422,
+   "pnl": 1.888
+  },
+  {
+   "ts": 1798379779.982886,
+   "cid": "0x017efe1b8454aa76dc6fe666edc07ffc4b000000000000000000000000000000",
+   "tag": "esports",
+   "q": "Dota 2: Zero Tenacity vs MODUS (BO3) - CIS Battle Playoffs",
+   "slug": "dota2-z10-modus-2026-12-27",
+   "side": "Zero Tenacity",
+   "idx": 0,
+   "price": 0.95,
+   "shares": 21.053,
+   "stake": 20.0,
+   "fee": 0.05,
+   "hoursIn": 2.94,
+   "askSize": 7416.49,
+   "other": 0.07,
    "status": "open"
   }
  ],
- "watching": 1059
+ "watching": 1051
 }
