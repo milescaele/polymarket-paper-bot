@@ -1,5 +1,5 @@
 {
- "generated": 1798380223.1472914,
+ "generated": 1798382781.6329167,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 18,
  "staked": 380.0,
  "pnl": 28.45,
- "open": 21,
+ "open": 23,
  "byRule": {
   "late": {
    "n": 19,
@@ -23,42 +23,6 @@
   }
  },
  "recent": [
-  {
-   "ts": 1798287150.2095299,
-   "cid": "0x0271b2b0a1604f314024710a74f95f639c000b00000000000000000000000700",
-   "slug": "highest-temperature-in-moscow-on-december-26-2026",
-   "icao": "UUWW",
-   "bucket": "-1\u00b0C",
-   "rule": "late",
-   "maxSoFar": -2,
-   "localHour": 15.2,
-   "price": 0.91,
-   "shares": 21.978,
-   "stake": 20.0,
-   "fee": 0.018,
-   "askSize": 25.0,
-   "status": "won",
-   "settledAt": 1798321174.01825,
-   "pnl": 1.96
-  },
-  {
-   "ts": 1798287161.5449915,
-   "cid": "0x026554081777c98cfe9b1b6541688bf5ff000b00000000000000000000000700",
-   "slug": "highest-temperature-in-cape-town-on-december-26-2026",
-   "icao": "FACT",
-   "bucket": "26\u00b0C",
-   "rule": "late",
-   "maxSoFar": 24,
-   "localHour": 14.2,
-   "price": 0.95,
-   "shares": 21.053,
-   "stake": 20.0,
-   "fee": 0.01,
-   "askSize": 25.0,
-   "status": "lost",
-   "settledAt": 1798324773.8734493,
-   "pnl": -20.01
-  },
   {
    "ts": 1798287725.4027083,
    "cid": "0x02af395846bf36a238e0fffd0d94d8721c000b00000000000000000000000800",
@@ -699,6 +663,38 @@
    "stake": 20.0,
    "fee": 0.0102,
    "askSize": 25.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798381856.857972,
+   "cid": "0x0224dfd038201e0c35bf731979cb52e386000b00000000000000000000000900",
+   "slug": "highest-temperature-in-london-on-december-27-2026",
+   "icao": "EGLC",
+   "bucket": "13\u00b0C",
+   "rule": "late",
+   "maxSoFar": 11,
+   "localHour": 14.5,
+   "price": 0.861,
+   "shares": 23.229,
+   "stake": 20.0,
+   "fee": 0.0278,
+   "askSize": 43.65,
+   "status": "open"
+  },
+  {
+   "ts": 1798382491.6087866,
+   "cid": "0x02a4f7b17ae853a55c1c470f01745e839b000b00000000000000000000000600",
+   "slug": "highest-temperature-in-madrid-on-december-27-2026",
+   "icao": "LEMD",
+   "bucket": "14\u00b0C",
+   "rule": "late",
+   "maxSoFar": 13,
+   "localHour": 15.68,
+   "price": 0.85,
+   "shares": 23.529,
+   "stake": 20.0,
+   "fee": 0.03,
+   "askSize": 28.79,
    "status": "open"
   }
  ],
