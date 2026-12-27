@@ -1,5 +1,5 @@
 {
- "generated": 1798397874.8402982,
+ "generated": 1798400031.613812,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -9,56 +9,20 @@
   "lateHi": 0.95,
   "deadHi": 0.985
  },
- "settled": 32,
- "won": 30,
- "staked": 640.0,
- "pnl": 36.34,
- "open": 11,
+ "settled": 33,
+ "won": 31,
+ "staked": 660.0,
+ "pnl": 37.83,
+ "open": 12,
  "byRule": {
   "late": {
-   "n": 32,
-   "won": 30,
-   "staked": 640.0,
-   "pnl": 36.33
+   "n": 33,
+   "won": 31,
+   "staked": 660.0,
+   "pnl": 37.82
   }
  },
  "recent": [
-  {
-   "ts": 1798290145.5590575,
-   "cid": "0x02fde72dccdbbb8c7e2d78d1f7cba16f74000b00000000000000000000000500",
-   "slug": "highest-temperature-in-milan-on-december-26-2026",
-   "icao": "LIMC",
-   "bucket": "9\u00b0C",
-   "rule": "late",
-   "maxSoFar": 7,
-   "localHour": 14.03,
-   "price": 0.9,
-   "shares": 22.222,
-   "stake": 20.0,
-   "fee": 0.02,
-   "askSize": 40.31,
-   "status": "won",
-   "settledAt": 1798329602.0537684,
-   "pnl": 2.202
-  },
-  {
-   "ts": 1798290147.9213476,
-   "cid": "0x02d9f33db78a6d3d777f956d672d4721e9000b00000000000000000000000a00",
-   "slug": "highest-temperature-in-madrid-on-december-26-2026",
-   "icao": "LEMD",
-   "bucket": "17\u00b0C or higher",
-   "rule": "late",
-   "maxSoFar": 12,
-   "localHour": 14.03,
-   "price": 0.93,
-   "shares": 21.505,
-   "stake": 20.0,
-   "fee": 0.014,
-   "askSize": 44.73,
-   "status": "won",
-   "settledAt": 1798329602.0537817,
-   "pnl": 1.491
-  },
   {
    "ts": 1798290711.619838,
    "cid": "0x02edcc2e1b4d2289e88168de323d545538000b00000000000000000000000500",
@@ -559,7 +523,9 @@
    "stake": 20.0,
    "fee": 0.014,
    "askSize": 25.13,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798398081.9864187,
+   "pnl": 1.491
   },
   {
    "ts": 1798362107.5753806,
@@ -720,7 +686,39 @@
    "fee": 0.024,
    "askSize": 25.0,
    "status": "open"
+  },
+  {
+   "ts": 1798398126.6761842,
+   "cid": "0x02bf8b2d03f7af52b1fc10932c8cf60390000b00000000000000000000000300",
+   "slug": "highest-temperature-in-atlanta-on-december-27-2026",
+   "icao": "KATL",
+   "bucket": "46\u00b0F to 47\u00b0F",
+   "rule": "late",
+   "maxSoFar": 43,
+   "localHour": 14.03,
+   "price": 0.94,
+   "shares": 21.277,
+   "stake": 20.0,
+   "fee": 0.012,
+   "askSize": 54.62,
+   "status": "open"
+  },
+  {
+   "ts": 1798398756.1459637,
+   "cid": "0x02717222dfb4ebb9c0e87bc06c1f15576b000b00000000000000000000000600",
+   "slug": "highest-temperature-in-miami-on-december-27-2026",
+   "icao": "KMIA",
+   "bucket": "80\u00b0F to 81\u00b0F",
+   "rule": "late",
+   "maxSoFar": 78,
+   "localHour": 14.2,
+   "price": 0.941,
+   "shares": 21.254,
+   "stake": 20.0,
+   "fee": 0.0118,
+   "askSize": 28.421902,
+   "status": "open"
   }
  ],
- "events": 129
+ "events": 128
 }
