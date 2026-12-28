@@ -1,12 +1,13 @@
 {
- "generated": 1798447043.7721345,
+ "generated": 1798452036.0927625,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
   "lo": 0.9,
   "hi": 0.97,
   "afterHours": 2.5,
-  "maxHours": 12
+  "maxHours": 12,
+  "maxSum": 1.06
  },
  "settled": 37,
  "won": 32,
@@ -50,6 +51,20 @@
    "staked": 60.0,
    "pnl": 2.62
   }
+ },
+ "shadow": {
+  "n": 0,
+  "won": 0,
+  "staked": 0,
+  "pnl": 0,
+  "open": 0
+ },
+ "sinceFilter": {
+  "n": 0,
+  "won": 0,
+  "staked": 0,
+  "pnl": 0,
+  "open": 0
  },
  "recent": [
   {
@@ -803,5 +818,5 @@
    "pnl": -20.07
   }
  ],
- "watching": 1024
+ "watching": 758
 }
