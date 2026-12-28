@@ -1,5 +1,5 @@
 {
- "generated": 1798431796.1445749,
+ "generated": 1798434411.265427,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 42,
  "staked": 880.0,
  "pnl": 72.24,
- "open": 11,
+ "open": 12,
  "byRule": {
   "late": {
    "n": 44,
@@ -23,24 +23,6 @@
   }
  },
  "recent": [
-  {
-   "ts": 1798317668.217535,
-   "cid": "0x02e47322fe786cc888c3a0f4e00075105f000b00000000000000000000000800",
-   "slug": "highest-temperature-in-mexico-city-on-december-26-2026",
-   "icao": "MMMX",
-   "bucket": "23\u00b0C",
-   "rule": "late",
-   "maxSoFar": 21,
-   "localHour": 14.68,
-   "price": 0.75,
-   "shares": 26.667,
-   "stake": 20.0,
-   "fee": 0.05,
-   "askSize": 35.0,
-   "status": "won",
-   "settledAt": 1798357226.325172,
-   "pnl": 6.617
-  },
   {
    "ts": 1798320026.4682207,
    "cid": "0x0268d835ddbf4175e27fcd827484c196ca000b00000000000000000000000700",
@@ -719,6 +701,22 @@
    "stake": 20.0,
    "fee": 0.014,
    "askSize": 26.42,
+   "status": "open"
+  },
+  {
+   "ts": 1798434175.1852648,
+   "cid": "0x025784d4decdd48f3e7d68adf0e381a856000b00000000000000000000000600",
+   "slug": "highest-temperature-in-seoul-on-december-28-2026",
+   "icao": "RKSI",
+   "bucket": "4\u00b0C",
+   "rule": "late",
+   "maxSoFar": 3,
+   "localHour": 14.03,
+   "price": 0.93,
+   "shares": 21.505,
+   "stake": 20.0,
+   "fee": 0.014,
+   "askSize": 38.9,
    "status": "open"
   }
  ],
