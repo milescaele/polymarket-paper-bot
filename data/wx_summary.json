@@ -1,5 +1,5 @@
 {
- "generated": 1798467776.2337804,
+ "generated": 1798481785.7327492,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -9,38 +9,20 @@
   "lateHi": 0.95,
   "deadHi": 0.985
  },
- "settled": 55,
- "won": 52,
- "staked": 1100.0,
- "pnl": 69.11,
- "open": 17,
+ "settled": 66,
+ "won": 60,
+ "staked": 1320.0,
+ "pnl": 34.05,
+ "open": 7,
  "byRule": {
   "late": {
-   "n": 55,
-   "won": 52,
-   "staked": 1100.0,
-   "pnl": 69.06
+   "n": 66,
+   "won": 60,
+   "staked": 1320.0,
+   "pnl": 33.99
   }
  },
  "recent": [
-  {
-   "ts": 1798360239.2472546,
-   "cid": "0x0242a151693fc61d846a959f51964bf351000b00000000000000000000000600",
-   "slug": "highest-temperature-in-lucknow-on-december-27-2026",
-   "icao": "VILK",
-   "bucket": "25\u00b0C",
-   "rule": "late",
-   "maxSoFar": 24,
-   "localHour": 14.0,
-   "price": 0.93,
-   "shares": 21.505,
-   "stake": 20.0,
-   "fee": 0.014,
-   "askSize": 25.13,
-   "status": "won",
-   "settledAt": 1798398081.9864187,
-   "pnl": 1.491
-  },
   {
    "ts": 1798362107.5753806,
    "cid": "0x025b45f0fdb0d6802bf7958e858ba3e2ab000b00000000000000000000000900",
@@ -451,7 +433,9 @@
    "stake": 20.0,
    "fee": 0.014,
    "askSize": 38.9,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798481645.5765476,
+   "pnl": 1.491
   },
   {
    "ts": 1798435406.5487545,
@@ -467,7 +451,9 @@
    "stake": 20.0,
    "fee": 0.034,
    "askSize": 31.76,
-   "status": "open"
+   "status": "lost",
+   "settledAt": 1798481645.5766191,
+   "pnl": -20.034
   },
   {
    "ts": 1798435413.6898777,
@@ -483,7 +469,9 @@
    "stake": 20.0,
    "fee": 0.024,
    "askSize": 25.92,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798481645.5766242,
+   "pnl": 2.703
   },
   {
    "ts": 1798437852.1971693,
@@ -499,7 +487,9 @@
    "stake": 20.0,
    "fee": 0.04,
    "askSize": 25.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798481645.576627,
+   "pnl": 4.96
   },
   {
    "ts": 1798437852.41008,
@@ -515,7 +505,9 @@
    "stake": 20.0,
    "fee": 0.01,
    "askSize": 60.0,
-   "status": "open"
+   "status": "lost",
+   "settledAt": 1798481645.5766294,
+   "pnl": -20.01
   },
   {
    "ts": 1798437862.6815083,
@@ -531,7 +523,9 @@
    "stake": 20.0,
    "fee": 0.04,
    "askSize": 30.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798481645.5766325,
+   "pnl": 4.96
   },
   {
    "ts": 1798439032.9674613,
@@ -547,7 +541,9 @@
    "stake": 20.0,
    "fee": 0.038,
    "askSize": 27.97,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798481645.576635,
+   "pnl": 4.653
   },
   {
    "ts": 1798439653.9402418,
@@ -563,7 +559,9 @@
    "stake": 20.0,
    "fee": 0.038,
    "askSize": 36.9,
-   "status": "open"
+   "status": "lost",
+   "settledAt": 1798481645.5766406,
+   "pnl": -20.038
   },
   {
    "ts": 1798441406.4489863,
@@ -579,7 +577,9 @@
    "stake": 20.0,
    "fee": 0.028,
    "askSize": 34.28,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798481645.5766442,
+   "pnl": 3.228
   },
   {
    "ts": 1798441983.934202,
@@ -595,7 +595,9 @@
    "stake": 20.0,
    "fee": 0.01,
    "askSize": 25.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798481645.5766463,
+   "pnl": 1.043
   },
   {
    "ts": 1798444375.3988047,
@@ -611,7 +613,9 @@
    "stake": 20.0,
    "fee": 0.0182,
    "askSize": 41.96,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798481645.5766485,
+   "pnl": 1.9838
   },
   {
    "ts": 1798446790.4498138,
@@ -708,7 +712,23 @@
    "fee": 0.0148,
    "askSize": 23.51,
    "status": "open"
+  },
+  {
+   "ts": 1798481735.9522839,
+   "cid": "0x022514f963fc10ea5cb6815135f46ddc5e000b00000000000000000000000900",
+   "slug": "highest-temperature-in-buenos-aires-on-december-28-2026",
+   "icao": "SAEZ",
+   "bucket": "32\u00b0C",
+   "rule": "late",
+   "maxSoFar": 31,
+   "localHour": 15.25,
+   "price": 0.93,
+   "shares": 21.505,
+   "stake": 20.0,
+   "fee": 0.014,
+   "askSize": 25.0,
+   "status": "open"
   }
  ],
- "events": 144
+ "events": 129
 }
