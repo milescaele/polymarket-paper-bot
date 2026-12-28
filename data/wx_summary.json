@@ -1,5 +1,5 @@
 {
- "generated": 1798490882.016828,
+ "generated": 1798492831.6381385,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 61,
  "staked": 1340.0,
  "pnl": 35.54,
- "open": 12,
+ "open": 13,
  "byRule": {
   "late": {
    "n": 67,
@@ -23,24 +23,6 @@
   }
  },
  "recent": [
-  {
-   "ts": 1798377701.0822906,
-   "cid": "0x02aa36a3f20452a380a234148a7d9c1d6c000b00000000000000000000000700",
-   "slug": "highest-temperature-in-milan-on-december-27-2026",
-   "icao": "LIMC",
-   "bucket": "12\u00b0C",
-   "rule": "late",
-   "maxSoFar": 8,
-   "localHour": 14.35,
-   "price": 0.949,
-   "shares": 21.075,
-   "stake": 20.0,
-   "fee": 0.0102,
-   "askSize": 25.0,
-   "status": "won",
-   "settledAt": 1798416120.7890892,
-   "pnl": 1.0648
-  },
   {
    "ts": 1798381856.857972,
    "cid": "0x0224dfd038201e0c35bf731979cb52e386000b00000000000000000000000900",
@@ -717,6 +699,22 @@
    "stake": 20.0,
    "fee": 0.03,
    "askSize": 28.74,
+   "status": "open"
+  },
+  {
+   "ts": 1798492544.5875344,
+   "cid": "0x026e24f3f63f1dd2decc1557751bc185f8000b00000000000000000000000600",
+   "slug": "highest-temperature-in-houston-on-december-28-2026",
+   "icao": "KHOU",
+   "bucket": "64\u00b0F to 65\u00b0F",
+   "rule": "late",
+   "maxSoFar": 63,
+   "localHour": 15.25,
+   "price": 0.93,
+   "shares": 21.505,
+   "stake": 20.0,
+   "fee": 0.014,
+   "askSize": 74.19,
    "status": "open"
   }
  ],
