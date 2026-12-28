@@ -1,5 +1,5 @@
 {
- "generated": 1798434411.265427,
+ "generated": 1798436270.3943868,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 42,
  "staked": 880.0,
  "pnl": 72.24,
- "open": 12,
+ "open": 14,
  "byRule": {
   "late": {
    "n": 44,
@@ -23,42 +23,6 @@
   }
  },
  "recent": [
-  {
-   "ts": 1798320026.4682207,
-   "cid": "0x0268d835ddbf4175e27fcd827484c196ca000b00000000000000000000000700",
-   "slug": "highest-temperature-in-austin-on-december-26-2026",
-   "icao": "KAUS",
-   "bucket": "76\u00b0F to 77\u00b0F",
-   "rule": "late",
-   "maxSoFar": 74,
-   "localHour": 15.33,
-   "price": 0.95,
-   "shares": 21.053,
-   "stake": 20.0,
-   "fee": 0.01,
-   "askSize": 26.93,
-   "status": "won",
-   "settledAt": 1798357226.3251758,
-   "pnl": 1.043
-  },
-  {
-   "ts": 1798320604.6283946,
-   "cid": "0x022da4a658d9210dc0b23db6f4ddcf2777000b00000000000000000000000800",
-   "slug": "highest-temperature-in-dallas-on-december-26-2026",
-   "icao": "KDAL",
-   "bucket": "72\u00b0F to 73\u00b0F",
-   "rule": "late",
-   "maxSoFar": 71,
-   "localHour": 15.5,
-   "price": 0.861,
-   "shares": 23.229,
-   "stake": 20.0,
-   "fee": 0.0278,
-   "askSize": 201.43,
-   "status": "won",
-   "settledAt": 1798357226.3251789,
-   "pnl": 3.2012
-  },
   {
    "ts": 1798333845.7311985,
    "cid": "0x028c4e0bb00cd92dfa81b60d7c55df4894000b00000000000000000000000800",
@@ -717,6 +681,38 @@
    "stake": 20.0,
    "fee": 0.014,
    "askSize": 38.9,
+   "status": "open"
+  },
+  {
+   "ts": 1798435406.5487545,
+   "cid": "0x02464b34fe48758592e481e01a0d135962000b00000000000000000000000600",
+   "slug": "highest-temperature-in-tokyo-on-december-28-2026",
+   "icao": "RJTT",
+   "bucket": "11\u00b0C",
+   "rule": "late",
+   "maxSoFar": 10,
+   "localHour": 14.38,
+   "price": 0.83,
+   "shares": 24.096,
+   "stake": 20.0,
+   "fee": 0.034,
+   "askSize": 31.76,
+   "status": "open"
+  },
+  {
+   "ts": 1798435413.6898777,
+   "cid": "0x02372bbbf758a58dd4dae5779c6799d510000b00000000000000000000000600",
+   "slug": "highest-temperature-in-busan-on-december-28-2026",
+   "icao": "RKPK",
+   "bucket": "9\u00b0C",
+   "rule": "late",
+   "maxSoFar": 7,
+   "localHour": 14.38,
+   "price": 0.88,
+   "shares": 22.727,
+   "stake": 20.0,
+   "fee": 0.024,
+   "askSize": 25.92,
    "status": "open"
   }
  ],
