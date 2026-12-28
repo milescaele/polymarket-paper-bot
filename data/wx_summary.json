@@ -1,5 +1,5 @@
 {
- "generated": 1798495095.0380826,
+ "generated": 1798496999.1355636,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -9,38 +9,20 @@
   "lateHi": 0.95,
   "deadHi": 0.985
  },
- "settled": 67,
+ "settled": 68,
  "won": 61,
- "staked": 1340.0,
- "pnl": 35.54,
+ "staked": 1360.0,
+ "pnl": 15.53,
  "open": 13,
  "byRule": {
   "late": {
-   "n": 67,
+   "n": 68,
    "won": 61,
-   "staked": 1340.0,
-   "pnl": 35.48
+   "staked": 1360.0,
+   "pnl": 15.46
   }
  },
  "recent": [
-  {
-   "ts": 1798381856.857972,
-   "cid": "0x0224dfd038201e0c35bf731979cb52e386000b00000000000000000000000900",
-   "slug": "highest-temperature-in-london-on-december-27-2026",
-   "icao": "EGLC",
-   "bucket": "13\u00b0C",
-   "rule": "late",
-   "maxSoFar": 11,
-   "localHour": 14.5,
-   "price": 0.861,
-   "shares": 23.229,
-   "stake": 20.0,
-   "fee": 0.0278,
-   "askSize": 43.65,
-   "status": "won",
-   "settledAt": 1798420921.2550566,
-   "pnl": 3.2012
-  },
   {
    "ts": 1798382491.6087866,
    "cid": "0x02a4f7b17ae853a55c1c470f01745e839b000b00000000000000000000000600",
@@ -523,7 +505,9 @@
    "stake": 20.0,
    "fee": 0.018,
    "askSize": 30.0,
-   "status": "open"
+   "status": "lost",
+   "settledAt": 1798496045.7972054,
+   "pnl": -20.018
   },
   {
    "ts": 1798462993.0954278,
@@ -716,7 +700,23 @@
    "fee": 0.014,
    "askSize": 74.19,
    "status": "open"
+  },
+  {
+   "ts": 1798495558.2276454,
+   "cid": "0x029fb005f9a687dca8db833ad83b549126000b00000000000000000000000600",
+   "slug": "highest-temperature-in-san-francisco-on-december-28-2026",
+   "icao": "KSFO",
+   "bucket": "56\u00b0F to 57\u00b0F",
+   "rule": "late",
+   "maxSoFar": 55,
+   "localHour": 14.08,
+   "price": 0.91,
+   "shares": 21.978,
+   "stake": 20.0,
+   "fee": 0.018,
+   "askSize": 31.0,
+   "status": "open"
   }
  ],
- "events": 125
+ "events": 123
 }
