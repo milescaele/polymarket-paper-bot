@@ -1,5 +1,5 @@
 {
- "generated": 1798445662.695757,
+ "generated": 1798447352.7479463,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 48,
  "staked": 1020.0,
  "pnl": 63.36,
- "open": 15,
+ "open": 16,
  "byRule": {
   "late": {
    "n": 51,
@@ -23,24 +23,6 @@
   }
  },
  "recent": [
-  {
-   "ts": 1798351323.6458037,
-   "cid": "0x02eb7e3d2d5aaf21193589b7fbdcd4822f000b00000000000000000000000700",
-   "slug": "highest-temperature-in-guangzhou-on-december-27-2026",
-   "icao": "ZGGG",
-   "bucket": "16\u00b0C",
-   "rule": "late",
-   "maxSoFar": 14,
-   "localHour": 14.03,
-   "price": 0.93,
-   "shares": 21.505,
-   "stake": 20.0,
-   "fee": 0.014,
-   "askSize": 76.0,
-   "status": "won",
-   "settledAt": 1798390882.2110598,
-   "pnl": 1.491
-  },
   {
    "ts": 1798351912.8798728,
    "cid": "0x02c78a6a264d943dccb66cfa74b0fcd70f000b00000000000000000000000600",
@@ -712,7 +694,23 @@
    "fee": 0.0182,
    "askSize": 41.96,
    "status": "open"
+  },
+  {
+   "ts": 1798446790.4498138,
+   "cid": "0x025e483c50c6bd1646f10f89472d9d69b6000b00000000000000000000000400",
+   "slug": "highest-temperature-in-lucknow-on-december-28-2026",
+   "icao": "VILK",
+   "bucket": "24\u00b0C",
+   "rule": "late",
+   "maxSoFar": 21,
+   "localHour": 14.05,
+   "price": 0.93,
+   "shares": 21.505,
+   "stake": 20.0,
+   "fee": 0.014,
+   "askSize": 80.0,
+   "status": "open"
   }
  ],
- "events": 140
+ "events": 139
 }
