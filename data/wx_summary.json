@@ -1,5 +1,5 @@
 {
- "generated": 1798443223.2538335,
+ "generated": 1798445662.695757,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -9,38 +9,20 @@
   "lateHi": 0.95,
   "deadHi": 0.985
  },
- "settled": 48,
- "won": 46,
- "staked": 960.0,
- "pnl": 80.93,
- "open": 17,
+ "settled": 51,
+ "won": 48,
+ "staked": 1020.0,
+ "pnl": 63.36,
+ "open": 15,
  "byRule": {
   "late": {
-   "n": 48,
-   "won": 46,
-   "staked": 960.0,
-   "pnl": 80.89
+   "n": 51,
+   "won": 48,
+   "staked": 1020.0,
+   "pnl": 63.32
   }
  },
  "recent": [
-  {
-   "ts": 1798351317.9356573,
-   "cid": "0x026444f606929e2b7925682ba46e10fdf0000b00000000000000000000000600",
-   "slug": "highest-temperature-in-busan-on-december-27-2026",
-   "icao": "RKPK",
-   "bucket": "3\u00b0C",
-   "rule": "late",
-   "maxSoFar": 2,
-   "localHour": 15.02,
-   "price": 0.91,
-   "shares": 21.978,
-   "stake": 20.0,
-   "fee": 0.018,
-   "askSize": 26.79,
-   "status": "won",
-   "settledAt": 1798386053.9394896,
-   "pnl": 1.96
-  },
   {
    "ts": 1798351323.6458037,
    "cid": "0x02eb7e3d2d5aaf21193589b7fbdcd4822f000b00000000000000000000000700",
@@ -415,7 +397,9 @@
    "stake": 20.0,
    "fee": 0.0134,
    "askSize": 23.54,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798443753.2551947,
+   "pnl": 1.4226
   },
   {
    "ts": 1798401758.720681,
@@ -449,7 +433,9 @@
    "stake": 20.0,
    "fee": 0.01,
    "askSize": 38.23,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798443753.2552276,
+   "pnl": 1.043
   },
   {
    "ts": 1798402931.631717,
@@ -465,7 +451,9 @@
    "stake": 20.0,
    "fee": 0.03,
    "askSize": 33.32,
-   "status": "open"
+   "status": "lost",
+   "settledAt": 1798443753.2552319,
+   "pnl": -20.03
   },
   {
    "ts": 1798409008.3096015,
@@ -708,7 +696,23 @@
    "fee": 0.01,
    "askSize": 25.0,
    "status": "open"
+  },
+  {
+   "ts": 1798444375.3988047,
+   "cid": "0x02d76f2f8cc618467e20c1459d70968f6e000b00000000000000000000000700",
+   "slug": "highest-temperature-in-wuhan-on-december-28-2026",
+   "icao": "ZHHH",
+   "bucket": "13\u00b0C",
+   "rule": "late",
+   "maxSoFar": 12,
+   "localHour": 15.87,
+   "price": 0.909,
+   "shares": 22.002,
+   "stake": 20.0,
+   "fee": 0.0182,
+   "askSize": 41.96,
+   "status": "open"
   }
  ],
- "events": 144
+ "events": 140
 }
