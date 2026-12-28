@@ -16,8 +16,13 @@ from datetime import datetime, timezone
 S = requests.Session(); G = 'https://gamma-api.polymarket.com'; C = 'https://clob.polymarket.com'
 DATA = 'data'; STATE = f'{DATA}/harvest_state.json'
 TAGS = ['tennis', 'esports', 'nba', 'nfl', 'nhl', 'soccer', 'ncaab', 'cfb']
-CFG = dict(stake=20.0, lo=0.90, hi=0.97, afterHours=2.5, maxHours=12)
+CFG = dict(stake=20.0, lo=0.90, hi=0.97, afterHours=2.5, maxHours=12, maxSum=1.06)
+# Dec 28 lab: the backtest used midpoints, so a 90c+ ask only counts when the other side's ask agrees (ask + other ask
+# <= maxSum, i.e. the bid is within ~6c). Live Dec 26-28: all 4 losses (UTR tennis) had no other ask or a sum of 1.10-1.69;
+# the 30 settled bets with a coherent book went 30-0. Incoherent signals are still recorded as shadow bets (shadow=True)
+# so the filter keeps being tested out of sample; shadows stay out of the main totals.
 now = time.time
+FILTER_TS = 1798432200  # 2026-12-28 04:30 UTC, when maxSum went live
 def ts(x):
     m = re.match(r'(\d{4}-\d\d-\d\d)[ T](\d\d:\d\d:\d\d)', x or '')
     return datetime.strptime(m.group(1) + ' ' + m.group(2), '%Y-%m-%d %H:%M:%S').replace(tzinfo=timezone.utc).timestamp() if m else None
@@ -63,8 +68,11 @@ def scan():
                 p, size = a
                 if cfg['lo'] <= p <= cfg['hi'] and size * p >= cfg['stake']:
                     sh = cfg['stake'] / p; fee = round(sh * m['fee'] * p * (1 - p), 4)
-                    st['bets'].append(dict(ts=t, cid=cid, tag=m['tag'], q=m['q'][:100], slug=m['slug'], side=m['outs'][i], idx=i, price=p, shares=round(sh, 3), stake=cfg['stake'],
-                                           fee=fee, hoursIn=round((t - m['start']) / 3600, 2), askSize=size, other=asks[1 - i][0] if asks[1 - i] else None, status='open'))
+                    other = asks[1 - i][0] if asks[1 - i] else None
+                    b = dict(ts=t, cid=cid, tag=m['tag'], q=m['q'][:100], slug=m['slug'], side=m['outs'][i], idx=i, price=p, shares=round(sh, 3), stake=cfg['stake'],
+                             fee=fee, hoursIn=round((t - m['start']) / 3600, 2), askSize=size, other=other, status='open')
+                    if other is None or p + other > cfg.get('maxSum', 9): b['shadow'] = True
+                    st['bets'].append(b)
                     break
 def settle():
     open_ = [b for b in st['bets'] if b['status'] == 'open']
@@ -82,14 +90,19 @@ def settle():
             if op[b['idx']] not in ('0', '1'): continue
             won = op[b['idx']] == '1'
             b.update(status='won' if won else 'lost', settledAt=now(), pnl=round((b['shares'] if won else 0) - b['stake'] - b['fee'], 4))
+def tally(bs):
+    d = [b for b in bs if b['status'] in ('won', 'lost')]
+    return dict(n=len(d), won=sum(b['status'] == 'won' for b in d), staked=round(sum(b['stake'] for b in d), 2), pnl=round(sum(b['pnl'] for b in d), 2),
+                open=sum(b['status'] == 'open' for b in bs))
 def summary():
-    done = [b for b in st['bets'] if b['status'] in ('won', 'lost')]
+    done = [b for b in st['bets'] if b['status'] in ('won', 'lost') and not b.get('shadow')]
     by = {}
     for b in done:
         x = by.setdefault(b['tag'], dict(n=0, won=0, staked=0.0, pnl=0.0)); x['n'] += 1; x['won'] += b['status'] == 'won'; x['staked'] += b['stake']; x['pnl'] = round(x['pnl'] + b['pnl'], 2)
     return dict(generated=now(), started=st['started'], cfg=cfg, settled=len(done), won=sum(b['status'] == 'won' for b in done),
-                staked=round(sum(b['stake'] for b in done), 2), pnl=round(sum(b['pnl'] for b in done), 2), open=sum(b['status'] == 'open' for b in st['bets']),
-                byTag=by, recent=st['bets'][-40:], watching=len(WATCH))
+                staked=round(sum(b['stake'] for b in done), 2), pnl=round(sum(b['pnl'] for b in done), 2), open=sum(b['status'] == 'open' and not b.get('shadow') for b in st['bets']),
+                byTag=by, shadow=tally([b for b in st['bets'] if b.get('shadow')]),
+                sinceFilter=tally([b for b in st['bets'] if not b.get('shadow') and b['ts'] >= FILTER_TS]), recent=st['bets'][-40:], watching=len(WATCH))
 def save():
     st['log'] = st['log'][-200:]; json.dump(st, open(STATE, 'w'), separators=(',', ':')); json.dump(summary(), open(f'{DATA}/harvest_summary.json', 'w'), indent=1)
 def git(*a): return subprocess.run(['git', *a], capture_output=True, text=True)
