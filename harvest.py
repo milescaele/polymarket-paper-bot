@@ -15,7 +15,8 @@ import os, sys, json, time, re, subprocess, requests, concurrent.futures as cf
 from datetime import datetime, timezone
 S = requests.Session(); G = 'https://gamma-api.polymarket.com'; C = 'https://clob.polymarket.com'
 DATA = 'data'; STATE = f'{DATA}/harvest_state.json'
-TAGS = ['tennis', 'esports', 'nba', 'nfl', 'nhl', 'soccer', 'ncaab', 'cfb']
+TAGS = [  # tennis removed Dec 28: live record 6-5 at 90-94c (-$93 on $220), mostly UTR/ITF matches; the midpoint backtest did not hold at real asks
+        'esports', 'nba', 'nfl', 'nhl', 'soccer', 'ncaab', 'cfb']
 CFG = dict(stake=20.0, lo=0.90, hi=0.97, afterHours=2.5, maxHours=12, maxSum=1.06)
 # Dec 28 lab: the backtest used midpoints, so a 90c+ ask only counts when the other side's ask agrees (ask + other ask
 # <= maxSum, i.e. the bid is within ~6c). Live Dec 26-28: all 4 losses (UTR tennis) had no other ask or a sum of 1.10-1.69;
