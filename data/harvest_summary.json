@@ -1,5 +1,5 @@
 {
- "generated": 1798430502.9991107,
+ "generated": 1798432420.4909277,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -12,7 +12,7 @@
  "won": 31,
  "staked": 700.0,
  "pnl": -38.88,
- "open": 5,
+ "open": 7,
  "byTag": {
   "tennis": {
    "n": 9,
@@ -52,44 +52,6 @@
   }
  },
  "recent": [
-  {
-   "ts": 1798282254.3767169,
-   "cid": "0x012050c2bdf15734d5e4c4ac7f38513e3d000000000000000000000000000000",
-   "tag": "tennis",
-   "q": "UTR: Rena Tanaka vs. Junri Namigata",
-   "slug": "utr-tanaka-namigat-2026-12-26",
-   "side": "Rena Tanaka",
-   "idx": 0,
-   "price": 0.94,
-   "shares": 21.277,
-   "stake": 20.0,
-   "fee": 0.06,
-   "hoursIn": 9.02,
-   "askSize": 25.42,
-   "other": 0.33,
-   "status": "won",
-   "settledAt": 1798340367.6262972,
-   "pnl": 1.217
-  },
-  {
-   "ts": 1798285494.380162,
-   "cid": "0x017aa96a5c7ebdad0ff79d08ac7e22b65e000000000000000000000000000000",
-   "tag": "tennis",
-   "q": "UTR: Jesse de Jager vs. Riku Nakamoto",
-   "slug": "utr-dejager-nakamot-2026-12-26",
-   "side": "Riku Nakamoto",
-   "idx": 1,
-   "price": 0.94,
-   "shares": 21.277,
-   "stake": 20.0,
-   "fee": 0.06,
-   "hoursIn": 10.58,
-   "askSize": 40.0,
-   "other": 0.75,
-   "status": "lost",
-   "settledAt": 1798342527.6023607,
-   "pnl": -20.06
-  },
   {
    "ts": 1798287414.3821795,
    "cid": "0x019f6e5b989be37bce963d90186f138f5d000000000000000000000000000000",
@@ -801,7 +763,41 @@
    "status": "won",
    "settledAt": 1798417763.4060175,
    "pnl": 0.773
+  },
+  {
+   "ts": 1798430963.8864233,
+   "cid": "0x016bdfeab14e42771c06ef8c52cd2ce647000000000000000000000000000000",
+   "tag": "tennis",
+   "q": "M25 Bali: Ryotaro Taguchi vs Tin Chen",
+   "slug": "itf-taguch1-chen10-2026-12-28",
+   "side": "Ryotaro Taguchi",
+   "idx": 0,
+   "price": 0.945,
+   "shares": 21.164,
+   "stake": 20.0,
+   "fee": 0.055,
+   "hoursIn": 2.51,
+   "askSize": 160.0,
+   "other": 0.072,
+   "status": "open"
+  },
+  {
+   "ts": 1798431083.7379284,
+   "cid": "0x0189225b6a49875ad890eba86b905c4341000000000000000000000000000000",
+   "tag": "tennis",
+   "q": "M25 Bali: Egor Agafonov vs Arjun Mehrotra",
+   "slug": "itf-agafon1-mehrot1-2026-12-28",
+   "side": "Egor Agafonov",
+   "idx": 0,
+   "price": 0.93,
+   "shares": 21.505,
+   "stake": 20.0,
+   "fee": 0.07,
+   "hoursIn": 2.5,
+   "askSize": 194.86,
+   "other": 0.16,
+   "status": "open"
   }
  ],
- "watching": 1037
+ "watching": 1035
 }
