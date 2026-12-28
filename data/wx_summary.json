@@ -1,5 +1,5 @@
 {
- "generated": 1798456052.8264768,
+ "generated": 1798458240.8672533,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 52,
  "staked": 1100.0,
  "pnl": 69.11,
- "open": 12,
+ "open": 13,
  "byRule": {
   "late": {
    "n": 55,
@@ -23,24 +23,6 @@
   }
  },
  "recent": [
-  {
-   "ts": 1798351912.8798728,
-   "cid": "0x02c78a6a264d943dccb66cfa74b0fcd70f000b00000000000000000000000600",
-   "slug": "highest-temperature-in-shenzhen-on-december-27-2026",
-   "icao": "ZGSZ",
-   "bucket": "16\u00b0C",
-   "rule": "late",
-   "maxSoFar": 14,
-   "localHour": 14.18,
-   "price": 0.94,
-   "shares": 21.277,
-   "stake": 20.0,
-   "fee": 0.012,
-   "askSize": 35.84,
-   "status": "won",
-   "settledAt": 1798390882.2110631,
-   "pnl": 1.265
-  },
   {
    "ts": 1798351978.1852617,
    "cid": "0x027b2ffdc46dd95926dffa1f5d40741c66000b00000000000000000000000500",
@@ -717,6 +699,22 @@
    "stake": 20.0,
    "fee": 0.014,
    "askSize": 80.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798456414.2596521,
+   "cid": "0x020c76dba84cd7dba406ef0cf80ffc48cf000b00000000000000000000000500",
+   "slug": "highest-temperature-in-istanbul-on-december-28-2026",
+   "icao": "LTFM",
+   "bucket": "7\u00b0C",
+   "rule": "late",
+   "maxSoFar": 6,
+   "localHour": 14.22,
+   "price": 0.91,
+   "shares": 21.978,
+   "stake": 20.0,
+   "fee": 0.018,
+   "askSize": 30.0,
    "status": "open"
   }
  ],
