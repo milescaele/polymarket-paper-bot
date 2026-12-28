@@ -1,5 +1,5 @@
 {
- "generated": 1798415626.491431,
+ "generated": 1798417567.5829964,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -9,38 +9,20 @@
   "lateHi": 0.95,
   "deadHi": 0.985
  },
- "settled": 34,
- "won": 32,
- "staked": 680.0,
- "pnl": 38.9,
- "open": 20,
+ "settled": 42,
+ "won": 40,
+ "staked": 840.0,
+ "pnl": 66.34,
+ "open": 13,
  "byRule": {
   "late": {
-   "n": 34,
-   "won": 32,
-   "staked": 680.0,
-   "pnl": 38.88
+   "n": 42,
+   "won": 40,
+   "staked": 840.0,
+   "pnl": 66.31
   }
  },
  "recent": [
-  {
-   "ts": 1798315215.3820782,
-   "cid": "0x02a0beeeada60655f0d1e428c12f488150000b00000000000000000000000700",
-   "slug": "highest-temperature-in-chicago-on-december-26-2026",
-   "icao": "KORD",
-   "bucket": "46\u00b0F to 47\u00b0F",
-   "rule": "late",
-   "maxSoFar": 44,
-   "localHour": 14.0,
-   "price": 0.948,
-   "shares": 21.097,
-   "stake": 20.0,
-   "fee": 0.0104,
-   "askSize": 35.63,
-   "status": "won",
-   "settledAt": 1798357226.3251517,
-   "pnl": 1.0866
-  },
   {
    "ts": 1798317668.217535,
    "cid": "0x02e47322fe786cc888c3a0f4e00075105f000b00000000000000000000000800",
@@ -397,7 +379,9 @@
    "stake": 20.0,
    "fee": 0.044,
    "askSize": 43.89,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798416120.789069,
+   "pnl": 5.597
   },
   {
    "ts": 1798376519.5334964,
@@ -413,7 +397,9 @@
    "stake": 20.0,
    "fee": 0.0102,
    "askSize": 25.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798416120.7890816,
+   "pnl": 1.0648
   },
   {
    "ts": 1798376519.9872928,
@@ -429,7 +415,9 @@
    "stake": 20.0,
    "fee": 0.016,
    "askSize": 54.27,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798416120.7890844,
+   "pnl": 1.723
   },
   {
    "ts": 1798377081.2347054,
@@ -445,7 +433,9 @@
    "stake": 20.0,
    "fee": 0.042,
    "askSize": 28.51,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798416120.7890866,
+   "pnl": 5.274
   },
   {
    "ts": 1798377104.092145,
@@ -461,7 +451,9 @@
    "stake": 20.0,
    "fee": 0.058,
    "askSize": 60.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798416120.789088,
+   "pnl": 8.111
   },
   {
    "ts": 1798377701.0822906,
@@ -477,7 +469,9 @@
    "stake": 20.0,
    "fee": 0.0102,
    "askSize": 25.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798416120.7890892,
+   "pnl": 1.0648
   },
   {
    "ts": 1798381856.857972,
@@ -509,7 +503,9 @@
    "stake": 20.0,
    "fee": 0.03,
    "askSize": 28.79,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798416120.7890913,
+   "pnl": 3.499
   },
   {
    "ts": 1798393399.4170635,
@@ -669,7 +665,9 @@
    "stake": 20.0,
    "fee": 0.0106,
    "askSize": 40.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798416120.789095,
+   "pnl": 1.1084
   },
   {
    "ts": 1798409605.052685,
@@ -702,7 +700,23 @@
    "fee": 0.014,
    "askSize": 50.0,
    "status": "open"
+  },
+  {
+   "ts": 1798416188.9331322,
+   "cid": "0x027b4aa1aabebd69099aac7cec1b70318b000b00000000000000000000000500",
+   "slug": "highest-temperature-in-san-francisco-on-december-27-2026",
+   "icao": "KSFO",
+   "bucket": "56\u00b0F to 57\u00b0F",
+   "rule": "late",
+   "maxSoFar": 54,
+   "localHour": 16.05,
+   "price": 0.93,
+   "shares": 21.505,
+   "stake": 20.0,
+   "fee": 0.014,
+   "askSize": 26.42,
+   "status": "open"
   }
  ],
- "events": 120
+ "events": 114
 }
