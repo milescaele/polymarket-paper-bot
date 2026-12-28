@@ -1,5 +1,5 @@
 {
- "generated": 1798447655.9494925,
+ "generated": 1798449826.9982917,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -9,17 +9,17 @@
   "lateHi": 0.95,
   "deadHi": 0.985
  },
- "settled": 51,
- "won": 48,
- "staked": 1020.0,
- "pnl": 63.36,
- "open": 16,
+ "settled": 55,
+ "won": 52,
+ "staked": 1100.0,
+ "pnl": 69.11,
+ "open": 12,
  "byRule": {
   "late": {
-   "n": 51,
-   "won": 48,
-   "staked": 1020.0,
-   "pnl": 63.32
+   "n": 55,
+   "won": 52,
+   "staked": 1100.0,
+   "pnl": 69.06
   }
  },
  "recent": [
@@ -451,7 +451,9 @@
    "stake": 20.0,
    "fee": 0.016,
    "askSize": 47.69,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798449777.046003,
+   "pnl": 1.723
   },
   {
    "ts": 1798409566.3618486,
@@ -485,7 +487,9 @@
    "stake": 20.0,
    "fee": 0.01,
    "askSize": 28.31,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798449777.046016,
+   "pnl": 1.043
   },
   {
    "ts": 1798410190.9385104,
@@ -501,7 +505,9 @@
    "stake": 20.0,
    "fee": 0.014,
    "askSize": 50.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798449777.046019,
+   "pnl": 1.491
   },
   {
    "ts": 1798416188.9331322,
@@ -517,7 +523,9 @@
    "stake": 20.0,
    "fee": 0.014,
    "askSize": 26.42,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798449777.0460217,
+   "pnl": 1.491
   },
   {
    "ts": 1798434175.1852648,
@@ -712,5 +720,5 @@
    "status": "open"
   }
  ],
- "events": 139
+ "events": 136
 }
