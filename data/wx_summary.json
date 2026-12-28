@@ -1,5 +1,5 @@
 {
- "generated": 1798486136.0976658,
+ "generated": 1798488543.265491,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -9,38 +9,20 @@
   "lateHi": 0.95,
   "deadHi": 0.985
  },
- "settled": 66,
- "won": 60,
- "staked": 1320.0,
- "pnl": 34.05,
+ "settled": 67,
+ "won": 61,
+ "staked": 1340.0,
+ "pnl": 35.54,
  "open": 10,
  "byRule": {
   "late": {
-   "n": 66,
-   "won": 60,
-   "staked": 1320.0,
-   "pnl": 33.99
+   "n": 67,
+   "won": 61,
+   "staked": 1340.0,
+   "pnl": 35.48
   }
  },
  "recent": [
-  {
-   "ts": 1798376519.9872928,
-   "cid": "0x02a4f7b17ae853a55c1c470f01745e839b000b00000000000000000000000700",
-   "slug": "highest-temperature-in-madrid-on-december-27-2026",
-   "icao": "LEMD",
-   "bucket": "15\u00b0C",
-   "rule": "late",
-   "maxSoFar": 11,
-   "localHour": 14.02,
-   "price": 0.92,
-   "shares": 21.739,
-   "stake": 20.0,
-   "fee": 0.016,
-   "askSize": 54.27,
-   "status": "won",
-   "settledAt": 1798416120.7890844,
-   "pnl": 1.723
-  },
   {
    "ts": 1798377081.2347054,
    "cid": "0x02aa36a3f20452a380a234148a7d9c1d6c000b00000000000000000000000600",
@@ -577,7 +559,9 @@
    "stake": 20.0,
    "fee": 0.014,
    "askSize": 80.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798486445.2266023,
+   "pnl": 1.491
   },
   {
    "ts": 1798456414.2596521,
@@ -722,7 +706,23 @@
    "fee": 0.012,
    "askSize": 23.9,
    "status": "open"
+  },
+  {
+   "ts": 1798487665.1568024,
+   "cid": "0x0232d7c239d57d75b7eab7c563e88d3c22000b00000000000000000000000200",
+   "slug": "highest-temperature-in-miami-on-december-28-2026",
+   "icao": "KMIA",
+   "bucket": "68\u00b0F to 69\u00b0F",
+   "rule": "late",
+   "maxSoFar": 67,
+   "localHour": 14.9,
+   "price": 0.94,
+   "shares": 21.277,
+   "stake": 20.0,
+   "fee": 0.012,
+   "askSize": 33.32,
+   "status": "open"
   }
  ],
- "events": 129
+ "events": 127
 }
