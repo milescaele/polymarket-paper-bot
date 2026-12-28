@@ -1,5 +1,5 @@
 {
- "generated": 1798488543.265491,
+ "generated": 1798490882.016828,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 61,
  "staked": 1340.0,
  "pnl": 35.54,
- "open": 10,
+ "open": 12,
  "byRule": {
   "late": {
    "n": 67,
@@ -23,42 +23,6 @@
   }
  },
  "recent": [
-  {
-   "ts": 1798377081.2347054,
-   "cid": "0x02aa36a3f20452a380a234148a7d9c1d6c000b00000000000000000000000600",
-   "slug": "highest-temperature-in-milan-on-december-27-2026",
-   "icao": "LIMC",
-   "bucket": "11\u00b0C",
-   "rule": "late",
-   "maxSoFar": 8,
-   "localHour": 14.18,
-   "price": 0.79,
-   "shares": 25.316,
-   "stake": 20.0,
-   "fee": 0.042,
-   "askSize": 28.51,
-   "status": "won",
-   "settledAt": 1798416120.7890866,
-   "pnl": 5.274
-  },
-  {
-   "ts": 1798377104.092145,
-   "cid": "0x02238309be8f35ee5884945cb547d2b6ab000b00000000000000000000000600",
-   "slug": "highest-temperature-in-warsaw-on-december-27-2026",
-   "icao": "EPWA",
-   "bucket": "6\u00b0C",
-   "rule": "late",
-   "maxSoFar": 4,
-   "localHour": 14.18,
-   "price": 0.71,
-   "shares": 28.169,
-   "stake": 20.0,
-   "fee": 0.058,
-   "askSize": 60.0,
-   "status": "won",
-   "settledAt": 1798416120.789088,
-   "pnl": 8.111
-  },
   {
    "ts": 1798377701.0822906,
    "cid": "0x02aa36a3f20452a380a234148a7d9c1d6c000b00000000000000000000000700",
@@ -721,6 +685,38 @@
    "stake": 20.0,
    "fee": 0.012,
    "askSize": 33.32,
+   "status": "open"
+  },
+  {
+   "ts": 1798488904.9053552,
+   "cid": "0x025ee2836e3c4af97b27fd772c0bb8a3d1000b00000000000000000000000900",
+   "slug": "highest-temperature-in-mexico-city-on-december-28-2026",
+   "icao": "MMMX",
+   "bucket": "23\u00b0C",
+   "rule": "late",
+   "maxSoFar": 21,
+   "localHour": 14.25,
+   "price": 0.87,
+   "shares": 22.989,
+   "stake": 20.0,
+   "fee": 0.026,
+   "askSize": 35.38,
+   "status": "open"
+  },
+  {
+   "ts": 1798489470.624335,
+   "cid": "0x028c13fcb4f49052e17023b960b5e20959000b00000000000000000000000700",
+   "slug": "highest-temperature-in-dallas-on-december-28-2026",
+   "icao": "KDAL",
+   "bucket": "62\u00b0F to 63\u00b0F",
+   "rule": "late",
+   "maxSoFar": 61,
+   "localHour": 14.4,
+   "price": 0.85,
+   "shares": 23.529,
+   "stake": 20.0,
+   "fee": 0.03,
+   "askSize": 28.74,
    "status": "open"
   }
  ],
