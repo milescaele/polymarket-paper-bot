@@ -1,5 +1,5 @@
 {
- "generated": 1798441022.5395837,
+ "generated": 1798443223.2538335,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 46,
  "staked": 960.0,
  "pnl": 80.93,
- "open": 15,
+ "open": 17,
  "byRule": {
   "late": {
    "n": 48,
@@ -23,42 +23,6 @@
   }
  },
  "recent": [
-  {
-   "ts": 1798350676.996904,
-   "cid": "0x02069b44312f38fd5c5bf5ff8a8b628936000b00000000000000000000000600",
-   "slug": "highest-temperature-in-seoul-on-december-27-2026",
-   "icao": "RKSI",
-   "bucket": "4\u00b0C",
-   "rule": "late",
-   "maxSoFar": -3,
-   "localHour": 14.85,
-   "price": 0.95,
-   "shares": 21.053,
-   "stake": 20.0,
-   "fee": 0.01,
-   "askSize": 122.0,
-   "status": "won",
-   "settledAt": 1798386053.9394875,
-   "pnl": 1.043
-  },
-  {
-   "ts": 1798351295.3260508,
-   "cid": "0x0220584a16a952cc5617bbed59599c1aee000b00000000000000000000000700",
-   "slug": "highest-temperature-in-beijing-on-december-27-2026",
-   "icao": "ZBAA",
-   "bucket": "5\u00b0C",
-   "rule": "late",
-   "maxSoFar": 3,
-   "localHour": 14.02,
-   "price": 0.95,
-   "shares": 21.053,
-   "stake": 20.0,
-   "fee": 0.01,
-   "askSize": 90.52,
-   "status": "won",
-   "settledAt": 1798390882.2110465,
-   "pnl": 1.043
-  },
   {
    "ts": 1798351317.9356573,
    "cid": "0x026444f606929e2b7925682ba46e10fdf0000b00000000000000000000000600",
@@ -712,7 +676,39 @@
    "fee": 0.038,
    "askSize": 36.9,
    "status": "open"
+  },
+  {
+   "ts": 1798441406.4489863,
+   "cid": "0x02438b7a8627a4cafe22e7402b787444db000b00000000000000000000000200",
+   "slug": "highest-temperature-in-chongqing-on-december-28-2026",
+   "icao": "ZUCK",
+   "bucket": "9\u00b0C",
+   "rule": "late",
+   "maxSoFar": 8,
+   "localHour": 15.05,
+   "price": 0.86,
+   "shares": 23.256,
+   "stake": 20.0,
+   "fee": 0.028,
+   "askSize": 34.28,
+   "status": "open"
+  },
+  {
+   "ts": 1798441983.934202,
+   "cid": "0x020fe5ed7e7f2eb5af01767d7ba5e509f5000b00000000000000000000000500",
+   "slug": "highest-temperature-in-chengdu-on-december-28-2026",
+   "icao": "ZUUU",
+   "bucket": "11\u00b0C",
+   "rule": "late",
+   "maxSoFar": 10,
+   "localHour": 15.22,
+   "price": 0.95,
+   "shares": 21.053,
+   "stake": 20.0,
+   "fee": 0.01,
+   "askSize": 25.0,
+   "status": "open"
   }
  ],
- "events": 138
+ "events": 144
 }
