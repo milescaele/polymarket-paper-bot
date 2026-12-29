@@ -4,16 +4,18 @@ These markets settle on the airport's METAR readings, which anyone can read live
 buys NO, at the real best ask with enough size resting there, on temperature buckets the day can no longer (or very likely
 won't) reach:
   dead:  the bucket's top is already below today's high so far (it cannot win)            NO ask <= 0.985
-  late:  after 14:00 local, the bucket starts 1+ degree above today's high so far           NO ask 0.70-0.95
+  late2: after 14:00 local, the bucket starts 1+ degree above today's high so far, the reading has fallen 0.5C (0.9F)+ below
+         that high (the peak has passed) and Open-Meteo's hourly forecast for the rest of today stays 0.5C+ under the bucket  NO ask 0.70-0.95
+  (the old 'late' rule, without the last two checks, went 70-10 and -$24 by Dec 29; it is kept as unstaked 'late-shadow' bets)
 The Dec 1-25 backtest on price-history midpoints: 'late' NO won 88.5% at an average 85c (+3.6% a bet, both halves positive);
 'dead' buckets were rare but sometimes still priced well below $1. Midpoints may not be buyable; this tests the real asks.
 Usage: python3 wx_bot.py MINUTES [--no-git]
 """
-import os, sys, json, re, time, subprocess, requests, zoneinfo
+import os, sys, json, re, time, math, subprocess, requests, zoneinfo
 from datetime import datetime, timezone
 S = requests.Session(); G = 'https://gamma-api.polymarket.com'; C = 'https://clob.polymarket.com'
 DATA = 'data'; STATE = f'{DATA}/wx_state.json'
-CFG = dict(stake=20.0, lateHour=14, lateGap=1, lateLo=0.70, lateHi=0.95, deadHi=0.985)
+CFG = dict(stake=20.0, lateHour=14, lateGap=1, lateLo=0.70, lateHi=0.95, deadHi=0.985, coolC=0.5, fcMarginC=0.5)
 now = time.time
 st = json.load(open(STATE)) if os.path.exists(STATE) else dict(started=now(), cfg=CFG, bets=[], log=[], stations={})
 cfg = {**CFG, **st.get('cfg', {})}; st['cfg'] = cfg
@@ -75,31 +77,53 @@ def scan():
         try: day = datetime.strptime(f"{e['day']} {lnow.year}", '%B %d %Y').date()
         except Exception: continue
         if day != lnow.date(): continue                       # only the market for today, local time
-        unit = e['mk'][0]['unit']; vals = []
-        # Dec 29: Celsius (non-US) cities went 50-9, -$43 while US F cities went 15-0, +$26. Several C losses were 3-5 degrees
-        # above our METAR high (Seoul -3 v 2C), which points at a station mismatch with the resolution source. Paused until checked.
-        if unit == 'C' and cfg.get('skipC', True): continue
+        unit = e['mk'][0]['unit']; k = 1.8 if unit == 'F' else 1.0; pts = []
         for o in obs:
             t = datetime.fromtimestamp(o['obsTime'], timezone.utc).astimezone(z)
             c = tempc(o)
             if c is None or t.date() != day: continue
-            vals.append(round(c) if unit == 'C' else round(c * 9 / 5 + 32))
-        if not vals: continue
-        M = max(vals); hr = lnow.hour + lnow.minute / 60
+            pts.append((t, c if unit == 'C' else c * 9 / 5 + 32))
+        if not pts: continue
+        pts.sort(); Mraw = max(v for _, v in pts); cur = pts[-1][1]
+        M = math.floor(Mraw + 0.5)                       # markets round half up, not Python's banker's rounding
+        hr = lnow.hour + lnow.minute / 60
+        # Dec 29 lesson (80 'late' bets, 70-10, -$24): all 10 losses were bought while the temperature was still AT the day's high;
+        # the 5 bought after it had started falling went 5-0. Seoul's loss was a front that warmed the evening from -3 to 2C.
+        # So the late rule now needs (a) the reading to have dropped coolC+ below the high and (b) the hourly forecast for the rest
+        # of today to stay below the bucket by a margin. Bets the old rule would have made are logged as shadow bets (no stake).
+        cooled = cur <= Mraw - cfg['coolC'] * k
+        fmax = fc_rest(sid, obs[0]['lat'], obs[0]['lon'], unit, z, lnow) if hr >= cfg['lateHour'] else None
         for m in e['mk']:
             if m['cid'] in held: continue
             rule = None
             if m['hi'] < M: rule, lo, hi = 'dead', 0.0, cfg['deadHi']
-            elif hr >= cfg['lateHour'] and m['lo'] - M >= cfg['lateGap']: rule, lo, hi = 'late', cfg['lateLo'], cfg['lateHi']
+            elif hr >= cfg['lateHour'] and m['lo'] - M >= cfg['lateGap']:
+                ok = cooled and fmax is not None and fmax < (m['lo'] - 0.5) - cfg['fcMarginC'] * k
+                rule, lo, hi = ('late2' if ok else 'late-shadow'), cfg['lateLo'], cfg['lateHi']
             if not rule: continue
             a = ask(m['no'])
             if not a: continue
             p, size = a
             if lo <= p <= hi and size * p >= cfg['stake']:
-                sh = cfg['stake'] / p
-                st['bets'].append(dict(ts=now(), cid=m['cid'], slug=e['slug'], icao=sid, bucket=m['title'], rule=rule, maxSoFar=M, localHour=round(hr, 2), price=p, shares=round(sh, 3),
+                sh = cfg['stake'] / p; shadow = rule == 'late-shadow'
+                st['bets'].append(dict(ts=now(), cid=m['cid'], slug=e['slug'], icao=sid, bucket=m['title'], rule=rule, maxSoFar=M, maxRaw=round(Mraw, 1), cur=round(cur, 1),
+                                       fcRest=None if fmax is None else round(fmax, 1), localHour=round(hr, 2), price=p, shares=round(sh, 3), shadow=shadow,
                                        stake=cfg['stake'], fee=round(sh * m['fee'] * p * (1 - p), 4), askSize=size, status='open'))
                 held.add(m['cid'])
+FC = {}
+def fc_rest(sid, lat, lon, unit, z, lnow):
+    """Highest hourly forecast temperature for the rest of today (local), from Open-Meteo. None if unavailable (then no late bet)."""
+    key = (sid, lnow.strftime('%Y-%m-%d %H'))
+    if key not in FC:
+        try:
+            r = S.get('https://api.open-meteo.com/v1/forecast', params=dict(latitude=lat, longitude=lon, hourly='temperature_2m', timezone=str(z), forecast_days=2,
+                      temperature_unit='fahrenheit' if unit == 'F' else 'celsius'), timeout=30).json()['hourly']
+            FC[key] = list(zip(r['time'], r['temperature_2m']))
+        except Exception: FC[key] = None
+    if not FC[key]: return None
+    day, h = lnow.strftime('%Y-%m-%d'), lnow.strftime('%Y-%m-%dT%H')
+    v = [t for ts, t in FC[key] if ts.startswith(day) and ts[:13] >= h and t is not None]
+    return max(v) if v else None
 def settle():
     op_ = [b for b in st['bets'] if b['status'] == 'open']
     for i in range(0, len(op_), 40):
@@ -119,8 +143,10 @@ def summary():
     d = [b for b in st['bets'] if b['status'] in ('won', 'lost')]; by = {}
     for b in d:
         x = by.setdefault(b['rule'], dict(n=0, won=0, staked=0.0, pnl=0.0)); x['n'] += 1; x['won'] += b['status'] == 'won'; x['staked'] += b['stake']; x['pnl'] = round(x['pnl'] + b['pnl'], 2)
-    return dict(generated=now(), started=st['started'], cfg=cfg, settled=len(d), won=sum(b['status'] == 'won' for b in d), staked=round(sum(b['stake'] for b in d), 2),
-                pnl=round(sum(b['pnl'] for b in d), 2), open=sum(b['status'] == 'open' for b in st['bets']), byRule=by, recent=st['bets'][-40:], events=len(EV))
+    real = [b for b in d if not b.get('shadow')]
+    return dict(generated=now(), started=st['started'], cfg=cfg, settled=len(real), won=sum(b['status'] == 'won' for b in real), staked=round(sum(b['stake'] for b in real), 2),
+                pnl=round(sum(b['pnl'] for b in real), 2), open=sum(b['status'] == 'open' and not b.get('shadow') for b in st['bets']), byRule=by,
+                shadowNote='late-shadow = bets the old late rule would have made; not counted in pnl', recent=st['bets'][-40:], events=len(EV))
 def save():
     st['log'] = st['log'][-200:]; json.dump(st, open(STATE, 'w'), separators=(',', ':')); json.dump(summary(), open(f'{DATA}/wx_summary.json', 'w'), indent=1)
 def git(*a): return subprocess.run(['git', *a], capture_output=True, text=True)
