@@ -1,5 +1,5 @@
 {
- "generated": 1798525184.7601554,
+ "generated": 1798527041.4693172,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -9,56 +9,20 @@
   "lateHi": 0.95,
   "deadHi": 0.985
  },
- "settled": 74,
- "won": 65,
- "staked": 1480.0,
- "pnl": -15.64,
- "open": 14,
+ "settled": 77,
+ "won": 67,
+ "staked": 1540.0,
+ "pnl": -31.72,
+ "open": 13,
  "byRule": {
   "late": {
-   "n": 74,
-   "won": 65,
-   "staked": 1480.0,
-   "pnl": -15.7
+   "n": 77,
+   "won": 67,
+   "staked": 1540.0,
+   "pnl": -31.78
   }
  },
  "recent": [
-  {
-   "ts": 1798402917.0358303,
-   "cid": "0x023627f021dac770161a6bb776ca21ca15000b00000000000000000000000500",
-   "slug": "highest-temperature-in-austin-on-december-27-2026",
-   "icao": "KAUS",
-   "bucket": "64\u00b0F to 65\u00b0F",
-   "rule": "late",
-   "maxSoFar": 62,
-   "localHour": 14.35,
-   "price": 0.95,
-   "shares": 21.053,
-   "stake": 20.0,
-   "fee": 0.01,
-   "askSize": 38.23,
-   "status": "won",
-   "settledAt": 1798443753.2552276,
-   "pnl": 1.043
-  },
-  {
-   "ts": 1798402931.631717,
-   "cid": "0x025a0a5bbb30ffcb50f14f4d5af467d2a3000b00000000000000000000000700",
-   "slug": "highest-temperature-in-mexico-city-on-december-27-2026",
-   "icao": "MMMX",
-   "bucket": "19\u00b0C",
-   "rule": "late",
-   "maxSoFar": 17,
-   "localHour": 14.37,
-   "price": 0.85,
-   "shares": 23.529,
-   "stake": 20.0,
-   "fee": 0.03,
-   "askSize": 33.32,
-   "status": "lost",
-   "settledAt": 1798443753.2552319,
-   "pnl": -20.03
-  },
   {
    "ts": 1798409008.3096015,
    "cid": "0x025ba9244217b967ec3a69e091ba1e6719000b00000000000000000000000500",
@@ -487,7 +451,9 @@
    "stake": 20.0,
    "fee": 0.052,
    "askSize": 69.29,
-   "status": "open"
+   "status": "lost",
+   "settledAt": 1798526761.5691712,
+   "pnl": -20.052
   },
   {
    "ts": 1798484729.2106311,
@@ -503,7 +469,9 @@
    "stake": 20.0,
    "fee": 0.024,
    "askSize": 56.19,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798526761.569185,
+   "pnl": 2.703
   },
   {
    "ts": 1798484759.7539005,
@@ -537,7 +505,9 @@
    "stake": 20.0,
    "fee": 0.012,
    "askSize": 33.32,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798526761.569189,
+   "pnl": 1.265
   },
   {
    "ts": 1798488904.9053552,
@@ -714,7 +684,39 @@
    "fee": 0.0178,
    "askSize": 32.46,
    "status": "open"
+  },
+  {
+   "ts": 1798526257.5836847,
+   "cid": "0x02b3d62b763f6bd7f764524781a1b71515000b00000000000000000000000200",
+   "slug": "highest-temperature-in-taipei-on-december-29-2026",
+   "icao": "RCSS",
+   "bucket": "20\u00b0C",
+   "rule": "late",
+   "maxSoFar": 18,
+   "localHour": 14.62,
+   "price": 0.88,
+   "shares": 22.727,
+   "stake": 20.0,
+   "fee": 0.024,
+   "askSize": 300.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798526259.9515102,
+   "cid": "0x029d5bcafe1cb191c301a45d6e9ffb186f000b00000000000000000000000600",
+   "slug": "highest-temperature-in-chongqing-on-december-29-2026",
+   "icao": "ZUCK",
+   "bucket": "11\u00b0C",
+   "rule": "late",
+   "maxSoFar": 10,
+   "localHour": 14.62,
+   "price": 0.81,
+   "shares": 24.691,
+   "stake": 20.0,
+   "fee": 0.038,
+   "askSize": 120.01,
+   "status": "open"
   }
  ],
- "events": 141
+ "events": 138
 }
