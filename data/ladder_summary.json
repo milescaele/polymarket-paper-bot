@@ -1,7 +1,7 @@
 {
- "generated": 1798558196.7109158,
+ "generated": 1798560086.8897808,
  "started": 1798519346.8423703,
- "days": 0.45,
+ "days": 0.472,
  "cfg": {
   "clip": 50,
   "maxInv": 150,
@@ -12,46 +12,20 @@
   "feeRate": 0.01,
   "rebate": 0.2
  },
- "quoting": 55,
- "fills": 75,
- "sharesFilled": 1302.4,
+ "quoting": 54,
+ "fills": 77,
+ "sharesFilled": 1329.4,
  "realised": 0,
- "unrealised": -33.95,
- "rebates": 0.36,
- "total": -33.59,
+ "unrealised": -32.66,
+ "rebates": 0.37,
+ "total": -32.29,
  "markout1h": {
-  "n": 49,
-  "avg": -0.0236
+  "n": 58,
+  "avg": -0.0184
  },
  "byCoin": {},
- "openInventory": 964.6,
+ "openInventory": 937.6,
  "recentFills": [
-  {
-   "ts": 1798544045,
-   "cid": "0x01aac33a54b260780f6524a0fccb385436000000000000000000000000000000",
-   "coin": "bit",
-   "q": "Will the price of Bitcoin be above $50,000 on January 2?",
-   "side": "bid",
-   "price": 0.3,
-   "n": 6.73,
-   "mid": 0.305,
-   "hrsLeft": 101.4,
-   "rebate": 0.0028,
-   "mo1h": -0.04
-  },
-  {
-   "ts": 1798544045,
-   "cid": "0x01aac33a54b260780f6524a0fccb385436000000000000000000000000000000",
-   "coin": "bit",
-   "q": "Will the price of Bitcoin be above $50,000 on January 2?",
-   "side": "bid",
-   "price": 0.3,
-   "n": 3.08,
-   "mid": 0.305,
-   "hrsLeft": 101.4,
-   "rebate": 0.0013,
-   "mo1h": -0.04
-  },
   {
    "ts": 1798541741,
    "cid": "0x0192db9e43966080552cfead5c151a0c64000000000000000000000000000000",
@@ -296,7 +270,8 @@
    "n": 5.0,
    "mid": 0.595,
    "hrsLeft": 26.5,
-   "rebate": 0.0024
+   "rebate": 0.0024,
+   "mo1h": 0.035
   },
   {
    "ts": 1798554668,
@@ -308,7 +283,8 @@
    "n": 30.0,
    "mid": 0.205,
    "hrsLeft": 50.5,
-   "rebate": 0.01
+   "rebate": 0.01,
+   "mo1h": 0.03
   },
   {
    "ts": 1798554668,
@@ -320,7 +296,8 @@
    "n": 20.0,
    "mid": 0.205,
    "hrsLeft": 50.5,
-   "rebate": 0.0066
+   "rebate": 0.0066,
+   "mo1h": 0.03
   },
   {
    "ts": 1798554668,
@@ -332,7 +309,8 @@
    "n": 7.0,
    "mid": 0.175,
    "hrsLeft": 26.5,
-   "rebate": 0.0021
+   "rebate": 0.0021,
+   "mo1h": 0.045
   },
   {
    "ts": 1798555022,
@@ -344,7 +322,8 @@
    "n": 6.89,
    "mid": 0.64,
    "hrsLeft": 26.4,
-   "rebate": 0.0032
+   "rebate": 0.0032,
+   "mo1h": -0.07
   },
   {
    "ts": 1798555322,
@@ -356,7 +335,8 @@
    "n": 15.0,
    "mid": 0.185,
    "hrsLeft": 50.3,
-   "rebate": 0.0046
+   "rebate": 0.0046,
+   "mo1h": 0.01
   },
   {
    "ts": 1798555760,
@@ -368,7 +348,8 @@
    "n": 3.39,
    "mid": 0.57,
    "hrsLeft": 26.2,
-   "rebate": 0.0017
+   "rebate": 0.0017,
+   "mo1h": 0.025
   },
   {
    "ts": 1798555874,
@@ -380,7 +361,8 @@
    "n": 50,
    "mid": 0.125,
    "hrsLeft": 26.1,
-   "rebate": 0.0113
+   "rebate": 0.0113,
+   "mo1h": 0.035
   },
   {
    "ts": 1798556429,
@@ -392,7 +374,8 @@
    "n": 50,
    "mid": 0.165,
    "hrsLeft": 26.0,
-   "rebate": 0.0134
+   "rebate": 0.0134,
+   "mo1h": -0.05
   },
   {
    "ts": 1798557720,
@@ -405,6 +388,30 @@
    "mid": 0.925,
    "hrsLeft": 25.6,
    "rebate": 0.0044
+  },
+  {
+   "ts": 1798559251,
+   "cid": "0x01e408b4e5493581b90706ff10fa0ce673000000000000000000000000000000",
+   "coin": "eth",
+   "q": "Will the price of Ethereum be above $1,500 on December 30?",
+   "side": "ask",
+   "price": 0.8,
+   "n": 7.0,
+   "mid": 0.795,
+   "hrsLeft": 25.2,
+   "rebate": 0.0022
+  },
+  {
+   "ts": 1798559251,
+   "cid": "0x01e408b4e5493581b90706ff10fa0ce673000000000000000000000000000000",
+   "coin": "eth",
+   "q": "Will the price of Ethereum be above $1,500 on December 30?",
+   "side": "ask",
+   "price": 0.8,
+   "n": 20.0,
+   "mid": 0.795,
+   "hrsLeft": 25.2,
+   "rebate": 0.0064
   }
  ],
  "closed": [],
