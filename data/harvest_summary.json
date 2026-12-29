@@ -1,5 +1,5 @@
 {
- "generated": 1798554583.378578,
+ "generated": 1798556503.4109251,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 36,
  "staked": 820.0,
  "pnl": -51.54,
- "open": 5,
+ "open": 6,
  "byTag": {
   "tennis": {
    "n": 11,
@@ -64,28 +64,9 @@
   "won": 4,
   "staked": 80.0,
   "pnl": 6.3,
-  "open": 0
+  "open": 1
  },
  "recent": [
-  {
-   "ts": 1798294254.3890002,
-   "cid": "0x0148619e34c4a95846d54dd521c74ac821000000000000000000000000000000",
-   "tag": "esports",
-   "q": "Dota 2: Team Resilience vs Team Tidebound (BO3) - ESL Challenger China Playoffs",
-   "slug": "dota2-tr7-tt2-2026-12-26",
-   "side": "Team Tidebound",
-   "idx": 1,
-   "price": 0.97,
-   "shares": 20.619,
-   "stake": 20.0,
-   "fee": 0.03,
-   "hoursIn": 2.6,
-   "askSize": 668.9794,
-   "other": 0.04,
-   "status": "won",
-   "settledAt": 1798299534.5587463,
-   "pnl": 0.589
-  },
   {
    "ts": 1798294516.6073203,
    "cid": "0x01dc92f29dd4e06c5c4c64eb9aafe86233000000000000000000000000000000",
@@ -816,6 +797,23 @@
    "status": "won",
    "settledAt": 1798522598.073124,
    "pnl": 1.888
+  },
+  {
+   "ts": 1798556004.1710134,
+   "cid": "0x019b74dd20fdc04c9b9a74160d6b8ae718000000000000000000000000000000",
+   "tag": "esports",
+   "q": "Dota 2: Zero Tenacity vs Legends Gaming (BO3) - CIS Battle Playoffs",
+   "slug": "dota2-z10-legend1-2026-12-29",
+   "side": "Zero Tenacity",
+   "idx": 0,
+   "price": 0.94,
+   "shares": 21.277,
+   "stake": 20.0,
+   "fee": 0.06,
+   "hoursIn": 2.89,
+   "askSize": 363.36,
+   "other": 0.08,
+   "status": "open"
   }
  ],
  "watching": 1012
