@@ -1,5 +1,5 @@
 {
- "generated": 1798510626.3373163,
+ "generated": 1798511808.4434235,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 32,
  "staked": 740.0,
  "pnl": -57.84,
- "open": 6,
+ "open": 7,
  "byTag": {
   "tennis": {
    "n": 11,
@@ -64,28 +64,9 @@
   "won": 0,
   "staked": 0,
   "pnl": 0,
-  "open": 1
+  "open": 2
  },
  "recent": [
-  {
-   "ts": 1798289716.1553679,
-   "cid": "0x011bfb2ee93288033754b54af4a52ea825000000000000000000000000000000",
-   "tag": "tennis",
-   "q": "M15 Antalya: Filip Cristian Jianu vs Dmitry Popko",
-   "slug": "itf-jianu1-popko1-2026-12-25",
-   "side": "Filip Cristian Jianu",
-   "idx": 0,
-   "price": 0.91,
-   "shares": 21.978,
-   "stake": 20.0,
-   "fee": 0.09,
-   "hoursIn": 5.08,
-   "askSize": 50.31,
-   "other": 0.11,
-   "status": "won",
-   "settledAt": 1798293054.5839808,
-   "pnl": 1.888
-  },
   {
    "ts": 1798291134.385882,
    "cid": "0x01433bd7fb8ff28f61bc8ee7bb4c7a5948000000000000000000000000000000",
@@ -814,7 +795,24 @@
    "askSize": 223.92,
    "other": 0.034,
    "status": "open"
+  },
+  {
+   "ts": 1798511585.1866386,
+   "cid": "0x014d48dfd9706818a6df591714074c4db6000000000000000000000000000000",
+   "tag": "nhl",
+   "q": "Edmonton Oilers vs. Washington Capitals",
+   "slug": "nhl-edm-wsh-2026-12-28",
+   "side": "Washington Capitals",
+   "idx": 1,
+   "price": 0.9,
+   "shares": 22.222,
+   "stake": 20.0,
+   "fee": 0.1,
+   "hoursIn": 2.55,
+   "askSize": 17522.03,
+   "other": 0.11,
+   "status": "open"
   }
  ],
- "watching": 839
+ "watching": 842
 }
