@@ -1,5 +1,5 @@
 {
- "generated": 1798542600.0587735,
+ "generated": 1798545143.1498992,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -11,39 +11,21 @@
   "coolC": 0.5,
   "fcMarginC": 0.5
  },
- "settled": 81,
- "won": 71,
- "staked": 1620.0,
- "pnl": -21.81,
- "open": 11,
+ "settled": 82,
+ "won": 72,
+ "staked": 1640.0,
+ "pnl": -20.77,
+ "open": 10,
  "byRule": {
   "late": {
-   "n": 81,
-   "won": 71,
-   "staked": 1620.0,
-   "pnl": -21.87
+   "n": 82,
+   "won": 72,
+   "staked": 1640.0,
+   "pnl": -20.83
   }
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798409605.052685,
-   "cid": "0x027b4aa1aabebd69099aac7cec1b70318b000b00000000000000000000000600",
-   "slug": "highest-temperature-in-san-francisco-on-december-27-2026",
-   "icao": "KSFO",
-   "bucket": "58\u00b0F to 59\u00b0F",
-   "rule": "late",
-   "maxSoFar": 54,
-   "localHour": 14.22,
-   "price": 0.95,
-   "shares": 21.053,
-   "stake": 20.0,
-   "fee": 0.01,
-   "askSize": 28.31,
-   "status": "won",
-   "settledAt": 1798449777.046016,
-   "pnl": 1.043
-  },
   {
    "ts": 1798410190.9385104,
    "cid": "0x02139cb0857b20dd7860c1602803fcfa7e000b00000000000000000000000700",
@@ -562,7 +544,9 @@
    "stake": 20.0,
    "fee": 0.01,
    "askSize": 71.8,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798543584.384029,
+   "pnl": 1.043
   },
   {
    "ts": 1798520811.0752766,
@@ -722,6 +706,26 @@
    "stake": 20.0,
    "fee": 0.02,
    "askSize": 87.18,
+   "status": "open"
+  },
+  {
+   "ts": 1798542990.647144,
+   "cid": "0x027b2b15054011e40abd46165b13789de8000b00000000000000000000000500",
+   "slug": "highest-temperature-in-ankara-on-december-29-2026",
+   "icao": "LTAC",
+   "bucket": "5\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 4,
+   "maxRaw": 4,
+   "cur": 4,
+   "fcRest": 4.5,
+   "localHour": 14.27,
+   "price": 0.8,
+   "shares": 25.0,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.04,
+   "askSize": 30.11,
    "status": "open"
   }
  ],
