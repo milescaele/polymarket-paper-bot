@@ -1,5 +1,5 @@
 {
- "generated": 1798520993.4927137,
+ "generated": 1798523294.4830008,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 64,
  "staked": 1460.0,
  "pnl": -16.91,
- "open": 10,
+ "open": 12,
  "byRule": {
   "late": {
    "n": 73,
@@ -23,42 +23,6 @@
   }
  },
  "recent": [
-  {
-   "ts": 1798398126.6761842,
-   "cid": "0x02bf8b2d03f7af52b1fc10932c8cf60390000b00000000000000000000000300",
-   "slug": "highest-temperature-in-atlanta-on-december-27-2026",
-   "icao": "KATL",
-   "bucket": "46\u00b0F to 47\u00b0F",
-   "rule": "late",
-   "maxSoFar": 43,
-   "localHour": 14.03,
-   "price": 0.94,
-   "shares": 21.277,
-   "stake": 20.0,
-   "fee": 0.012,
-   "askSize": 54.62,
-   "status": "won",
-   "settledAt": 1798438952.9120724,
-   "pnl": 1.265
-  },
-  {
-   "ts": 1798398756.1459637,
-   "cid": "0x02717222dfb4ebb9c0e87bc06c1f15576b000b00000000000000000000000600",
-   "slug": "highest-temperature-in-miami-on-december-27-2026",
-   "icao": "KMIA",
-   "bucket": "80\u00b0F to 81\u00b0F",
-   "rule": "late",
-   "maxSoFar": 78,
-   "localHour": 14.2,
-   "price": 0.941,
-   "shares": 21.254,
-   "stake": 20.0,
-   "fee": 0.0118,
-   "askSize": 28.421902,
-   "status": "won",
-   "settledAt": 1798438952.9120839,
-   "pnl": 1.2422
-  },
   {
    "ts": 1798401133.6878438,
    "cid": "0x02bf8b2d03f7af52b1fc10932c8cf60390000b00000000000000000000000200",
@@ -722,7 +686,39 @@
    "fee": 0.0186,
    "askSize": 27.77,
    "status": "open"
+  },
+  {
+   "ts": 1798522081.0232158,
+   "cid": "0x029a242d7b95c33bfeba5fcce5c5b12f9c000b00000000000000000000000800",
+   "slug": "highest-temperature-in-busan-on-december-29-2026",
+   "icao": "RKPK",
+   "bucket": "8\u00b0C",
+   "rule": "late",
+   "maxSoFar": 7,
+   "localHour": 14.45,
+   "price": 0.91,
+   "shares": 21.978,
+   "stake": 20.0,
+   "fee": 0.018,
+   "askSize": 30.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798523213.7352545,
+   "cid": "0x020a2810d68e5abe25537929f7e0b53894000b00000000000000000000000700",
+   "slug": "highest-temperature-in-tokyo-on-december-29-2026",
+   "icao": "RJTT",
+   "bucket": "12\u00b0C",
+   "rule": "late",
+   "maxSoFar": 11,
+   "localHour": 14.77,
+   "price": 0.95,
+   "shares": 21.053,
+   "stake": 20.0,
+   "fee": 0.01,
+   "askSize": 59.97896,
+   "status": "open"
   }
  ],
- "events": 111
+ "events": 142
 }
