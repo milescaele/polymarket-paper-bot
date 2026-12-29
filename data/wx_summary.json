@@ -1,5 +1,5 @@
 {
- "generated": 1798523294.4830008,
+ "generated": 1798525184.7601554,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -9,74 +9,20 @@
   "lateHi": 0.95,
   "deadHi": 0.985
  },
- "settled": 73,
- "won": 64,
- "staked": 1460.0,
- "pnl": -16.91,
- "open": 12,
+ "settled": 74,
+ "won": 65,
+ "staked": 1480.0,
+ "pnl": -15.64,
+ "open": 14,
  "byRule": {
   "late": {
-   "n": 73,
-   "won": 64,
-   "staked": 1460.0,
-   "pnl": -16.97
+   "n": 74,
+   "won": 65,
+   "staked": 1480.0,
+   "pnl": -15.7
   }
  },
  "recent": [
-  {
-   "ts": 1798401133.6878438,
-   "cid": "0x02bf8b2d03f7af52b1fc10932c8cf60390000b00000000000000000000000200",
-   "slug": "highest-temperature-in-atlanta-on-december-27-2026",
-   "icao": "KATL",
-   "bucket": "44\u00b0F to 45\u00b0F",
-   "rule": "late",
-   "maxSoFar": 43,
-   "localHour": 14.87,
-   "price": 0.8,
-   "shares": 25.0,
-   "stake": 20.0,
-   "fee": 0.04,
-   "askSize": 40.0,
-   "status": "won",
-   "settledAt": 1798438952.912086,
-   "pnl": 4.96
-  },
-  {
-   "ts": 1798401739.7918441,
-   "cid": "0x02b6649374ac2aad7c0dc9dd40fd3637d2000b00000000000000000000000500",
-   "slug": "highest-temperature-in-dallas-on-december-27-2026",
-   "icao": "KDAL",
-   "bucket": "60\u00b0F to 61\u00b0F",
-   "rule": "late",
-   "maxSoFar": 58,
-   "localHour": 14.03,
-   "price": 0.933,
-   "shares": 21.436,
-   "stake": 20.0,
-   "fee": 0.0134,
-   "askSize": 23.54,
-   "status": "won",
-   "settledAt": 1798443753.2551947,
-   "pnl": 1.4226
-  },
-  {
-   "ts": 1798401758.720681,
-   "cid": "0x02fc1adf15ad211beef1faef8ffe297a58000b00000000000000000000000800",
-   "slug": "highest-temperature-in-toronto-on-december-27-2026",
-   "icao": "CYYZ",
-   "bucket": "6\u00b0C",
-   "rule": "late",
-   "maxSoFar": 5,
-   "localHour": 15.03,
-   "price": 0.942,
-   "shares": 21.231,
-   "stake": 20.0,
-   "fee": 0.0116,
-   "askSize": 31.65,
-   "status": "won",
-   "settledAt": 1798436552.8837733,
-   "pnl": 1.2194
-  },
   {
    "ts": 1798402917.0358303,
    "cid": "0x023627f021dac770161a6bb776ca21ca15000b00000000000000000000000500",
@@ -573,7 +519,9 @@
    "stake": 20.0,
    "fee": 0.012,
    "askSize": 23.9,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798524362.0517817,
+   "pnl": 1.265
   },
   {
    "ts": 1798487665.1568024,
@@ -718,7 +666,55 @@
    "fee": 0.01,
    "askSize": 59.97896,
    "status": "open"
+  },
+  {
+   "ts": 1798524431.73213,
+   "cid": "0x02e4d9bede5ee77b94cefc7b23a2d32073000b00000000000000000000000600",
+   "slug": "highest-temperature-in-wuhan-on-december-29-2026",
+   "icao": "ZHHH",
+   "bucket": "12\u00b0C",
+   "rule": "late",
+   "maxSoFar": 11,
+   "localHour": 14.12,
+   "price": 0.83,
+   "shares": 24.096,
+   "stake": 20.0,
+   "fee": 0.034,
+   "askSize": 25.88,
+   "status": "open"
+  },
+  {
+   "ts": 1798524440.8133893,
+   "cid": "0x021757c7540a5365a13ca238aa110c9832000b00000000000000000000000700",
+   "slug": "highest-temperature-in-shenzhen-on-december-29-2026",
+   "icao": "ZGSZ",
+   "bucket": "20\u00b0C",
+   "rule": "late",
+   "maxSoFar": 19,
+   "localHour": 14.12,
+   "price": 0.94,
+   "shares": 21.277,
+   "stake": 20.0,
+   "fee": 0.012,
+   "askSize": 43.51065,
+   "status": "open"
+  },
+  {
+   "ts": 1798524449.7688773,
+   "cid": "0x020910c1876f7bede99a9cd2eab14c5d23000b00000000000000000000000600",
+   "slug": "highest-temperature-in-guangzhou-on-december-29-2026",
+   "icao": "ZGGG",
+   "bucket": "19\u00b0C",
+   "rule": "late",
+   "maxSoFar": 17,
+   "localHour": 14.12,
+   "price": 0.911,
+   "shares": 21.954,
+   "stake": 20.0,
+   "fee": 0.0178,
+   "askSize": 32.46,
+   "status": "open"
   }
  ],
- "events": 142
+ "events": 141
 }
