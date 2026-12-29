@@ -1,5 +1,5 @@
 {
- "generated": 1798581473.113611,
+ "generated": 1798583395.3421326,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 37,
  "staked": 840.0,
  "pnl": -50.32,
- "open": 6,
+ "open": 7,
  "byTag": {
   "tennis": {
    "n": 11,
@@ -64,28 +64,9 @@
   "won": 5,
   "staked": 100.0,
   "pnl": 7.51,
-  "open": 1
+  "open": 2
  },
  "recent": [
-  {
-   "ts": 1798304118.3972425,
-   "cid": "0x0137686cdf4cca4f8728caa4288afef92f000000000000000000000000000000",
-   "tag": "esports",
-   "q": "Counter-Strike: mskLANERS vs VP.Prodigy (BO3) - GLuck Community RAVE Playoffs",
-   "slug": "cs2-msk-vpp-2026-12-26",
-   "side": "VP.Prodigy",
-   "idx": 1,
-   "price": 0.96,
-   "shares": 20.833,
-   "stake": 20.0,
-   "fee": 0.04,
-   "hoursIn": 2.92,
-   "askSize": 40.99,
-   "other": 0.07,
-   "status": "won",
-   "settledAt": 1798309143.9662805,
-   "pnl": 0.793
-  },
   {
    "ts": 1798305183.7582333,
    "cid": "0x018f6db245dfff6b86bcd15a01b9f1fff3000000000000000000000000000000",
@@ -814,7 +795,24 @@
    "askSize": 170.0,
    "other": 0.11,
    "status": "open"
+  },
+  {
+   "ts": 1798582435.8531678,
+   "cid": "0x015268b5b3f3a2120170506f01b7101136000000000000000000000000000000",
+   "tag": "cfb",
+   "q": "East Carolina vs. South Carolina",
+   "slug": "cfb-ecar-sc-2026-12-29",
+   "side": "South Carolina",
+   "idx": 1,
+   "price": 0.93,
+   "shares": 21.505,
+   "stake": 20.0,
+   "fee": 0.07,
+   "hoursIn": 3.23,
+   "askSize": 4849.528615,
+   "other": 0.08,
+   "status": "open"
   }
  ],
- "watching": 1072
+ "watching": 1054
 }
