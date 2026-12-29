@@ -1,14 +1,14 @@
 {
- "generated": 1798572800.5152152,
+ "generated": 1798579755.1126387,
  "started": 1798025239.7721448,
- "days": 6.338,
- "rewards": 673.28,
- "realised": 38.3,
- "unrealised": -174.25,
- "total": 537.33,
+ "days": 6.418,
+ "rewards": 673.62,
+ "realised": 91.3,
+ "unrealised": -229.0,
+ "total": 535.92,
  "capital": 8400.0,
- "perDay": 84.79,
- "fills": 146,
+ "perDay": 83.5,
+ "fills": 150,
  "rewardsByDay": {
   "2026-12-23": 95.43,
   "2026-12-24": 75.17,
@@ -16,14 +16,14 @@
   "2026-12-26": 72.97,
   "2026-12-27": 64.97,
   "2026-12-28": 101.33,
-  "2026-12-29": 180.44
+  "2026-12-29": 180.78
  },
  "markets": [
   {
    "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
    "slug": "next-gemini-neon-4pt1-released-by-december-31-2026",
    "rate": 25,
-   "mid": 0.105,
+   "mid": 0.104,
    "earned": 1.34,
    "yesPos": 100,
    "noPos": 0,
@@ -111,7 +111,7 @@
    "q": "Will Alicia Keys appear at the 2027 Big Game halftime show?",
    "slug": "will-alicia-keys-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
-   "mid": 0.43,
+   "mid": 0.46,
    "earned": 55.86,
    "yesPos": 0,
    "noPos": 0,
@@ -121,7 +121,7 @@
    "q": "Will Blue Ivy Carter appear at the 2027 Big Game halftime show?",
    "slug": "will-blue-ivy-carter-appear-at-the-2027-big-game-halftime-show",
    "rate": 100,
-   "mid": 0.39,
+   "mid": 0.375,
    "earned": 1.28,
    "yesPos": 0,
    "noPos": 0,
@@ -131,7 +131,7 @@
    "q": "Miguel D\u00edaz-Canel out as leader of Cuba by December 31?",
    "slug": "miguel-daz-canel-out-as-leader-of-cuba-by-december-31-113-682",
    "rate": 150,
-   "mid": 0.025,
+   "mid": 0.021,
    "earned": 1.08,
    "yesPos": 100,
    "noPos": 0,
@@ -141,7 +141,7 @@
    "q": "Will Hezbollah target Israel by December 31, 2026?",
    "slug": "will-hezbollah-target-israel-by-december-31-2026",
    "rate": 25,
-   "mid": 0.081,
+   "mid": 0.087,
    "earned": 1.8,
    "yesPos": 0,
    "noPos": 100,
@@ -179,7 +179,7 @@
    "q": "Will Google acquire or acquihire an AI lab before 2028?",
    "slug": "will-google-acquire-or-acquihire-an-ai-lab-before-2028",
    "rate": 200,
-   "mid": 0.27,
+   "mid": 0.275,
    "earned": 2.36,
    "yesPos": 100,
    "noPos": 0,
@@ -207,7 +207,7 @@
    "q": "Will Sheikh Hasina return to Bangladesh by December 31?",
    "slug": "will-sheikh-hasina-return-to-bangladesh-by-december-31",
    "rate": 200,
-   "mid": 0.009,
+   "mid": 0.01,
    "earned": 2.0,
    "yesPos": 0,
    "noPos": 100,
@@ -259,7 +259,7 @@
    "q": "Next Grok Model (4.8+) released by December 31, 2026?",
    "slug": "next-grok-model-4pt8-released-by-december-31-2026",
    "rate": 35,
-   "mid": 0.245,
+   "mid": 0.22,
    "earned": 0.46,
    "yesPos": 0,
    "noPos": 100,
@@ -317,15 +317,11 @@
    "q": "Will Frank Ocean release a new song in 2026?",
    "slug": "will-frank-ocean-release-a-new-song-in-2026",
    "rate": 125,
-   "mid": 0.17,
+   "mid": 0.125,
    "earned": 0.94,
    "yesPos": 0,
-   "noPos": 100,
-   "quotes": {
-    "bid": 0.13,
-    "ask": null,
-    "n": 100
-   }
+   "noPos": 0,
+   "quotes": null
   },
   {
    "q": "Will Rockstar release GTA VI on PC after March 2027?",
@@ -345,21 +341,17 @@
    "q": "Ex-Cuba leader Raul Castro in US custody by December 31, 2027?",
    "slug": "ex-cuba-leader-raul-castro-in-us-custody-by-december-31-2027",
    "rate": 75,
-   "mid": 0.18,
+   "mid": 0.205,
    "earned": 1.72,
    "yesPos": 100,
    "noPos": 0,
-   "quotes": {
-    "bid": null,
-    "ask": 0.21,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will UMich Consumer Sentiment be between 55.0 and 57.9 in January?",
    "slug": "will-umich-consumer-sentiment-be-between-55pt0-and-57pt9-in-january",
    "rate": 67,
-   "mid": 0.28,
+   "mid": 0.255,
    "earned": 4.32,
    "yesPos": 100,
    "noPos": 0,
@@ -383,13 +375,13 @@
    "q": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
    "slug": "will-anthropics-valuation-hit-high-2pt25t-by-december-31",
    "rate": 100,
-   "mid": 0.061,
+   "mid": 0.059,
    "earned": 2.17,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.094,
+    "ask": 0.092,
     "n": 100
    }
   },
@@ -411,12 +403,12 @@
    "q": "Will Elon Musk post 1400+ tweets in January 2027?",
    "slug": "elon-musk-of-tweets-january-2027-1400plus",
    "rate": 97,
-   "mid": 0.575,
+   "mid": 0.565,
    "earned": 1.0,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.54,
+    "bid": 0.53,
     "ask": null,
     "n": 100
    }
@@ -426,7 +418,7 @@
    "slug": "will-meccha-chameleon-win-defies-description-steam-awards-20270102",
    "rate": 60,
    "mid": 0.687,
-   "earned": 17.07,
+   "earned": 17.1,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -439,13 +431,13 @@
    "q": "Cuban airspace closed by January 31, 2027?",
    "slug": "cuban-airspace-closed-by-january-31-2027",
    "rate": 200,
-   "mid": 0.185,
+   "mid": 0.175,
    "earned": 4.57,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.22,
+    "ask": 0.21,
     "n": 100
    }
   },
@@ -467,8 +459,8 @@
    "q": "Cuban airspace closed by March 31, 2027?",
    "slug": "cuban-airspace-closed-by-march-31-2027",
    "rate": 200,
-   "mid": 0.29,
-   "earned": 3.49,
+   "mid": 0.285,
+   "earned": 3.5,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -481,13 +473,13 @@
    "q": "Will NVIDIA close above its Jensen-return close by February 26, 2027?",
    "slug": "will-nvidia-close-above-its-jensen-return-close-by-february-26",
    "rate": 50,
-   "mid": 0.43,
+   "mid": 0.41,
    "earned": 2.43,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.4,
-    "ask": 0.46,
+    "bid": 0.38,
+    "ask": 0.44,
     "n": 100
    }
   },
@@ -509,41 +501,33 @@
    "q": "US x Cuba diplomatic meeting by March 31, 2027?",
    "slug": "us-x-cuba-diplomatic-meeting-by-march-31-2027",
    "rate": 40,
-   "mid": 0.55,
+   "mid": 0.505,
    "earned": 1.59,
    "yesPos": 100,
    "noPos": 0,
-   "quotes": {
-    "bid": null,
-    "ask": 0.59,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Trump talks to Cuba leader Diaz-Canel by January 31, 2027?",
    "slug": "trump-talks-to-cuba-leader-diaz-canel-by-january-31-2027",
    "rate": 200,
-   "mid": 0.205,
+   "mid": 0.145,
    "earned": 1.92,
    "yesPos": 0,
-   "noPos": 100,
-   "quotes": {
-    "bid": 0.17,
-    "ask": null,
-    "n": 100
-   }
+   "noPos": 0,
+   "quotes": null
   },
   {
    "q": "Cuban regime falls by March 31, 2027?",
    "slug": "cuban-regime-falls-by-march-31-2027",
    "rate": 60,
-   "mid": 0.115,
+   "mid": 0.11,
    "earned": 0.56,
    "yesPos": 200,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.14,
+    "ask": 0.13,
     "n": 200
    }
   },
@@ -551,12 +535,12 @@
    "q": "Israel x Iran ceasefire continues through February 28, 2027?",
    "slug": "israel-x-iran-ceasefire-continues-through-february-28-2027",
    "rate": 75,
-   "mid": 0.695,
+   "mid": 0.69,
    "earned": 0.91,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.67,
+    "bid": 0.66,
     "ask": 0.72,
     "n": 100
    }
@@ -565,12 +549,12 @@
    "q": "Will Core PCE MoM be 0.3% in December?",
    "slug": "will-core-pce-mom-be-0pt3-in-december",
    "rate": 82,
-   "mid": 0.4,
+   "mid": 0.415,
    "earned": 2.71,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.37,
+    "bid": 0.39,
     "ask": null,
     "n": 100
    }
@@ -590,7 +574,7 @@
    "slug": "will-ppi-yoy-be-5pt2-or-less-in-december",
    "rate": 92,
    "mid": 0.47,
-   "earned": 9.01,
+   "earned": 9.02,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -603,13 +587,13 @@
    "q": "Trump talks to Cuba leader Diaz-Canel by March 31, 2027?",
    "slug": "trump-talks-to-cuba-leader-diaz-canel-by-march-31-2027",
    "rate": 50,
-   "mid": 0.255,
+   "mid": 0.265,
    "earned": 2.29,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.29,
+    "ask": 0.3,
     "n": 100
    }
   },
@@ -617,12 +601,12 @@
    "q": "US authorizes Moa nickel mine restart by March 31, 2027?",
    "slug": "us-authorizes-moa-nickel-mine-restart-by-march-31-2027",
    "rate": 200,
-   "mid": 0.29,
+   "mid": 0.305,
    "earned": 2.12,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.25,
+    "bid": 0.27,
     "ask": null,
     "n": 100
    }
@@ -631,7 +615,7 @@
    "q": "U.S. aircraft carrier enters SOUTHCOM by January 31, 2027?",
    "slug": "us-aircraft-carrier-enters-southcom-by-january-31-2027",
    "rate": 50,
-   "mid": 0.17,
+   "mid": 0.175,
    "earned": 2.37,
    "yesPos": 100,
    "noPos": 0,
@@ -645,7 +629,7 @@
    "q": "Will 36+ ships transit the Bab el-Mandeb Strait on any day week of December 28?",
    "slug": "will-36-ships-transit-the-bab-el-mandeb-strait-on-any-day-week-of-december-28",
    "rate": 40,
-   "mid": 0.275,
+   "mid": 0.345,
    "earned": 0.49,
    "yesPos": 0,
    "noPos": 0,
@@ -655,7 +639,7 @@
    "q": "Congress passes Cuba War Powers Resolution by January 31, 2027?",
    "slug": "congress-passes-cuba-war-powers-resolution-by-january-31-2027",
    "rate": 50,
-   "mid": 0.54,
+   "mid": 0.605,
    "earned": 8.73,
    "yesPos": 0,
    "noPos": 0,
@@ -679,7 +663,7 @@
    "q": "Chris Pratt as Star-Lord?",
    "slug": "chris-pratt-as-star-lord-in-avengers-secret-wars",
    "rate": 100,
-   "mid": 0.465,
+   "mid": 0.45,
    "earned": 2.9,
    "yesPos": 100,
    "noPos": 0,
@@ -689,12 +673,12 @@
    "q": "Will Kraken's valuation hit (HIGH) $10B by June 30, 2027?",
    "slug": "will-krakens-valuation-hit-high-10b-by-june-30-2027",
    "rate": 50,
-   "mid": 0.28,
-   "earned": 11.46,
+   "mid": 0.285,
+   "earned": 11.48,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.25,
+    "bid": 0.26,
     "ask": 0.31,
     "n": 100
    }
@@ -717,7 +701,7 @@
    "q": "Will Epic Games' valuation hit (LOW) $3B by December 31, 2027?",
    "slug": "will-epic-games-valuation-hit-low-3b-by-december-31-2027",
    "rate": 50,
-   "mid": 0.16,
+   "mid": 0.165,
    "earned": 0.77,
    "yesPos": 0,
    "noPos": 100,
@@ -741,7 +725,7 @@
    "q": "Will OpenAI's valuation hit (HIGH) $1.5T by December 31, 2027?",
    "slug": "will-openais-valuation-hit-high-15t-by-december-31-2027",
    "rate": 50,
-   "mid": 0.53,
+   "mid": 0.63,
    "earned": 2.05,
    "yesPos": 0,
    "noPos": 0,
@@ -751,11 +735,15 @@
    "q": "Will Kraken's valuation hit (LOW) $5B by December 31, 2027?",
    "slug": "will-krakens-valuation-hit-low-5b-by-december-31-2027",
    "rate": 50,
-   "mid": 0.315,
+   "mid": 0.31,
    "earned": 0.76,
    "yesPos": 100,
    "noPos": 0,
-   "quotes": null
+   "quotes": {
+    "bid": null,
+    "ask": 0.34,
+    "n": 100
+   }
   },
   {
    "q": "Will OpenAI's valuation hit (HIGH) $1.25T by December 31, 2027?",
@@ -771,27 +759,23 @@
    "q": "US x Cuba effective ceasefire continues through January 15, 2027?",
    "slug": "us-x-cuba-effective-ceasefire-continues-through-january-15-2027",
    "rate": 1000,
-   "mid": 0.685,
+   "mid": 0.645,
    "earned": 1.33,
-   "yesPos": 0,
+   "yesPos": 100,
    "noPos": 0,
-   "quotes": {
-    "bid": 0.66,
-    "ask": 0.71,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will ByteDance's valuation hit (LOW) $475B by December 31, 2027?",
    "slug": "will-bytedances-valuation-hit-low-475b-by-december-31-2027",
    "rate": 50,
-   "mid": 0.45,
+   "mid": 0.435,
    "earned": 0.91,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.48,
+    "ask": 0.46,
     "n": 100
    }
   },
@@ -799,15 +783,11 @@
    "q": "Will SpaceX Starship Flight Test 17 launch by February 28, 2027?",
    "slug": "will-spacex-starship-flight-test-17-launch-by-february-28-2027",
    "rate": 30,
-   "mid": 0.795,
+   "mid": 0.775,
    "earned": 0.42,
    "yesPos": 0,
    "noPos": 100,
-   "quotes": {
-    "bid": 0.76,
-    "ask": null,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will Glean's valuation hit (HIGH) $6B by June 30, 2027?",
@@ -827,21 +807,17 @@
    "q": "Will Glean's valuation hit (HIGH) $6B by December 31, 2027?",
    "slug": "will-gleans-valuation-hit-high-6b-by-december-31-2027",
    "rate": 50,
-   "mid": 0.65,
+   "mid": 0.59,
    "earned": 0.9,
-   "yesPos": 0,
+   "yesPos": 100,
    "noPos": 0,
-   "quotes": {
-    "bid": 0.62,
-    "ask": 0.68,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "US vetoes UN Security Council resolution on Cuba by January 31?",
    "slug": "us-vetoes-un-security-council-resolution-on-cuba-by-january-31",
    "rate": 50,
-   "mid": 0.445,
+   "mid": 0.31,
    "earned": 0.75,
    "yesPos": 0,
    "noPos": 0,
@@ -852,7 +828,7 @@
    "slug": "will-gpt-6pt3-astra-max-be-the-best-ai-model-on-january-11-2027",
    "rate": 60,
    "mid": 0.765,
-   "earned": 1.11,
+   "earned": 1.12,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -865,259 +841,228 @@
    "q": "Will Canva's valuation hit (LOW) $25B by December 31, 2027?",
    "slug": "will-canvas-valuation-hit-low-25b-by-december-31-2027",
    "rate": 50,
-   "mid": 0.635,
+   "mid": 0.615,
    "earned": 0.25,
    "yesPos": 0,
    "noPos": 100,
+   "quotes": null
+  },
+  {
+   "q": "Will \"Avengers: Doomsday\" gross at least $55M on its 3rd weekend?",
+   "slug": "avengers-doomsday-3rd-weekend-box-office-threshold-55",
+   "rate": 100,
+   "mid": 0.535,
+   "earned": 0.05,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.5,
+    "ask": 0.57,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will \"The Angry Birds Movie 3\" gross at least $7.5M on its 2nd weekend?",
+   "slug": "the-angry-birds-movie-3-2nd-weekend-box-office-threshold-30",
+   "rate": 100,
+   "mid": 0.65,
+   "earned": 0.02,
+   "yesPos": 0,
+   "noPos": 0,
    "quotes": {
     "bid": 0.61,
-    "ask": null,
+    "ask": 0.69,
     "n": 100
    }
   },
   {
-   "q": "Will John Turturro be nominated for Best Actor at the 2027 BAFTA Awards?",
-   "slug": "will-john-turturro-be-nominated-for-best-actor-at-the-2027-bafta-awards",
-   "rate": 100,
-   "mid": 0.405,
-   "earned": 0.35,
+   "q": "US x Cuba effective ceasefire continues through January 8, 2027?",
+   "slug": "us-x-cuba-effective-ceasefire-continues-through-january-8-2027",
+   "rate": 500,
+   "mid": 0.735,
+   "earned": 0.03,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.37,
-    "ask": 0.44,
+    "bid": 0.71,
+    "ask": 0.76,
     "n": 100
    }
   },
   {
-   "q": "Will \"Elsinore\" be nominated for Best Film at the 2027 BAFTA Awards?",
-   "slug": "will-elsinore-be-nominated-for-best-film-at-the-2027-bafta-awards",
+   "q": "Will Virginie Efira be nominated for Best Actress at the 2027 BAFTA Awards?",
+   "slug": "will-virginie-efira-be-nominated-for-best-actress-at-the-2027-bafta-awards",
    "rate": 100,
-   "mid": 0.24,
-   "earned": 0.5,
+   "mid": 0.205,
+   "earned": 0.02,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.2,
-    "ask": 0.28,
+    "bid": 0.17,
+    "ask": 0.24,
     "n": 100
    }
-  },
-  {
-   "q": "Will no one dissent the April Fed decision?",
-   "slug": "will-no-one-dissent-the-april-fed-decision-2027",
-   "rate": 98,
-   "mid": 0.39,
-   "earned": 0.15,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.36,
-    "ask": 0.42,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will \"The Angry Birds Movie 3\" gross at least $6.5M on its 2nd weekend?",
-   "slug": "the-angry-birds-movie-3-2nd-weekend-box-office-threshold-26",
-   "rate": 100,
-   "mid": 0.765,
-   "earned": 0.14,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
   },
   {
    "q": "Will \"La Bola Negra\" be nominated for Best Director at the 2027 BAFTA Awards?",
    "slug": "will-la-bola-negra-be-nominated-for-best-director-at-the-2027-bafta-awards",
    "rate": 100,
    "mid": 0.745,
-   "earned": 0.04,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Will \"La Bola Negra\" be nominated for Best Film at the 2027 BAFTA Awards?",
-   "slug": "will-la-bola-negra-be-nominated-for-best-film-at-the-2027-bafta-awards",
-   "rate": 100,
-   "mid": 0.67,
-   "earned": 0.1,
+   "earned": 0.02,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.63,
-    "ask": 0.71,
+    "bid": 0.71,
+    "ask": 0.78,
     "n": 100
    }
   },
   {
-   "q": "Will \"You Can See Everything\" be nominated for Best Director at the 2027 BAFTA Awards?",
-   "slug": "will-you-can-see-everything-be-nominated-for-best-director-at-the-2027-bafta-awards",
+   "q": "Will \"The Angry Birds Movie 3\" gross at least $7M on its 2nd weekend?",
+   "slug": "the-angry-birds-movie-3-2nd-weekend-box-office-threshold-28",
    "rate": 100,
-   "mid": 0.53,
-   "earned": 0.07,
+   "mid": 0.72,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.49,
-    "ask": 0.57,
+    "bid": 0.68,
+    "ask": 0.76,
     "n": 100
    }
   },
   {
-   "q": "Will Pedro Pascal be nominated for Best Actor at the 2027 BAFTA Awards?",
-   "slug": "will-pedro-pascal-be-nominated-for-best-actor-at-the-2027-bafta-awards",
+   "q": "Will \"Dune: Part Three\" gross at least $27M on its 3rd weekend?",
+   "slug": "dune-part-three-3rd-weekend-box-office-threshold-54",
    "rate": 100,
-   "mid": 0.13,
-   "earned": 0.08,
+   "mid": 0.275,
+   "earned": 0.02,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.09,
-    "ask": 0.17,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will \"You Can See Everything\" be nominated for Best Film at the 2027 BAFTA Awards?",
-   "slug": "will-you-can-see-everything-be-nominated-for-best-film-at-the-2027-bafta-awards",
-   "rate": 100,
-   "mid": 0.69,
-   "earned": 0.09,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Will Olivia Colman be nominated for Best Supporting Actress at the 2027 BAFTA Awards?",
-   "slug": "will-olivia-colman-be-nominated-for-best-supporting-actress-at-the-2027-bafta-awards",
-   "rate": 100,
-   "mid": 0.32,
-   "earned": 0.06,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.28,
-    "ask": 0.36,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will Olivia Wilde be nominated for Best Actress at the 2027 BAFTA Awards?",
-   "slug": "will-olivia-wilde-be-nominated-for-best-actress-at-the-2027-bafta-awards",
-   "rate": 100,
-   "mid": 0.8,
-   "earned": 0.28,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.76,
-    "ask": 0.84,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will Samantha Morton be nominated for Best Supporting Actress at the 2027 BAFTA Awards?",
-   "slug": "will-samantha-morton-be-nominated-for-best-supporting-actress-at-the-2027-bafta-awards",
-   "rate": 100,
-   "mid": 0.85,
-   "earned": 0.11,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.81,
-    "ask": 0.89,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will Glean's valuation hit (HIGH) $6.5B by December 31, 2027?",
-   "slug": "will-gleans-valuation-hit-high-65b-by-december-31-2027",
-   "rate": 50,
-   "mid": 0.515,
-   "earned": 0.1,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Will \"Avengers: Doomsday\" gross at least $65M on its 3rd weekend?",
-   "slug": "avengers-doomsday-3rd-weekend-box-office-threshold-65",
-   "rate": 100,
-   "mid": 0.27,
-   "earned": 0.08,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.23,
+    "bid": 0.24,
     "ask": 0.31,
     "n": 100
    }
   },
   {
-   "q": "Will \"Avengers: Doomsday\" gross at least $70M on its 3rd weekend?",
-   "slug": "avengers-doomsday-3rd-weekend-box-office-threshold-70",
-   "rate": 100,
-   "mid": 0.195,
-   "earned": 0.13,
+   "q": "Will the 7-day average ship traffic through the Malacca Strait be 210+ on February 28?",
+   "slug": "will-the-7-day-average-ship-traffic-through-the-malacca-strait-be-210-on-february-28",
+   "rate": 40,
+   "mid": 0.69,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.16,
-    "ask": 0.23,
+    "bid": 0.65,
+    "ask": 0.73,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will \"Avengers: Doomsday\" gross at least $60M on its 3rd weekend?",
+   "slug": "avengers-doomsday-3rd-weekend-box-office-threshold-60",
+   "rate": 100,
+   "mid": 0.155,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.12,
+    "ask": 0.19,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will OpenAI's valuation hit (LOW) $900B by December 31, 2027?",
+   "slug": "will-openais-valuation-hit-low-900b-by-december-31-2027",
+   "rate": 50,
+   "mid": 0.5,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.47,
+    "ask": 0.53,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will 14+ ships transit the Strait of Hormuz week of December 28?",
+   "slug": "will-14-ships-transit-the-strait-of-hormuz-week-of-december-28",
+   "rate": 40,
+   "mid": 0.77,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.73,
+    "ask": 0.81,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will PCE YoY be 3.6% in December?",
+   "slug": "will-pce-yoy-be-3pt6-in-december",
+   "rate": 69,
+   "mid": 0.295,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.27,
+    "ask": 0.32,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will Kraken's valuation hit (LOW) $7B by June 30, 2027?",
+   "slug": "will-krakens-valuation-hit-low-7b-by-june-30-2027",
+   "rate": 50,
+   "mid": 0.52,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.49,
+    "ask": 0.55,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will Trump meet with Elon Musk by January 31, 2027?",
+   "slug": "will-trump-meet-with-elon-musk-by-january-31-2027",
+   "rate": 40,
+   "mid": 0.585,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.55,
+    "ask": 0.62,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will ByteDance's valuation hit (HIGH) $625B by June 30, 2027?",
+   "slug": "will-bytedances-valuation-hit-high-625b-by-june-30-2027",
+   "rate": 50,
+   "mid": 0.16,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.13,
+    "ask": 0.19,
     "n": 100
    }
   }
  ],
  "markout1h": {
-  "n": 123,
-  "avg": -0.0187
+  "n": 125,
+  "avg": -0.0202
  },
  "recentFills": [
-  {
-   "ts": 1798498493.5420735,
-   "cid": "0x01ee61dfcc7b4f988d2f93ab2754e3c1b8000000000000000000000000000000",
-   "q": "UN General Assembly condemns US strikes on Cuba by March 31, 2027?",
-   "side": "YES",
-   "price": 0.42,
-   "n": 100,
-   "why": "best ask 0.42 <= our bid",
-   "mid": 0.4
-  },
-  {
-   "ts": 1798498903.7648404,
-   "cid": "0x01a3e6597b61f7f65bc9cf665ce403f9cd000000000000000000000000000000",
-   "q": "Congress passes Cuba War Powers Resolution by March 31, 2027?",
-   "side": "NO",
-   "price": 0.28,
-   "n": 100,
-   "why": "best bid 0.77 >= our ask",
-   "mid": 0.785,
-   "markout": -0.135
-  },
-  {
-   "ts": 1798505083.7430632,
-   "cid": "0x017c58fb0ecef4b298976085981a91db18000000000000000000000000000000",
-   "q": "US x Cuba effective ceasefire continues through January 15, 2027?",
-   "side": "NO",
-   "price": 0.28,
-   "n": 100,
-   "why": "best bid 0.77 >= our ask",
-   "mid": 0.785,
-   "markout": 0.065
-  },
-  {
-   "ts": 1798505983.8320875,
-   "cid": "0x0130c1b9fb05775230ea4a429ed23ac5ca000000000000000000000000000000",
-   "q": "Chris Pratt as Star-Lord?",
-   "side": "YES",
-   "price": 0.43,
-   "n": 100,
-   "why": "best ask 0.42 <= our bid",
-   "mid": 0.38,
-   "markout": -0.08
-  },
   {
    "ts": 1798507303.8277588,
    "cid": "0x01cbd977b939bb37d48ba5c8d7826a70da000000000000000000000000000000",
@@ -1386,7 +1331,8 @@
    "price": 0.33,
    "n": 100,
    "why": "best ask 0.33 <= our bid",
-   "mid": 0.305
+   "mid": 0.305,
+   "markout": -0.02
   },
   {
    "ts": 1798570761.505914,
@@ -1396,26 +1342,51 @@
    "price": 0.51,
    "n": 100,
    "why": "best ask 0.51 <= our bid",
-   "mid": 0.475
+   "mid": 0.475,
+   "markout": -0.2
+  },
+  {
+   "ts": 1798579755.0977337,
+   "cid": "0xce92e2efdc13584f681266b443bbfe7671a11c5295234621eda97258207b894b",
+   "q": "Will Frank Ocean release a new song in 2026?",
+   "side": "YES",
+   "price": 0.13,
+   "n": 100,
+   "why": "best ask 0.13 <= our bid",
+   "mid": 0.125
+  },
+  {
+   "ts": 1798579755.0984802,
+   "cid": "0x01b79c7435bb66f45ea7f1fbd33381698a000000000000000000000000000000",
+   "q": "Trump talks to Cuba leader Diaz-Canel by January 31, 2027?",
+   "side": "YES",
+   "price": 0.17,
+   "n": 100,
+   "why": "best ask 0.16 <= our bid",
+   "mid": 0.145
+  },
+  {
+   "ts": 1798579755.099194,
+   "cid": "0x017c58fb0ecef4b298976085981a91db18000000000000000000000000000000",
+   "q": "US x Cuba effective ceasefire continues through January 15, 2027?",
+   "side": "YES",
+   "price": 0.66,
+   "n": 100,
+   "why": "best ask 0.65 <= our bid",
+   "mid": 0.645
+  },
+  {
+   "ts": 1798579755.0993316,
+   "cid": "0x016dacc3b27f843f901657a6050543c12e000000000000000000000000000000",
+   "q": "Will Glean's valuation hit (HIGH) $6B by December 31, 2027?",
+   "side": "YES",
+   "price": 0.62,
+   "n": 100,
+   "why": "best ask 0.61 <= our bid",
+   "mid": 0.59
   }
  ],
  "closed": [
-  {
-   "ts": 1798273566.8277848,
-   "cid": "0xdeb3184fc7d92a35c68d40bfe9358a24cd9ceab5524030d2278acd0048432162",
-   "q": "Will Sheikh Hasina return to Bangladesh by December 31?",
-   "n": 100,
-   "pnl": -3.0,
-   "how": "merged YES+NO"
-  },
-  {
-   "ts": 1798291345.0934613,
-   "cid": "0x02879f97f67e8fb2290bbfd4bcb12b1965008000000000000000000000000200",
-   "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
-   "n": 100,
-   "pnl": 5.0,
-   "how": "merged YES+NO"
-  },
   {
    "ts": 1798325352.0563889,
    "cid": "0xdeb3184fc7d92a35c68d40bfe9358a24cd9ceab5524030d2278acd0048432162",
@@ -1639,6 +1610,22 @@
    "n": 100,
    "pnl": -18.0,
    "how": "merged YES+NO"
+  },
+  {
+   "ts": 1798579755.0977397,
+   "cid": "0xce92e2efdc13584f681266b443bbfe7671a11c5295234621eda97258207b894b",
+   "q": "Will Frank Ocean release a new song in 2026?",
+   "n": 100,
+   "pnl": 47.0,
+   "how": "merged YES+NO"
+  },
+  {
+   "ts": 1798579755.0984852,
+   "cid": "0x01b79c7435bb66f45ea7f1fbd33381698a000000000000000000000000000000",
+   "q": "Trump talks to Cuba leader Diaz-Canel by January 31, 2027?",
+   "n": 100,
+   "pnl": 6.0,
+   "how": "merged YES+NO"
   }
  ],
  "cfg": {
@@ -1672,21 +1659,21 @@
   "dfrac": 0.5,
   "dfracB": 0.3,
   "since": 1798190765.1896846,
-  "rewards": 847.5,
-  "realised": -104.6,
-  "unrealised": -115.8,
-  "total": 627.1,
-  "fills": 198,
+  "rewards": 848.04,
+  "realised": -108.6,
+  "unrealised": -125.5,
+  "total": 613.94,
+  "fills": 202,
   "rewardsByDay": {
    "2026-12-25": 111.44,
    "2026-12-26": 104.88,
    "2026-12-27": 120.92,
    "2026-12-28": 193.82,
-   "2026-12-29": 316.44
+   "2026-12-29": 316.97
   },
   "A_since": {
-   "rewards": 502.67,
-   "fills": 109
+   "rewards": 503.01,
+   "fills": 113
   }
  },
  "classSplit": {
@@ -1698,10 +1685,10 @@
    "nmk": 2
   },
   "other": {
-   "earned": 436.93,
-   "fills": 105,
-   "markout": -105.7,
-   "nmk": 86
+   "earned": 437.27,
+   "fills": 109,
+   "markout": -127.7,
+   "nmk": 88
   }
  },
  "byMarket": [
@@ -1710,8 +1697,8 @@
    "earned": 4.56,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -64.65,
-   "net": -60.09,
+   "unrealised": -64.55,
+   "net": -59.99,
    "inBasket": true
   },
   {
@@ -1737,8 +1724,8 @@
    "earned": 4.57,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -24.5,
-   "net": -19.93,
+   "unrealised": -25.5,
+   "net": -20.93,
    "inBasket": true
   },
   {
@@ -1748,6 +1735,15 @@
    "realised": -18.0,
    "unrealised": 0.0,
    "net": -17.25,
+   "inBasket": true
+  },
+  {
+   "q": "US x Cuba diplomatic meeting by March 31, 2027?",
+   "earned": 1.59,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -18.5,
+   "net": -16.91,
    "inBasket": true
   },
   {
@@ -1778,21 +1774,12 @@
    "inBasket": false
   },
   {
-   "q": "US x Cuba diplomatic meeting by March 31, 2027?",
-   "earned": 1.59,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -14.0,
-   "net": -12.41,
-   "inBasket": true
-  },
-  {
    "q": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
    "earned": 6.47,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -18.35,
-   "net": -11.88,
+   "unrealised": -18.55,
+   "net": -12.08,
    "inBasket": true
   },
   {
@@ -1827,17 +1814,8 @@
    "earned": 1.08,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -10.0,
-   "net": -8.92,
-   "inBasket": true
-  },
-  {
-   "q": "Will Glean's valuation hit (HIGH) $6.5B by December 31, 2027?",
-   "earned": 1.26,
-   "fills": 2,
-   "realised": -9.0,
-   "unrealised": 0.0,
-   "net": -7.74,
+   "unrealised": -10.35,
+   "net": -9.27,
    "inBasket": true
   },
   {
@@ -1845,9 +1823,18 @@
    "earned": 1.9,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -9.0,
-   "net": -7.1,
+   "unrealised": -10.0,
+   "net": -8.1,
    "inBasket": true
+  },
+  {
+   "q": "Will Glean's valuation hit (HIGH) $6.5B by December 31, 2027?",
+   "earned": 1.26,
+   "fills": 2,
+   "realised": -9.0,
+   "unrealised": 0,
+   "net": -7.74,
+   "inBasket": false
   },
   {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
@@ -1886,21 +1873,21 @@
    "inBasket": true
   },
   {
-   "q": "Ex-Cuba leader Raul Castro in US custody by December 31, 2027?",
-   "earned": 2.07,
+   "q": "US authorizes Moa nickel mine restart by March 31, 2027?",
+   "earned": 2.12,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -8.0,
-   "net": -5.93,
+   "unrealised": -7.5,
+   "net": -5.38,
    "inBasket": true
   },
   {
-   "q": "U.S. aircraft carrier enters SOUTHCOM by January 31, 2027?",
-   "earned": 2.37,
+   "q": "Will Core PCE MoM be 0.3% in December?",
+   "earned": 3.23,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -8.0,
-   "net": -5.63,
+   "unrealised": -8.5,
+   "net": -5.27,
    "inBasket": true
   },
   {
@@ -1911,6 +1898,15 @@
    "unrealised": 0,
    "net": -5.18,
    "inBasket": false
+  },
+  {
+   "q": "U.S. aircraft carrier enters SOUTHCOM by January 31, 2027?",
+   "earned": 2.37,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -7.5,
+   "net": -5.13,
+   "inBasket": true
   },
   {
    "q": "Congress passes Cuba War Powers Resolution by March 31, 2027?",
@@ -1940,30 +1936,21 @@
    "inBasket": false
   },
   {
-   "q": "US authorizes Moa nickel mine restart by March 31, 2027?",
-   "earned": 2.12,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -6.0,
-   "net": -3.88,
-   "inBasket": true
-  },
-  {
-   "q": "Will Core PCE MoM be 0.3% in December?",
-   "earned": 3.22,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -7.0,
-   "net": -3.78,
-   "inBasket": true
-  },
-  {
    "q": "Will the South African Reserve Bank make no change to the repo rate at the March meeting?",
    "earned": 0.45,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -4.0,
    "net": -3.55,
+   "inBasket": true
+  },
+  {
+   "q": "Ex-Cuba leader Raul Castro in US custody by December 31, 2027?",
+   "earned": 2.07,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -5.5,
+   "net": -3.43,
    "inBasket": true
   },
   {
@@ -2012,12 +1999,30 @@
    "inBasket": true
   },
   {
+   "q": "Will Glean's valuation hit (HIGH) $6B by December 31, 2027?",
+   "earned": 0.9,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -3.0,
+   "net": -2.1,
+   "inBasket": true
+  },
+  {
+   "q": "Will Kraken's valuation hit (LOW) $5B by December 31, 2027?",
+   "earned": 0.76,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -2.0,
+   "net": -1.24,
+   "inBasket": true
+  },
+  {
    "q": "Trump talks to Cuba leader Diaz-Canel by March 31, 2027?",
    "earned": 2.41,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -4.5,
-   "net": -2.09,
+   "unrealised": -3.5,
+   "net": -1.09,
    "inBasket": true
   },
   {
@@ -2028,15 +2033,6 @@
    "unrealised": 0,
    "net": -1.04,
    "inBasket": false
-  },
-  {
-   "q": "Will Kraken's valuation hit (LOW) $5B by December 31, 2027?",
-   "earned": 0.76,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -1.5,
-   "net": -0.74,
-   "inBasket": true
   },
   {
    "q": "Will the Bank of Canada make no change to the target for the overnight rate at the March i",
@@ -2091,6 +2087,51 @@
    "unrealised": 0,
    "net": 0.01,
    "inBasket": false
+  },
+  {
+   "q": "Will \"The Angry Birds Movie 3\" gross at least $7M on its 2nd weekend?",
+   "earned": 0.01,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.01,
+   "inBasket": true
+  },
+  {
+   "q": "Will \"Avengers: Doomsday\" gross at least $60M on its 3rd weekend?",
+   "earned": 0.01,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.01,
+   "inBasket": true
+  },
+  {
+   "q": "Will 14+ ships transit the Strait of Hormuz week of December 28?",
+   "earned": 0.01,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.01,
+   "inBasket": true
+  },
+  {
+   "q": "Will PCE YoY be 3.6% in December?",
+   "earned": 0.01,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.01,
+   "inBasket": true
+  },
+  {
+   "q": "Will Trump meet with Elon Musk by January 31, 2027?",
+   "earned": 0.01,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.01,
+   "inBasket": true
   },
   {
    "q": "Will Mexico\u2019s December unemployment rate be greater than or equal to 2.8%?",
@@ -2174,6 +2215,24 @@
    "inBasket": false
   },
   {
+   "q": "Will \"The Angry Birds Movie 3\" gross at least $7.5M on its 2nd weekend?",
+   "earned": 0.02,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.02,
+   "inBasket": true
+  },
+  {
+   "q": "Will \"Dune: Part Three\" gross at least $27M on its 3rd weekend?",
+   "earned": 0.02,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.02,
+   "inBasket": true
+  },
+  {
    "q": "Will MrBeast's next video get less than 30 million views on day 1?",
    "earned": 0.03,
    "fills": 0,
@@ -2210,15 +2269,6 @@
    "inBasket": false
   },
   {
-   "q": "Will the 7-day average ship traffic through the Malacca Strait be 210+ on February 28?",
-   "earned": 0.03,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0,
-   "net": 0.03,
-   "inBasket": false
-  },
-  {
    "q": "Will 34+ ships transit the Bab el-Mandeb Strait on any day week of December 28?",
    "earned": 0.03,
    "fills": 0,
@@ -2244,6 +2294,15 @@
    "unrealised": 0,
    "net": 0.03,
    "inBasket": false
+  },
+  {
+   "q": "US x Cuba effective ceasefire continues through January 8, 2027?",
+   "earned": 0.03,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.03,
+   "inBasket": true
   },
   {
    "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French president",
@@ -2291,6 +2350,15 @@
    "inBasket": false
   },
   {
+   "q": "Will the 7-day average ship traffic through the Malacca Strait be 210+ on February 28?",
+   "earned": 0.04,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.04,
+   "inBasket": true
+  },
+  {
    "q": "Will the 7-day average ship traffic through the Panama Canal be 26+ on January 31?",
    "earned": 0.04,
    "fills": 0,
@@ -2307,15 +2375,6 @@
    "unrealised": 0,
    "net": 0.04,
    "inBasket": false
-  },
-  {
-   "q": "Will \"La Bola Negra\" be nominated for Best Director at the 2027 BAFTA Awards?",
-   "earned": 0.04,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.04,
-   "inBasket": true
   },
   {
    "q": "Will the Ornn H100 Index be between $2.75 and $3.00 on December 31, 2026?",
@@ -2388,6 +2447,15 @@
    "unrealised": 0,
    "net": 0.05,
    "inBasket": false
+  },
+  {
+   "q": "Will \"Avengers: Doomsday\" gross at least $55M on its 3rd weekend?",
+   "earned": 0.05,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.05,
+   "inBasket": true
   },
   {
    "q": "Will the US federal government take a stake in NVIDIA Corporation by December 31, 2027?",
@@ -2469,6 +2537,15 @@
    "unrealised": 0,
    "net": 0.06,
    "inBasket": false
+  },
+  {
+   "q": "Will \"La Bola Negra\" be nominated for Best Director at the 2027 BAFTA Awards?",
+   "earned": 0.06,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.06,
+   "inBasket": true
   },
   {
    "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French president",
@@ -2574,9 +2651,9 @@
    "earned": 0.07,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.07,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will the Fed increase interest rates by 25 bps after the June 2027 meeting?",
@@ -2682,18 +2759,18 @@
    "earned": 0.08,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.08,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will \"Avengers: Doomsday\" gross at least $65M on its 3rd weekend?",
    "earned": 0.08,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.08,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will the US federal government take a stake in Anduril Industries, Inc. by December 31, 20",
@@ -2772,9 +2849,9 @@
    "earned": 0.09,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.09,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Next general-purpose Gemini model released by December 31, 2026?",
@@ -2880,9 +2957,9 @@
    "earned": 0.11,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.11,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will the Bank of England increase the Bank Rate by 25 bps at the April meeting?",
@@ -3078,18 +3155,18 @@
    "earned": 0.14,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0,
+   "unrealised": 0.0,
    "net": 0.14,
-   "inBasket": false
+   "inBasket": true
   },
   {
    "q": "Will \"The Angry Birds Movie 3\" gross at least $6.5M on its 2nd weekend?",
    "earned": 0.14,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.14,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will Lu Shiow-yen be the next KMT Chairperson?",
@@ -3330,9 +3407,9 @@
    "earned": 0.19,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.19,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will Jensen Huang say \"Mercedes-Benz\" during his CES 2027 keynote?",
@@ -3713,15 +3790,6 @@
    "inBasket": false
   },
   {
-   "q": "Will Kraken's valuation hit (LOW) $7B by June 30, 2027?",
-   "earned": 0.28,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0,
-   "net": 0.28,
-   "inBasket": false
-  },
-  {
    "q": "Will Emily Blunt be nominated for Best Actress at the 2027 BAFTA Awards?",
    "earned": 0.28,
    "fills": 0,
@@ -3735,9 +3803,9 @@
    "earned": 0.28,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.28,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will China\u2019s CPI increase by \u22640.4% over the 12 month period ending in December 2026?",
@@ -3774,6 +3842,15 @@
    "unrealised": 0,
    "net": 0.29,
    "inBasket": false
+  },
+  {
+   "q": "Will Kraken's valuation hit (LOW) $7B by June 30, 2027?",
+   "earned": 0.29,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.29,
+   "inBasket": true
   },
   {
    "q": "Cho Jung-tai announced resignation or removal by December 31, 2027?",
@@ -4104,9 +4181,9 @@
    "earned": 0.36,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.36,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will no one dissent the March Fed decision?",
@@ -4424,22 +4501,13 @@
    "inBasket": false
   },
   {
-   "q": "Will Virginie Efira be nominated for Best Actress at the 2027 BAFTA Awards?",
+   "q": "Will \"Elsinore\" be nominated for Best Film at the 2027 BAFTA Awards?",
    "earned": 0.5,
    "fills": 0,
    "realised": 0.0,
    "unrealised": 0,
    "net": 0.5,
    "inBasket": false
-  },
-  {
-   "q": "Will \"Elsinore\" be nominated for Best Film at the 2027 BAFTA Awards?",
-   "earned": 0.5,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.5,
-   "inBasket": true
   },
   {
    "q": "Will the RSA-1024 challenge number be factored by December 31, 2027?",
@@ -4512,6 +4580,15 @@
    "unrealised": 0,
    "net": 0.52,
    "inBasket": false
+  },
+  {
+   "q": "Will Virginie Efira be nominated for Best Actress at the 2027 BAFTA Awards?",
+   "earned": 0.52,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.52,
+   "inBasket": true
   },
   {
    "q": "Will Rihanna appear at the 2027 Big Game halftime show?",
@@ -4620,6 +4697,15 @@
    "unrealised": 0,
    "net": 0.55,
    "inBasket": false
+  },
+  {
+   "q": "Will ByteDance's valuation hit (LOW) $475B by December 31, 2027?",
+   "earned": 1.06,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -0.5,
+   "net": 0.56,
+   "inBasket": true
   },
   {
    "q": "Will Donald Trump visit India in 2027?",
@@ -4950,9 +5036,9 @@
    "earned": 0.75,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.75,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will Sandra H\u00fcller be nominated for Best Actress at the 2027 BAFTA Awards?",
@@ -5085,9 +5171,9 @@
    "earned": 0.87,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.87,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will Beyonc\u00e9 appear at the 2027 Big Game halftime show?",
@@ -5124,15 +5210,6 @@
    "unrealised": 0,
    "net": 0.9,
    "inBasket": false
-  },
-  {
-   "q": "Will Glean's valuation hit (HIGH) $6B by December 31, 2027?",
-   "earned": 0.9,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.9,
-   "inBasket": true
   },
   {
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential e",
@@ -5193,9 +5270,9 @@
    "earned": 0.97,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.97,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will ByteDance's valuation hit (LOW) $450B by December 31, 2027?",
@@ -5252,15 +5329,6 @@
    "inBasket": false
   },
   {
-   "q": "Will OpenAI's valuation hit (LOW) $900B by December 31, 2027?",
-   "earned": 1.08,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0,
-   "net": 1.08,
-   "inBasket": false
-  },
-  {
    "q": "Will Bruno Rodr\u00edguez Parrilla attend a US x Cuba diplomatic meeting by June 30, 2027?",
    "earned": 1.09,
    "fills": 0,
@@ -5268,6 +5336,15 @@
    "unrealised": 0,
    "net": 1.09,
    "inBasket": false
+  },
+  {
+   "q": "Will OpenAI's valuation hit (LOW) $900B by December 31, 2027?",
+   "earned": 1.09,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 1.09,
+   "inBasket": true
   },
   {
    "q": "Will Sophie Okonedo be nominated for Best Supporting Actress at the 2027 BAFTA Awards?",
@@ -5414,15 +5491,6 @@
    "inBasket": true
   },
   {
-   "q": "Will Canva's valuation hit (LOW) $25B by December 31, 2027?",
-   "earned": 0.96,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 0.5,
-   "net": 1.46,
-   "inBasket": true
-  },
-  {
    "q": "Will the Swiss National Bank make no change to the SNB policy rate at the September meetin",
    "earned": 1.47,
    "fills": 0,
@@ -5442,11 +5510,11 @@
   },
   {
    "q": "Will GPT-6.3 Astra (Max) be the best AI model on January 11, 2027?",
-   "earned": 1.49,
+   "earned": 1.5,
    "fills": 0,
    "realised": 0.0,
    "unrealised": 0.0,
-   "net": 1.49,
+   "net": 1.5,
    "inBasket": true
   },
   {
@@ -5531,15 +5599,6 @@
    "inBasket": false
   },
   {
-   "q": "Will SpaceX Starship Flight Test 17 launch by February 28, 2027?",
-   "earned": 0.42,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 1.5,
-   "net": 1.92,
-   "inBasket": true
-  },
-  {
    "q": "Will the average Ornn H100 rental price in January 2027 be above $2.60?",
    "earned": 1.99,
    "fills": 0,
@@ -5555,15 +5614,6 @@
    "realised": 0.0,
    "unrealised": -2.0,
    "net": 2.02,
-   "inBasket": true
-  },
-  {
-   "q": "Will ByteDance's valuation hit (LOW) $475B by December 31, 2027?",
-   "earned": 1.05,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 1.0,
-   "net": 2.05,
    "inBasket": true
   },
   {
@@ -5612,6 +5662,15 @@
    "inBasket": true
   },
   {
+   "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
+   "earned": 1.34,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": 1.05,
+   "net": 2.39,
+   "inBasket": true
+  },
+  {
    "q": "Will OpenAI\u2019s market cap be $1.5T or greater at market close on IPO day by December 31, 20",
    "earned": 2.42,
    "fills": 0,
@@ -5619,15 +5678,6 @@
    "unrealised": 0,
    "net": 2.42,
    "inBasket": false
-  },
-  {
-   "q": "Next Gemini Neon (4.1+) released by December 31, 2026?",
-   "earned": 1.34,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 1.1,
-   "net": 2.44,
-   "inBasket": true
   },
   {
    "q": "Will Staehr join Falcons by February 1, 2027?",
@@ -5640,11 +5690,11 @@
   },
   {
    "q": "Will NVIDIA close above its Jensen-return close by February 26, 2027?",
-   "earned": 2.72,
+   "earned": 2.73,
    "fills": 0,
    "realised": 0.0,
    "unrealised": 0.0,
-   "net": 2.72,
+   "net": 2.73,
    "inBasket": true
   },
   {
@@ -5666,12 +5716,30 @@
    "inBasket": false
   },
   {
+   "q": "Will UMich Consumer Sentiment be between 55.0 and 57.9 in January?",
+   "earned": 5.44,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -2.5,
+   "net": 2.94,
+   "inBasket": true
+  },
+  {
    "q": "US announces evacuation of Havana Embassy by January 15, 2027?",
    "earned": 1.72,
    "fills": 1,
    "realised": 0.0,
    "unrealised": 1.5,
    "net": 3.22,
+   "inBasket": true
+  },
+  {
+   "q": "Will Canva's valuation hit (LOW) $25B by December 31, 2027?",
+   "earned": 0.96,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": 2.5,
+   "net": 3.46,
    "inBasket": true
   },
   {
@@ -5702,12 +5770,12 @@
    "inBasket": false
   },
   {
-   "q": "Will Elon Musk post 1400+ tweets in January 2027?",
-   "earned": 2.44,
+   "q": "Will SpaceX Starship Flight Test 17 launch by February 28, 2027?",
+   "earned": 0.42,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 1.5,
-   "net": 3.94,
+   "unrealised": 3.5,
+   "net": 3.92,
    "inBasket": true
   },
   {
@@ -5729,21 +5797,21 @@
    "inBasket": false
   },
   {
-   "q": "Trump talks to Cuba leader Diaz-Canel by January 31, 2027?",
-   "earned": 1.92,
+   "q": "Chris Pratt as Star-Lord?",
+   "earned": 2.9,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 2.5,
-   "net": 4.42,
+   "unrealised": 2.0,
+   "net": 4.9,
    "inBasket": true
   },
   {
-   "q": "Will UMich Consumer Sentiment be between 55.0 and 57.9 in January?",
-   "earned": 5.44,
+   "q": "Will Elon Musk post 1400+ tweets in January 2027?",
+   "earned": 2.44,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 5.44,
+   "unrealised": 2.5,
+   "net": 4.94,
    "inBasket": true
   },
   {
@@ -5756,30 +5824,21 @@
    "inBasket": true
   },
   {
-   "q": "Will Google acquire or acquihire an AI lab before 2028?",
-   "earned": 2.36,
-   "fills": 5,
-   "realised": 6.0,
-   "unrealised": -2.0,
-   "net": 6.36,
-   "inBasket": true
-  },
-  {
-   "q": "Chris Pratt as Star-Lord?",
-   "earned": 2.9,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 3.5,
-   "net": 6.4,
-   "inBasket": true
-  },
-  {
    "q": "Will Epic Games' valuation hit (LOW) $3B by December 31, 2027?",
    "earned": 0.77,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 6.0,
-   "net": 6.77,
+   "unrealised": 5.5,
+   "net": 6.27,
+   "inBasket": true
+  },
+  {
+   "q": "Will Google acquire or acquihire an AI lab before 2028?",
+   "earned": 2.36,
+   "fills": 5,
+   "realised": 6.0,
+   "unrealised": -1.5,
+   "net": 6.86,
    "inBasket": true
   },
   {
@@ -5801,15 +5860,6 @@
    "inBasket": false
   },
   {
-   "q": "Next Grok Model (4.8+) released by December 31, 2026?",
-   "earned": 1.21,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 6.5,
-   "net": 7.71,
-   "inBasket": true
-  },
-  {
    "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
    "earned": 11.86,
    "fills": 6,
@@ -5817,6 +5867,15 @@
    "unrealised": 0,
    "net": 7.86,
    "inBasket": false
+  },
+  {
+   "q": "Trump talks to Cuba leader Diaz-Canel by January 31, 2027?",
+   "earned": 1.92,
+   "fills": 2,
+   "realised": 6.0,
+   "unrealised": 0.0,
+   "net": 7.92,
+   "inBasket": true
   },
   {
    "q": "Will \"Ultimate Christmas - Bing Crosby\" be the Billboard 200 #1 album for the week of Janu",
@@ -5847,11 +5906,11 @@
   },
   {
    "q": "Will PPI YoY be 5.2% or less in December?",
-   "earned": 9.01,
+   "earned": 9.02,
    "fills": 0,
    "realised": 0.0,
    "unrealised": 0.0,
-   "net": 9.01,
+   "net": 9.02,
    "inBasket": true
   },
   {
@@ -5864,12 +5923,21 @@
    "inBasket": false
   },
   {
+   "q": "Next Grok Model (4.8+) released by December 31, 2026?",
+   "earned": 1.21,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": 9.0,
+   "net": 10.21,
+   "inBasket": true
+  },
+  {
    "q": "Will Kraken's valuation hit (HIGH) $10B by June 30, 2027?",
-   "earned": 11.46,
+   "earned": 11.48,
    "fills": 0,
    "realised": 0.0,
    "unrealised": 0.0,
-   "net": 11.46,
+   "net": 11.48,
    "inBasket": true
   },
   {
@@ -5877,8 +5945,8 @@
    "earned": 2.23,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 10.6,
-   "net": 12.83,
+   "unrealised": 10.0,
+   "net": 12.23,
    "inBasket": true
   },
   {
@@ -5892,11 +5960,11 @@
   },
   {
    "q": "Cuban airspace closed by March 31, 2027?",
-   "earned": 3.49,
+   "earned": 3.5,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 11.0,
-   "net": 14.49,
+   "unrealised": 11.5,
+   "net": 15.0,
    "inBasket": true
   },
   {
@@ -5927,21 +5995,21 @@
    "inBasket": false
   },
   {
-   "q": "Will \"MECCHA CHAMELEON\" win Defies Description at the 2026 Steam Awards?",
-   "earned": 17.07,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 6.3,
-   "net": 23.37,
+   "q": "US x Cuba effective ceasefire continues through January 15, 2027?",
+   "earned": 6.14,
+   "fills": 5,
+   "realised": 18.0,
+   "unrealised": -1.5,
+   "net": 22.64,
    "inBasket": true
   },
   {
-   "q": "US x Cuba effective ceasefire continues through January 15, 2027?",
-   "earned": 6.14,
-   "fills": 4,
-   "realised": 18.0,
-   "unrealised": 0.0,
-   "net": 24.14,
+   "q": "Will \"MECCHA CHAMELEON\" win Defies Description at the 2026 Steam Awards?",
+   "earned": 17.1,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": 6.3,
+   "net": 23.4,
    "inBasket": true
   },
   {
@@ -5958,8 +6026,8 @@
    "earned": 2.21,
    "fills": 3,
    "realised": -11.0,
-   "unrealised": 35.9,
-   "net": 27.11,
+   "unrealised": 35.85,
+   "net": 27.06,
    "inBasket": true
   },
   {
@@ -5976,8 +6044,8 @@
    "earned": 8.19,
    "fills": 5,
    "realised": 5.0,
-   "unrealised": 32.1,
-   "net": 45.29,
+   "unrealised": 32.0,
+   "net": 45.19,
    "inBasket": true
   },
   {
@@ -5990,15 +6058,6 @@
    "inBasket": true
   },
   {
-   "q": "Will Frank Ocean release a new song in 2026?",
-   "earned": 1.09,
-   "fills": 3,
-   "realised": 40.0,
-   "unrealised": 43.0,
-   "net": 84.09,
-   "inBasket": true
-  },
-  {
    "q": "Will Trump veto the chip export bill?",
    "earned": 1.89,
    "fills": 2,
@@ -6006,6 +6065,15 @@
    "unrealised": 0,
    "net": 86.09,
    "inBasket": false
+  },
+  {
+   "q": "Will Frank Ocean release a new song in 2026?",
+   "earned": 1.09,
+   "fills": 4,
+   "realised": 87.0,
+   "unrealised": 0.0,
+   "net": 88.09,
+   "inBasket": true
   }
  ],
  "byMarketNote": "Per-market rewards counted from Dec 24 (earlier rewards of rotated-out markets were not attributed); fills and closed P/L back-filled from the start."
