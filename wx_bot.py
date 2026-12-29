@@ -76,6 +76,9 @@ def scan():
         except Exception: continue
         if day != lnow.date(): continue                       # only the market for today, local time
         unit = e['mk'][0]['unit']; vals = []
+        # Dec 29: Celsius (non-US) cities went 50-9, -$43 while US F cities went 15-0, +$26. Several C losses were 3-5 degrees
+        # above our METAR high (Seoul -3 v 2C), which points at a station mismatch with the resolution source. Paused until checked.
+        if unit == 'C' and cfg.get('skipC', True): continue
         for o in obs:
             t = datetime.fromtimestamp(o['obsTime'], timezone.utc).astimezone(z)
             c = tempc(o)
