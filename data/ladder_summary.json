@@ -1,0 +1,31 @@
+{
+ "generated": 1798519349.3276536,
+ "started": 1798519346.8423703,
+ "days": 0.0,
+ "cfg": {
+  "clip": 50,
+  "maxInv": 150,
+  "minHours": 24,
+  "midLo": 0.03,
+  "midHi": 0.97,
+  "maxSpread": 0.1,
+  "feeRate": 0.01,
+  "rebate": 0.2
+ },
+ "quoting": 62,
+ "fills": 0,
+ "sharesFilled": 0,
+ "realised": 0,
+ "unrealised": 0.0,
+ "rebates": 0.0,
+ "total": 0.0,
+ "markout1h": {
+  "n": 0,
+  "avg": null
+ },
+ "byCoin": {},
+ "openInventory": 0.0,
+ "recentFills": [],
+ "closed": [],
+ "note": "Paper only. Fills from real trades through our price, or at our price after the queue ahead of us traded."
+}
