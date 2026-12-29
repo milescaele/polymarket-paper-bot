@@ -1,5 +1,5 @@
 {
- "generated": 1798527041.4693172,
+ "generated": 1798529215.8718007,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -9,56 +9,20 @@
   "lateHi": 0.95,
   "deadHi": 0.985
  },
- "settled": 77,
- "won": 67,
- "staked": 1540.0,
- "pnl": -31.72,
- "open": 13,
+ "settled": 80,
+ "won": 70,
+ "staked": 1600.0,
+ "pnl": -23.77,
+ "open": 12,
  "byRule": {
   "late": {
-   "n": 77,
-   "won": 67,
-   "staked": 1540.0,
-   "pnl": -31.78
+   "n": 80,
+   "won": 70,
+   "staked": 1600.0,
+   "pnl": -23.83
   }
  },
  "recent": [
-  {
-   "ts": 1798409008.3096015,
-   "cid": "0x025ba9244217b967ec3a69e091ba1e6719000b00000000000000000000000500",
-   "slug": "highest-temperature-in-los-angeles-on-december-27-2026",
-   "icao": "KLAX",
-   "bucket": "72\u00b0F to 73\u00b0F",
-   "rule": "late",
-   "maxSoFar": 71,
-   "localHour": 14.05,
-   "price": 0.92,
-   "shares": 21.739,
-   "stake": 20.0,
-   "fee": 0.016,
-   "askSize": 47.69,
-   "status": "won",
-   "settledAt": 1798449777.046003,
-   "pnl": 1.723
-  },
-  {
-   "ts": 1798409566.3618486,
-   "cid": "0x02cc2bc5bc48367a4a40bf1d2cc07ce335000b00000000000000000000000700",
-   "slug": "highest-temperature-in-amsterdam-on-december-27-2026",
-   "icao": "EHAM",
-   "bucket": "11\u00b0C",
-   "rule": "late",
-   "maxSoFar": 10,
-   "localHour": 23.2,
-   "price": 0.947,
-   "shares": 21.119,
-   "stake": 20.0,
-   "fee": 0.0106,
-   "askSize": 40.0,
-   "status": "won",
-   "settledAt": 1798416120.789095,
-   "pnl": 1.1084
-  },
   {
    "ts": 1798409605.052685,
    "cid": "0x027b4aa1aabebd69099aac7cec1b70318b000b00000000000000000000000600",
@@ -523,7 +487,9 @@
    "stake": 20.0,
    "fee": 0.026,
    "askSize": 35.38,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798529161.538031,
+   "pnl": 2.963
   },
   {
    "ts": 1798489470.624335,
@@ -539,7 +505,9 @@
    "stake": 20.0,
    "fee": 0.03,
    "askSize": 28.74,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798529161.5380442,
+   "pnl": 3.499
   },
   {
    "ts": 1798492544.5875344,
@@ -555,7 +523,9 @@
    "stake": 20.0,
    "fee": 0.014,
    "askSize": 74.19,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798529161.538048,
+   "pnl": 1.491
   },
   {
    "ts": 1798495558.2276454,
@@ -716,7 +686,39 @@
    "fee": 0.038,
    "askSize": 120.01,
    "status": "open"
+  },
+  {
+   "ts": 1798527991.7141995,
+   "cid": "0x02b3d62b763f6bd7f764524781a1b71515000b00000000000000000000000100",
+   "slug": "highest-temperature-in-taipei-on-december-29-2026",
+   "icao": "RCSS",
+   "bucket": "19\u00b0C",
+   "rule": "late",
+   "maxSoFar": 18,
+   "localHour": 15.1,
+   "price": 0.84,
+   "shares": 23.81,
+   "stake": 20.0,
+   "fee": 0.032,
+   "askSize": 26.35,
+   "status": "open"
+  },
+  {
+   "ts": 1798528604.9014277,
+   "cid": "0x02f42d427147697d13c81b2d2206502f5b000b00000000000000000000000800",
+   "slug": "highest-temperature-in-chengdu-on-december-29-2026",
+   "icao": "ZUUU",
+   "bucket": "14\u00b0C",
+   "rule": "late",
+   "maxSoFar": 13,
+   "localHour": 15.27,
+   "price": 0.9,
+   "shares": 22.222,
+   "stake": 20.0,
+   "fee": 0.02,
+   "askSize": 87.18,
+   "status": "open"
   }
  ],
- "events": 138
+ "events": 140
 }
