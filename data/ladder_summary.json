@@ -1,7 +1,7 @@
 {
- "generated": 1798526909.6366522,
+ "generated": 1798528800.396657,
  "started": 1798519346.8423703,
- "days": 0.088,
+ "days": 0.109,
  "cfg": {
   "clip": 50,
   "maxInv": 150,
@@ -13,19 +13,32 @@
   "rebate": 0.2
  },
  "quoting": 60,
- "fills": 0,
- "sharesFilled": 0,
+ "fills": 1,
+ "sharesFilled": 50,
  "realised": 0,
  "unrealised": 0.0,
- "rebates": 0.0,
- "total": 0.0,
+ "rebates": 0.01,
+ "total": 0.01,
  "markout1h": {
   "n": 0,
   "avg": null
  },
  "byCoin": {},
- "openInventory": 0.0,
- "recentFills": [],
+ "openInventory": 50.0,
+ "recentFills": [
+  {
+   "ts": 1798527810,
+   "cid": "0x01bc5087479adf6118ddf65da7ce49666a000000000000000000000000000000",
+   "coin": "eth",
+   "q": "Will the price of Ethereum be above $1,500 on December 31?",
+   "side": "bid",
+   "price": 0.84,
+   "n": 50,
+   "mid": 0.85,
+   "hrsLeft": 57.9,
+   "rebate": 0.0134
+  }
+ ],
  "closed": [],
  "note": "Paper only. Fills from real trades through our price, or at our price after the queue ahead of us traded."
 }
