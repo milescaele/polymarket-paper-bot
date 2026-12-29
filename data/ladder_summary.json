@@ -1,7 +1,7 @@
 {
- "generated": 1798556306.2101939,
+ "generated": 1798558196.7109158,
  "started": 1798519346.8423703,
- "days": 0.428,
+ "days": 0.45,
  "cfg": {
   "clip": 50,
   "maxInv": 150,
@@ -13,45 +13,19 @@
   "rebate": 0.2
  },
  "quoting": 55,
- "fills": 73,
- "sharesFilled": 1222.4,
+ "fills": 75,
+ "sharesFilled": 1302.4,
  "realised": 0,
- "unrealised": -19.43,
- "rebates": 0.35,
- "total": -19.08,
+ "unrealised": -33.95,
+ "rebates": 0.36,
+ "total": -33.59,
  "markout1h": {
-  "n": 48,
-  "avg": -0.0241
+  "n": 49,
+  "avg": -0.0236
  },
  "byCoin": {},
- "openInventory": 884.6,
+ "openInventory": 964.6,
  "recentFills": [
-  {
-   "ts": 1798542935,
-   "cid": "0x01aac33a54b260780f6524a0fccb385436000000000000000000000000000000",
-   "coin": "bit",
-   "q": "Will the price of Bitcoin be above $50,000 on January 2?",
-   "side": "bid",
-   "price": 0.3,
-   "n": 6.64,
-   "mid": 0.305,
-   "hrsLeft": 101.7,
-   "rebate": 0.0028,
-   "mo1h": -0.04
-  },
-  {
-   "ts": 1798542936,
-   "cid": "0x01aac33a54b260780f6524a0fccb385436000000000000000000000000000000",
-   "coin": "bit",
-   "q": "Will the price of Bitcoin be above $50,000 on January 2?",
-   "side": "bid",
-   "price": 0.3,
-   "n": 6.64,
-   "mid": 0.305,
-   "hrsLeft": 101.7,
-   "rebate": 0.0028,
-   "mo1h": -0.04
-  },
   {
    "ts": 1798544045,
    "cid": "0x01aac33a54b260780f6524a0fccb385436000000000000000000000000000000",
@@ -309,7 +283,8 @@
    "n": 50,
    "mid": 0.865,
    "hrsLeft": 50.8,
-   "rebate": 0.012
+   "rebate": 0.012,
+   "mo1h": 0.0
   },
   {
    "ts": 1798554668,
@@ -406,6 +381,30 @@
    "mid": 0.125,
    "hrsLeft": 26.1,
    "rebate": 0.0113
+  },
+  {
+   "ts": 1798556429,
+   "cid": "0x01eaea461fd91b702e0e7d25495fea9d1b000000000000000000000000000000",
+   "coin": "eth",
+   "q": "Will the price of Ethereum be above $1,600 on December 30?",
+   "side": "bid",
+   "price": 0.16,
+   "n": 50,
+   "mid": 0.165,
+   "hrsLeft": 26.0,
+   "rebate": 0.0134
+  },
+  {
+   "ts": 1798557720,
+   "cid": "0x014bcc21ff337e34dc6e281c2b38b2b85c000000000000000000000000000000",
+   "coin": "bit",
+   "q": "Will the price of Bitcoin be above $46,000 on December 30?",
+   "side": "bid",
+   "price": 0.92,
+   "n": 30.0,
+   "mid": 0.925,
+   "hrsLeft": 25.6,
+   "rebate": 0.0044
   }
  ],
  "closed": [],
