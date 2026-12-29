@@ -1,5 +1,5 @@
 {
- "generated": 1798582549.2399259,
+ "generated": 1798584771.6535416,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -22,28 +22,16 @@
    "won": 82,
    "staked": 1840.0,
    "pnl": 4.8
+  },
+  "late-shadow": {
+   "n": 2,
+   "won": 2,
+   "staked": 40.0,
+   "pnl": 6.45
   }
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798444375.3988047,
-   "cid": "0x02d76f2f8cc618467e20c1459d70968f6e000b00000000000000000000000700",
-   "slug": "highest-temperature-in-wuhan-on-december-28-2026",
-   "icao": "ZHHH",
-   "bucket": "13\u00b0C",
-   "rule": "late",
-   "maxSoFar": 12,
-   "localHour": 15.87,
-   "price": 0.909,
-   "shares": 22.002,
-   "stake": 20.0,
-   "fee": 0.0182,
-   "askSize": 41.96,
-   "status": "won",
-   "settledAt": 1798481645.5766485,
-   "pnl": 1.9838
-  },
   {
    "ts": 1798446790.4498138,
    "cid": "0x025e483c50c6bd1646f10f89472d9d69b6000b00000000000000000000000400",
@@ -530,7 +518,9 @@
    "stake": 20.0,
    "fee": 0.04,
    "askSize": 30.11,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798582809.5568802,
+   "pnl": 4.96
   },
   {
    "ts": 1798549586.8089852,
@@ -570,7 +560,9 @@
    "stake": 20.0,
    "fee": 0.014,
    "askSize": 28.56,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798582809.556894,
+   "pnl": 1.491
   },
   {
    "ts": 1798550210.7728503,
@@ -771,7 +763,27 @@
    "fee": 0.036,
    "askSize": 25.55,
    "status": "open"
+  },
+  {
+   "ts": 1798582868.9218225,
+   "cid": "0x0214873ce4ac4d27ce7e45e168020dbdd5000b00000000000000000000000800",
+   "slug": "highest-temperature-in-san-francisco-on-december-29-2026",
+   "icao": "KSFO",
+   "bucket": "60\u00b0F to 61\u00b0F",
+   "rule": "late-shadow",
+   "maxSoFar": 55,
+   "maxRaw": 55.0,
+   "cur": 55.0,
+   "fcRest": 55.3,
+   "localHour": 14.35,
+   "price": 0.95,
+   "shares": 21.053,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.01,
+   "askSize": 22.14,
+   "status": "open"
   }
  ],
- "events": 125
+ "events": 123
 }
