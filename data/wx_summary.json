@@ -1,5 +1,5 @@
 {
- "generated": 1798578443.7807972,
+ "generated": 1798580673.0807896,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -26,24 +26,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798441983.934202,
-   "cid": "0x020fe5ed7e7f2eb5af01767d7ba5e509f5000b00000000000000000000000500",
-   "slug": "highest-temperature-in-chengdu-on-december-28-2026",
-   "icao": "ZUUU",
-   "bucket": "11\u00b0C",
-   "rule": "late",
-   "maxSoFar": 10,
-   "localHour": 15.22,
-   "price": 0.95,
-   "shares": 21.053,
-   "stake": 20.0,
-   "fee": 0.01,
-   "askSize": 25.0,
-   "status": "won",
-   "settledAt": 1798481645.5766463,
-   "pnl": 1.043
-  },
   {
    "ts": 1798444375.3988047,
    "cid": "0x02d76f2f8cc618467e20c1459d70968f6e000b00000000000000000000000700",
@@ -769,7 +751,27 @@
    "fee": 0.0112,
    "askSize": 40.0,
    "status": "open"
+  },
+  {
+   "ts": 1798579894.5784464,
+   "cid": "0x02cf439f7b294d7740720df3b371f40a90000b00000000000000000000000800",
+   "slug": "highest-temperature-in-mexico-city-on-december-29-2026",
+   "icao": "MMMX",
+   "bucket": "21\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 20,
+   "maxRaw": 20,
+   "cur": 20,
+   "fcRest": 20.9,
+   "localHour": 15.52,
+   "price": 0.82,
+   "shares": 24.39,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.036,
+   "askSize": 25.55,
+   "status": "open"
   }
  ],
- "events": 127
+ "events": 125
 }
