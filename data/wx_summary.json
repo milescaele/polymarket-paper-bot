@@ -1,5 +1,5 @@
 {
- "generated": 1798552171.9022267,
+ "generated": 1798554914.1588492,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -26,24 +26,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798437852.41008,
-   "cid": "0x0290ea02537fae4fa45a30db6a99f19e92000b00000000000000000000000700",
-   "slug": "highest-temperature-in-guangzhou-on-december-28-2026",
-   "icao": "ZGGG",
-   "bucket": "19\u00b0C",
-   "rule": "late",
-   "maxSoFar": 16,
-   "localHour": 14.07,
-   "price": 0.95,
-   "shares": 21.053,
-   "stake": 20.0,
-   "fee": 0.01,
-   "askSize": 60.0,
-   "status": "lost",
-   "settledAt": 1798481645.5766294,
-   "pnl": -20.01
-  },
   {
    "ts": 1798437862.6815083,
    "cid": "0x023c7355573bef7bd62a5479429ed9dd3f000b00000000000000000000000400",
@@ -738,6 +720,26 @@
    "stake": 20.0,
    "fee": 0.028,
    "askSize": 27.82,
+   "status": "open"
+  },
+  {
+   "ts": 1798554404.4226878,
+   "cid": "0x0230ba9fca81cda743c0223a9f764df4a8000b00000000000000000000000800",
+   "slug": "highest-temperature-in-london-on-december-29-2026",
+   "icao": "EGLC",
+   "bucket": "13\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 12,
+   "maxRaw": 12,
+   "cur": 12,
+   "fcRest": 11.6,
+   "localHour": 14.43,
+   "price": 0.938,
+   "shares": 21.322,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.0124,
+   "askSize": 40.0,
    "status": "open"
   }
  ],
