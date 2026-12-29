@@ -1,5 +1,5 @@
 {
- "generated": 1798516136.099133,
+ "generated": 1798518044.4407723,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 34,
  "staked": 780.0,
  "pnl": -55.07,
- "open": 5,
+ "open": 6,
  "byTag": {
   "tennis": {
    "n": 11,
@@ -64,28 +64,9 @@
   "won": 2,
   "staked": 40.0,
   "pnl": 2.77,
-  "open": 0
+  "open": 1
  },
  "recent": [
-  {
-   "ts": 1798291134.385882,
-   "cid": "0x01433bd7fb8ff28f61bc8ee7bb4c7a5948000000000000000000000000000000",
-   "tag": "tennis",
-   "q": "W15 Antalya: Ilay Yoruk vs Sara Victoria Balan",
-   "slug": "itf-yoruk1-balan1-2026-12-26",
-   "side": "Sara Victoria Balan",
-   "idx": 1,
-   "price": 0.93,
-   "shares": 21.505,
-   "stake": 20.0,
-   "fee": 0.07,
-   "hoursIn": 5.52,
-   "askSize": 1065.95,
-   "other": 0.08,
-   "status": "won",
-   "settledAt": 1798294516.6073008,
-   "pnl": 1.435
-  },
   {
    "ts": 1798291854.3866277,
    "cid": "0x01afd41d6c4658275022a8ddb2e58d37c3000000000000000000000000000000",
@@ -816,7 +797,24 @@
    "status": "won",
    "settledAt": 1798516135.8612964,
    "pnl": 2.122
+  },
+  {
+   "ts": 1798516717.9212115,
+   "cid": "0x018919561bba0aaa9fd837faf7f6bc25ec000000000000000000000000000000",
+   "tag": "nfl",
+   "q": "Giants vs. Lions",
+   "slug": "nfl-nyg-det-2026-12-29",
+   "side": "Lions",
+   "idx": 1,
+   "price": 0.921,
+   "shares": 21.716,
+   "stake": 20.0,
+   "fee": 0.079,
+   "hoursIn": 2.73,
+   "askSize": 246.99,
+   "other": 0.08,
+   "status": "open"
   }
  ],
- "watching": 916
+ "watching": 969
 }
