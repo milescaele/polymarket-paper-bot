@@ -1,5 +1,5 @@
 {
- "generated": 1798519974.8650153,
+ "generated": 1798521895.0726168,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 35,
  "staked": 800.0,
  "pnl": -53.43,
- "open": 5,
+ "open": 6,
  "byTag": {
   "tennis": {
    "n": 11,
@@ -64,28 +64,9 @@
   "won": 3,
   "staked": 60.0,
   "pnl": 4.41,
-  "open": 0
+  "open": 1
  },
  "recent": [
-  {
-   "ts": 1798291854.3866277,
-   "cid": "0x01afd41d6c4658275022a8ddb2e58d37c3000000000000000000000000000000",
-   "tag": "esports",
-   "q": "Dota 2: RISE vs Froglings (BO3) - EPL Masters Playoffs",
-   "slug": "dota2-rise1-frogli-2026-12-26",
-   "side": "RISE",
-   "idx": 0,
-   "price": 0.94,
-   "shares": 21.277,
-   "stake": 20.0,
-   "fee": 0.06,
-   "hoursIn": 3.52,
-   "askSize": 92.11,
-   "other": 0.07,
-   "status": "won",
-   "settledAt": 1798296654.5502677,
-   "pnl": 1.217
-  },
   {
    "ts": 1798294254.3890002,
    "cid": "0x0148619e34c4a95846d54dd521c74ac821000000000000000000000000000000",
@@ -816,7 +797,24 @@
    "status": "won",
    "settledAt": 1798519718.1681783,
    "pnl": 1.637
+  },
+  {
+   "ts": 1798520557.9251015,
+   "cid": "0x01b812f891d14951c2c4f4ee1e6421d71a000000000000000000000000000000",
+   "tag": "nhl",
+   "q": "Los Angeles Kings vs. Vancouver Canucks",
+   "slug": "nhl-lak-van-2026-12-28",
+   "side": "Los Angeles Kings",
+   "idx": 0,
+   "price": 0.91,
+   "shares": 21.978,
+   "stake": 20.0,
+   "fee": 0.09,
+   "hoursIn": 2.54,
+   "askSize": 3585.6911,
+   "other": 0.1,
+   "status": "open"
   }
  ],
- "watching": 968
+ "watching": 975
 }
