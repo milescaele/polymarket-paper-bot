@@ -1,5 +1,5 @@
 {
- "generated": 1798502045.1442554,
+ "generated": 1798510111.9139028,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 64,
  "staked": 1440.0,
  "pnl": 3.11,
- "open": 9,
+ "open": 10,
  "byRule": {
   "late": {
    "n": 72,
@@ -23,24 +23,6 @@
   }
  },
  "recent": [
-  {
-   "ts": 1798382491.6087866,
-   "cid": "0x02a4f7b17ae853a55c1c470f01745e839b000b00000000000000000000000600",
-   "slug": "highest-temperature-in-madrid-on-december-27-2026",
-   "icao": "LEMD",
-   "bucket": "14\u00b0C",
-   "rule": "late",
-   "maxSoFar": 13,
-   "localHour": 15.68,
-   "price": 0.85,
-   "shares": 23.529,
-   "stake": 20.0,
-   "fee": 0.03,
-   "askSize": 28.79,
-   "status": "won",
-   "settledAt": 1798416120.7890913,
-   "pnl": 3.499
-  },
   {
    "ts": 1798393399.4170635,
    "cid": "0x02bfab4b858d009e3b109a20074a44321c000b00000000000000000000000700",
@@ -724,7 +706,23 @@
    "fee": 0.018,
    "askSize": 31.0,
    "status": "open"
+  },
+  {
+   "ts": 1798510041.0236378,
+   "cid": "0x027c89ed2f027d2eb74c8472e122f7ca89000b00000000000000000000000600",
+   "slug": "highest-temperature-in-wellington-on-december-29-2026",
+   "icao": "NZWN",
+   "bucket": "21\u00b0C",
+   "rule": "late",
+   "maxSoFar": 20,
+   "localHour": 15.12,
+   "price": 0.95,
+   "shares": 21.053,
+   "stake": 20.0,
+   "fee": 0.01,
+   "askSize": 71.8,
+   "status": "open"
   }
  ],
- "events": 117
+ "events": 113
 }
