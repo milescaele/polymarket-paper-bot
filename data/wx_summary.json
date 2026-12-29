@@ -1,5 +1,5 @@
 {
- "generated": 1798559200.6249313,
+ "generated": 1798568733.2369978,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -11,17 +11,17 @@
   "coolC": 0.5,
   "fcMarginC": 0.5
  },
- "settled": 85,
- "won": 75,
- "staked": 1700.0,
- "pnl": -15.73,
- "open": 7,
+ "settled": 92,
+ "won": 82,
+ "staked": 1840.0,
+ "pnl": 4.87,
+ "open": 0,
  "byRule": {
   "late": {
-   "n": 85,
-   "won": 75,
-   "staked": 1700.0,
-   "pnl": -15.8
+   "n": 92,
+   "won": 82,
+   "staked": 1840.0,
+   "pnl": 4.8
   }
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
@@ -490,7 +490,9 @@
    "stake": 20.0,
    "fee": 0.034,
    "askSize": 25.88,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798568409.5924973,
+   "pnl": 4.062
   },
   {
    "ts": 1798524440.8133893,
@@ -506,7 +508,9 @@
    "stake": 20.0,
    "fee": 0.012,
    "askSize": 43.51065,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798568409.592516,
+   "pnl": 1.265
   },
   {
    "ts": 1798524449.7688773,
@@ -522,7 +526,9 @@
    "stake": 20.0,
    "fee": 0.0178,
    "askSize": 32.46,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798568409.59252,
+   "pnl": 1.9362
   },
   {
    "ts": 1798526257.5836847,
@@ -538,7 +544,9 @@
    "stake": 20.0,
    "fee": 0.024,
    "askSize": 300.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798568409.5925236,
+   "pnl": 2.703
   },
   {
    "ts": 1798526259.9515102,
@@ -554,7 +562,9 @@
    "stake": 20.0,
    "fee": 0.038,
    "askSize": 120.01,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798568409.5925267,
+   "pnl": 4.653
   },
   {
    "ts": 1798527991.7141995,
@@ -570,7 +580,9 @@
    "stake": 20.0,
    "fee": 0.032,
    "askSize": 26.35,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798568409.5925298,
+   "pnl": 3.778
   },
   {
    "ts": 1798528604.9014277,
@@ -586,7 +598,9 @@
    "stake": 20.0,
    "fee": 0.02,
    "askSize": 87.18,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798568409.5925324,
+   "pnl": 2.202
   },
   {
    "ts": 1798542990.647144,
@@ -749,5 +763,5 @@
    "status": "open"
   }
  ],
- "events": 144
+ "events": 129
 }
