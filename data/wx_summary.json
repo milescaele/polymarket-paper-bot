@@ -1,5 +1,5 @@
 {
- "generated": 1798568733.2369978,
+ "generated": 1798571236.6689544,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -26,24 +26,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798437862.6815083,
-   "cid": "0x023c7355573bef7bd62a5479429ed9dd3f000b00000000000000000000000400",
-   "slug": "highest-temperature-in-manila-on-december-28-2026",
-   "icao": "RPLL",
-   "bucket": "30\u00b0C",
-   "rule": "late",
-   "maxSoFar": 28,
-   "localHour": 14.07,
-   "price": 0.8,
-   "shares": 25.0,
-   "stake": 20.0,
-   "fee": 0.04,
-   "askSize": 30.0,
-   "status": "won",
-   "settledAt": 1798481645.5766325,
-   "pnl": 4.96
-  },
   {
    "ts": 1798439032.9674613,
    "cid": "0x02565207ef41146ab068c990c1173cb762000b00000000000000000000000600",
@@ -761,7 +743,27 @@
    "fee": 0.0124,
    "askSize": 40.0,
    "status": "open"
+  },
+  {
+   "ts": 1798570898.0172184,
+   "cid": "0x02a0c50a54b240dc2506697d3886d994ac000b00000000000000000000000100",
+   "slug": "highest-temperature-in-miami-on-december-29-2026",
+   "icao": "KMIA",
+   "bucket": "64\u00b0F to 65\u00b0F",
+   "rule": "late-shadow",
+   "maxSoFar": 60,
+   "maxRaw": 60.1,
+   "cur": 60.1,
+   "fcRest": 64.9,
+   "localHour": 14.02,
+   "price": 0.91,
+   "shares": 21.978,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.018,
+   "askSize": 42.74,
+   "status": "open"
   }
  ],
- "events": 129
+ "events": 128
 }
