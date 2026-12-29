@@ -1,5 +1,5 @@
 {
- "generated": 1798579552.407082,
+ "generated": 1798581473.113611,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 37,
  "staked": 840.0,
  "pnl": -50.32,
- "open": 5,
+ "open": 6,
  "byTag": {
   "tennis": {
    "n": 11,
@@ -64,28 +64,9 @@
   "won": 5,
   "staked": 100.0,
   "pnl": 7.51,
-  "open": 0
+  "open": 1
  },
  "recent": [
-  {
-   "ts": 1798294516.6073203,
-   "cid": "0x01dc92f29dd4e06c5c4c64eb9aafe86233000000000000000000000000000000",
-   "tag": "esports",
-   "q": "Counter-Strike: RCSF x crazytime vs APG (BO3) - GLuck Community RAVE Playoffs",
-   "slug": "cs2-rcsfxc-apg1-2026-12-26",
-   "side": "APG",
-   "idx": 1,
-   "price": 0.94,
-   "shares": 21.277,
-   "stake": 20.0,
-   "fee": 0.06,
-   "hoursIn": 3.0,
-   "askSize": 59.99,
-   "other": 0.1,
-   "status": "won",
-   "settledAt": 1798299534.5587585,
-   "pnl": 1.217
-  },
   {
    "ts": 1798304118.3972425,
    "cid": "0x0137686cdf4cca4f8728caa4288afef92f000000000000000000000000000000",
@@ -816,7 +797,24 @@
    "status": "won",
    "settledAt": 1798561044.2898545,
    "pnl": 1.217
+  },
+  {
+   "ts": 1798580018.8451188,
+   "cid": "0x019d96dfec6a875f2c9ebc0fc8692368ed000000000000000000000000000000",
+   "tag": "esports",
+   "q": "Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs",
+   "slug": "dota2-yes-z10-2026-12-29",
+   "side": "Yellow Submarine",
+   "idx": 0,
+   "price": 0.91,
+   "shares": 21.978,
+   "stake": 20.0,
+   "fee": 0.09,
+   "hoursIn": 5.56,
+   "askSize": 170.0,
+   "other": 0.11,
+   "status": "open"
   }
  ],
- "watching": 1066
+ "watching": 1072
 }
