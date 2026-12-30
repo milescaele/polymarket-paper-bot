@@ -1,5 +1,5 @@
 {
- "generated": 1798651643.1299741,
+ "generated": 1798653594.8594182,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -32,24 +32,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798484759.7539005,
-   "cid": "0x0234d11101d32931cfd1aa5960021cd1fa000b00000000000000000000000600",
-   "slug": "highest-temperature-in-toronto-on-december-28-2026",
-   "icao": "CYYZ",
-   "bucket": "5\u00b0C",
-   "rule": "late",
-   "maxSoFar": 4,
-   "localHour": 14.08,
-   "price": 0.94,
-   "shares": 21.277,
-   "stake": 20.0,
-   "fee": 0.012,
-   "askSize": 23.9,
-   "status": "won",
-   "settledAt": 1798524362.0517817,
-   "pnl": 1.265
-  },
   {
    "ts": 1798487665.1568024,
    "cid": "0x0232d7c239d57d75b7eab7c563e88d3c22000b00000000000000000000000200",
@@ -832,6 +814,26 @@
    "stake": 20.0,
    "fee": 0.03,
    "askSize": 26.66,
+   "status": "open"
+  },
+  {
+   "ts": 1798652223.8328362,
+   "cid": "0x02f6accd88abb86d46401bd6306a2832ae000b00000000000000000000000800",
+   "slug": "highest-temperature-in-sao-paulo-on-december-30-2026",
+   "icao": "SBGR",
+   "bucket": "37\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 36,
+   "maxRaw": 36,
+   "cur": 36,
+   "fcRest": 36.2,
+   "localHour": 14.62,
+   "price": 0.92,
+   "shares": 21.739,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.016,
+   "askSize": 25.0,
    "status": "open"
   }
  ],
