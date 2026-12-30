@@ -1,5 +1,5 @@
 {
- "generated": 1798603816.3191972,
+ "generated": 1798605736.0469592,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -9,11 +9,11 @@
   "maxHours": 12,
   "maxSum": 1.06
  },
- "settled": 49,
- "won": 43,
- "staked": 980.0,
- "pnl": -62.53,
- "open": 6,
+ "settled": 50,
+ "won": 44,
+ "staked": 1000.0,
+ "pnl": -60.41,
+ "open": 7,
  "byTag": {
   "tennis": {
    "n": 11,
@@ -28,10 +28,10 @@
    "pnl": 22.95
   },
   "cfb": {
-   "n": 4,
-   "won": 4,
-   "staked": 80.0,
-   "pnl": 4.31
+   "n": 5,
+   "won": 5,
+   "staked": 100.0,
+   "pnl": 6.43
   },
   "nba": {
    "n": 4,
@@ -60,51 +60,13 @@
   "open": 0
  },
  "sinceFilter": {
-  "n": 12,
-  "won": 11,
-  "staked": 240.0,
-  "pnl": -4.69,
-  "open": 1
+  "n": 13,
+  "won": 12,
+  "staked": 260.0,
+  "pnl": -2.57,
+  "open": 2
  },
  "recent": [
-  {
-   "ts": 1798321143.7742972,
-   "cid": "0x01983baa6e8e4cc9d8c2244435f52c6df9000000000000000000000000000000",
-   "tag": "cfb",
-   "q": "James Madison vs. Pittsburgh",
-   "slug": "cfb-jmad-pitt-2026-12-26",
-   "side": "James Madison",
-   "idx": 0,
-   "price": 0.93,
-   "shares": 21.505,
-   "stake": 20.0,
-   "fee": 0.07,
-   "hoursIn": 2.65,
-   "askSize": 6573.15,
-   "other": 0.08,
-   "status": "won",
-   "settledAt": 1798333175.1548765,
-   "pnl": 1.435
-  },
-  {
-   "ts": 1798335107.6660507,
-   "cid": "0x01d4676b8ce3b46aab0b8d76371d98056c000000000000000000000000000000",
-   "tag": "nba",
-   "q": "Pelicans vs. Nets",
-   "slug": "nba-nop-bkn-2026-12-26",
-   "side": "Nets",
-   "idx": 1,
-   "price": 0.95,
-   "shares": 21.053,
-   "stake": 20.0,
-   "fee": 0.05,
-   "hoursIn": 2.53,
-   "askSize": 2925.73792,
-   "other": 0.06,
-   "status": "won",
-   "settledAt": 1798336767.5694106,
-   "pnl": 1.003
-  },
   {
    "ts": 1798338687.3415031,
    "cid": "0x01a7ee7c0cfd43fa50ef905b5f4a4adbff000000000000000000000000000000",
@@ -724,7 +686,9 @@
    "hoursIn": 2.53,
    "askSize": 93905.17,
    "other": 0.11,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798604519.1193757,
+   "pnl": 2.122
   },
   {
    "ts": 1798597898.8633523,
@@ -820,7 +784,41 @@
    "status": "won",
    "settledAt": 1798603816.317173,
    "pnl": 1.659
+  },
+  {
+   "ts": 1798605118.9050527,
+   "cid": "0x01bd4e6746ff5892b5b994f695223bf020000000000000000000000000000000",
+   "tag": "cfb",
+   "q": "Houston vs. Oregon",
+   "slug": "cfb-hou-ore-2026-12-29",
+   "side": "Oregon",
+   "idx": 1,
+   "price": 0.9,
+   "shares": 22.222,
+   "stake": 20.0,
+   "fee": 0.1,
+   "hoursIn": 2.53,
+   "askSize": 7284.15112,
+   "other": 0.11,
+   "status": "open"
+  },
+  {
+   "ts": 1798605239.160984,
+   "cid": "0x01269a3b19ca0be4bb86e7979fbee6c866000000000000000000000000000000",
+   "tag": "nhl",
+   "q": "St. Louis Blues vs. Colorado Avalanche",
+   "slug": "nhl-stl-col-2026-12-29",
+   "side": "Colorado Avalanche",
+   "idx": 1,
+   "price": 0.91,
+   "shares": 21.978,
+   "stake": 20.0,
+   "fee": 0.09,
+   "hoursIn": 2.57,
+   "askSize": 9747.11,
+   "other": 0.1,
+   "status": "open"
   }
  ],
- "watching": 1033
+ "watching": 1031
 }
