@@ -1,5 +1,5 @@
 {
- "generated": 1798615444.3261561,
+ "generated": 1798617389.1733282,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -32,24 +32,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798462999.096543,
-   "cid": "0x02ce63a9006b54c4390ede1d974a913301000b00000000000000000000000900",
-   "slug": "highest-temperature-in-madrid-on-december-28-2026",
-   "icao": "LEMD",
-   "bucket": "17\u00b0C",
-   "rule": "late",
-   "maxSoFar": 14,
-   "localHour": 14.05,
-   "price": 0.91,
-   "shares": 21.978,
-   "stake": 20.0,
-   "fee": 0.018,
-   "askSize": 54.43,
-   "status": "won",
-   "settledAt": 1798500845.3280466,
-   "pnl": 1.96
-  },
   {
    "ts": 1798463595.6642928,
    "cid": "0x02ec363789b986147584f8104130167584000b00000000000000000000000700",
@@ -810,6 +792,26 @@
    "stake": 20.0,
    "fee": 0.014,
    "askSize": 100.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798616011.9703827,
+   "cid": "0x023bacae7c48277d960001d67a3ad34acd000b00000000000000000000000400",
+   "slug": "highest-temperature-in-chongqing-on-december-30-2026",
+   "icao": "ZUCK",
+   "bucket": "11\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 10,
+   "maxRaw": 10,
+   "cur": 10,
+   "fcRest": 14.2,
+   "localHour": 15.55,
+   "price": 0.91,
+   "shares": 21.978,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.018,
+   "askSize": 85.0,
    "status": "open"
   }
  ],
