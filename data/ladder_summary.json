@@ -1,7 +1,7 @@
 {
- "generated": 1798593049.3963761,
+ "generated": 1798594940.1755068,
  "started": 1798519346.8423703,
- "days": 0.853,
+ "days": 0.875,
  "cfg": {
   "clip": 50,
   "maxInv": 150,
@@ -12,16 +12,16 @@
   "feeRate": 0.01,
   "rebate": 0.2
  },
- "quoting": 60,
+ "quoting": 58,
  "fills": 116,
  "sharesFilled": 2262.5,
  "realised": 0,
- "unrealised": -58.03,
+ "unrealised": -45.6,
  "rebates": 0.61,
- "total": -57.42,
+ "total": -44.99,
  "markout1h": {
-  "n": 99,
-  "avg": -0.0156
+  "n": 100,
+  "avg": -0.0157
  },
  "byCoin": {},
  "openInventory": 1138.3,
@@ -413,7 +413,8 @@
    "n": 9.62,
    "mid": 0.195,
    "hrsLeft": 88.4,
-   "rebate": 0.0031
+   "rebate": 0.0031,
+   "mo1h": -0.02
   }
  ],
  "closed": [],
