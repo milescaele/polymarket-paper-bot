@@ -1,5 +1,5 @@
 {
- "generated": 1798633464.3014739,
+ "generated": 1798635293.9657717,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -32,24 +32,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798481735.9522839,
-   "cid": "0x022514f963fc10ea5cb6815135f46ddc5e000b00000000000000000000000900",
-   "slug": "highest-temperature-in-buenos-aires-on-december-28-2026",
-   "icao": "SAEZ",
-   "bucket": "32\u00b0C",
-   "rule": "late",
-   "maxSoFar": 31,
-   "localHour": 15.25,
-   "price": 0.93,
-   "shares": 21.505,
-   "stake": 20.0,
-   "fee": 0.014,
-   "askSize": 25.0,
-   "status": "lost",
-   "settledAt": 1798519561.5733154,
-   "pnl": -20.014
-  },
   {
    "ts": 1798484716.6787872,
    "cid": "0x02c793b0040bb1dda3770a71d6990b4dc8000b00000000000000000000000500",
@@ -822,6 +804,26 @@
    "stake": 20.0,
    "fee": 0.02,
    "askSize": 26.74,
+   "status": "open"
+  },
+  {
+   "ts": 1798634033.5083826,
+   "cid": "0x0236e3c2a04a03084fd2a57082b50a28b1000b00000000000000000000000600",
+   "slug": "highest-temperature-in-helsinki-on-december-30-2026",
+   "icao": "EFHK",
+   "bucket": "3\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 2,
+   "maxRaw": 2,
+   "cur": 2,
+   "fcRest": 2.1,
+   "localHour": 14.55,
+   "price": 0.91,
+   "shares": 21.978,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.018,
+   "askSize": 36.14,
    "status": "open"
   }
  ],
