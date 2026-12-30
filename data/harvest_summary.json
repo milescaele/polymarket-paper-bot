@@ -1,5 +1,5 @@
 {
- "generated": 1798629323.2616103,
+ "generated": 1798631245.3620439,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -57,7 +57,7 @@
   "won": 0,
   "staked": 0,
   "pnl": 0,
-  "open": 0
+  "open": 1
  },
  "sinceFilter": {
   "n": 16,
@@ -67,25 +67,6 @@
   "open": 0
  },
  "recent": [
-  {
-   "ts": 1798339527.3422837,
-   "cid": "0x0181c49ea3f0c6f790f3dcc14a9ac6c9dd000000000000000000000000000000",
-   "tag": "nhl",
-   "q": "Toronto Maple Leafs vs. Montreal Canadiens",
-   "slug": "nhl-tor-mon-2026-12-26",
-   "side": "Montreal Canadiens",
-   "idx": 1,
-   "price": 0.91,
-   "shares": 21.978,
-   "stake": 20.0,
-   "fee": 0.09,
-   "hoursIn": 2.76,
-   "askSize": 8962.028034,
-   "other": 0.1,
-   "status": "won",
-   "settledAt": 1798341814.9603221,
-   "pnl": 1.888
-  },
   {
    "ts": 1798339647.5713174,
    "cid": "0x01e275adab2a094c3f7729c7e400613ff3000000000000000000000000000000",
@@ -822,7 +803,25 @@
    "status": "won",
    "settledAt": 1798609574.2828872,
    "pnl": 0.773
+  },
+  {
+   "ts": 1798630281.9798133,
+   "cid": "0x01d2c122100c162eea947961bbd0547e7f000000000000000000000000000000",
+   "tag": "esports",
+   "q": "Mobile Legends Bang Bang: Evil vs PRO Esports (BO7) - EPL World Series Southeast Asia Playoffs",
+   "slug": "mlbb-evil-pro-2026-12-30",
+   "side": "Evil",
+   "idx": 0,
+   "price": 0.92,
+   "shares": 21.739,
+   "stake": 20.0,
+   "fee": 0.08,
+   "hoursIn": 3.77,
+   "askSize": 30.0,
+   "other": 0.45,
+   "status": "open",
+   "shadow": true
   }
  ],
- "watching": 1031
+ "watching": 1026
 }
