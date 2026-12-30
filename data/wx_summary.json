@@ -1,5 +1,5 @@
 {
- "generated": 1798602118.5578449,
+ "generated": 1798603941.2413473,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -32,24 +32,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798456414.2596521,
-   "cid": "0x020c76dba84cd7dba406ef0cf80ffc48cf000b00000000000000000000000500",
-   "slug": "highest-temperature-in-istanbul-on-december-28-2026",
-   "icao": "LTFM",
-   "bucket": "7\u00b0C",
-   "rule": "late",
-   "maxSoFar": 6,
-   "localHour": 14.22,
-   "price": 0.91,
-   "shares": 21.978,
-   "stake": 20.0,
-   "fee": 0.018,
-   "askSize": 30.0,
-   "status": "lost",
-   "settledAt": 1798496045.7972054,
-   "pnl": -20.018
-  },
   {
    "ts": 1798462993.0954278,
    "cid": "0x02f8e3788a3ce9f796295d2de95035285d000b00000000000000000000000700",
@@ -799,7 +781,27 @@
    "fee": 0.0132,
    "askSize": 92.3,
    "status": "open"
+  },
+  {
+   "ts": 1798602662.5646327,
+   "cid": "0x0214873ce4ac4d27ce7e45e168020dbdd5000b00000000000000000000000700",
+   "slug": "highest-temperature-in-san-francisco-on-december-29-2026",
+   "icao": "KSFO",
+   "bucket": "58\u00b0F to 59\u00b0F",
+   "rule": "late-shadow",
+   "maxSoFar": 57,
+   "maxRaw": 57.0,
+   "cur": 52.0,
+   "fcRest": 56.8,
+   "localHour": 19.85,
+   "price": 0.94,
+   "shares": 21.277,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.012,
+   "askSize": 32.56,
+   "status": "open"
   }
  ],
- "events": 113
+ "events": 111
 }
