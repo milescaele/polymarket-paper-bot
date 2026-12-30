@@ -1,5 +1,5 @@
 {
- "generated": 1798637002.1232262,
+ "generated": 1798638922.190945,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -53,11 +53,11 @@
   }
  },
  "shadow": {
-  "n": 0,
+  "n": 1,
   "won": 0,
-  "staked": 0,
-  "pnl": 0,
-  "open": 1
+  "staked": 20.0,
+  "pnl": -20.08,
+  "open": 0
  },
  "sinceFilter": {
   "n": 16,
@@ -819,9 +819,11 @@
    "hoursIn": 3.77,
    "askSize": 30.0,
    "other": 0.45,
-   "status": "open",
-   "shadow": true
+   "status": "lost",
+   "shadow": true,
+   "settledAt": 1798637228.93926,
+   "pnl": -20.08
   }
  ],
- "watching": 1030
+ "watching": 1046
 }
