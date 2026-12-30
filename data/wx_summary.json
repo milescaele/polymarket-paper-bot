@@ -1,5 +1,5 @@
 {
- "generated": 1798649483.825112,
+ "generated": 1798651643.1299741,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -24,32 +24,14 @@
    "pnl": 4.8
   },
   "late-shadow": {
-   "n": 17,
-   "won": 13,
-   "staked": 340.0,
-   "pnl": -50.29
+   "n": 18,
+   "won": 14,
+   "staked": 360.0,
+   "pnl": -48.33
   }
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798484729.2106311,
-   "cid": "0x02f7a13a028c2791ebacdf22302ea75235000b00000000000000000000000400",
-   "slug": "highest-temperature-in-atlanta-on-december-28-2026",
-   "icao": "KATL",
-   "bucket": "50\u00b0F to 51\u00b0F",
-   "rule": "late",
-   "maxSoFar": 48,
-   "localHour": 14.08,
-   "price": 0.88,
-   "shares": 22.727,
-   "stake": 20.0,
-   "fee": 0.024,
-   "askSize": 56.19,
-   "status": "won",
-   "settledAt": 1798526761.569185,
-   "pnl": 2.703
-  },
   {
    "ts": 1798484759.7539005,
    "cid": "0x0234d11101d32931cfd1aa5960021cd1fa000b00000000000000000000000600",
@@ -748,7 +730,9 @@
    "stake": 20.0,
    "fee": 0.018,
    "askSize": 85.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798649763.1666963,
+   "pnl": 1.96
   },
   {
    "ts": 1798630434.5184598,
@@ -829,7 +813,27 @@
    "fee": 0.0286,
    "askSize": 36.27,
    "status": "open"
+  },
+  {
+   "ts": 1798650448.2295437,
+   "cid": "0x02456fff68d39fe92d2a52cd7e20e33384000b00000000000000000000000600",
+   "slug": "highest-temperature-in-buenos-aires-on-december-30-2026",
+   "icao": "SAEZ",
+   "bucket": "24\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 22,
+   "maxRaw": 22,
+   "cur": 22,
+   "fcRest": 23.2,
+   "localHour": 14.12,
+   "price": 0.85,
+   "shares": 23.529,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.03,
+   "askSize": 26.66,
+   "status": "open"
   }
  ],
- "events": 140
+ "events": 128
 }
