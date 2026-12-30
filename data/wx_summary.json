@@ -1,5 +1,5 @@
 {
- "generated": 1798591329.0617328,
+ "generated": 1798593164.2345738,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -32,24 +32,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798446790.4498138,
-   "cid": "0x025e483c50c6bd1646f10f89472d9d69b6000b00000000000000000000000400",
-   "slug": "highest-temperature-in-lucknow-on-december-28-2026",
-   "icao": "VILK",
-   "bucket": "24\u00b0C",
-   "rule": "late",
-   "maxSoFar": 21,
-   "localHour": 14.05,
-   "price": 0.93,
-   "shares": 21.505,
-   "stake": 20.0,
-   "fee": 0.014,
-   "askSize": 80.0,
-   "status": "won",
-   "settledAt": 1798486445.2266023,
-   "pnl": 1.491
-  },
   {
    "ts": 1798456414.2596521,
    "cid": "0x020c76dba84cd7dba406ef0cf80ffc48cf000b00000000000000000000000500",
@@ -794,6 +776,26 @@
    "stake": 20.0,
    "fee": 0.01,
    "askSize": 22.14,
+   "status": "open"
+  },
+  {
+   "ts": 1798593078.4594095,
+   "cid": "0x024c79f3bcd51cf383a6f819b9fcca21ab000b00000000000000000000000900",
+   "slug": "highest-temperature-in-wellington-on-december-30-2026",
+   "icao": "NZWN",
+   "bucket": "25\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 24,
+   "maxRaw": 24,
+   "cur": 24,
+   "fcRest": 20.5,
+   "localHour": 14.18,
+   "price": 0.934,
+   "shares": 21.413,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.0132,
+   "askSize": 92.3,
    "status": "open"
   }
  ],
