@@ -1,5 +1,5 @@
 {
- "generated": 1798596834.8849926,
+ "generated": 1798598018.9952414,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 39,
  "staked": 880.0,
  "pnl": -47.0,
- "open": 6,
+ "open": 8,
  "byTag": {
   "tennis": {
    "n": 11,
@@ -64,43 +64,9 @@
   "won": 7,
   "staked": 140.0,
   "pnl": 10.84,
-  "open": 1
+  "open": 3
  },
  "recent": [
-  {
-   "ts": 1798306263.943786,
-   "cid": "0x02757bf42a202d89298c36b2973df0f56f000300000000000000000000000000",
-   "tag": "soccer",
-   "q": "Will Truro City win on 2026-12-26?",
-   "slug": "nls-tru-tor-2026-12-26",
-   "side": "Yes",
-   "idx": 0,
-   "price": 0.9,
-   "shares": 22.222,
-   "stake": 20.0,
-   "fee": 0.1,
-   "hoursIn": 2.52,
-   "askSize": 1000.0,
-   "other": 0.9,
-   "status": "open"
-  },
-  {
-   "ts": 1798306263.943786,
-   "cid": "0x02757bf42a202d89298c36b2973df0f56f000300000000000000000000000100",
-   "tag": "soccer",
-   "q": "Will Truro City vs. Torquay United end in a draw?",
-   "slug": "nls-tru-tor-2026-12-26",
-   "side": "No",
-   "idx": 1,
-   "price": 0.9,
-   "shares": 22.222,
-   "stake": 20.0,
-   "fee": 0.1,
-   "hoursIn": 2.52,
-   "askSize": 2000.0,
-   "other": 0.83,
-   "status": "open"
-  },
   {
    "ts": 1798306263.943786,
    "cid": "0x02757bf42a202d89298c36b2973df0f56f000300000000000000000000000200",
@@ -813,6 +779,40 @@
    "hoursIn": 2.53,
    "askSize": 93905.17,
    "other": 0.11,
+   "status": "open"
+  },
+  {
+   "ts": 1798597898.8633523,
+   "cid": "0x010d8e0a0df8b07210b202254009676731000000000000000000000000000000",
+   "tag": "nba",
+   "q": "Bulls vs. Hawks",
+   "slug": "nba-chi-atl-2026-12-29",
+   "side": "Hawks",
+   "idx": 1,
+   "price": 0.96,
+   "shares": 20.833,
+   "stake": 20.0,
+   "fee": 0.04,
+   "hoursIn": 2.53,
+   "askSize": 76.0,
+   "other": 0.041,
+   "status": "open"
+  },
+  {
+   "ts": 1798597898.8633523,
+   "cid": "0x01cc10d0fb7457c94b927f2e36c8feeb9a000000000000000000000000000000",
+   "tag": "nhl",
+   "q": "Detroit Red Wings vs. New York Rangers",
+   "slug": "nhl-det-nyr-2026-12-29",
+   "side": "New York Rangers",
+   "idx": 1,
+   "price": 0.966,
+   "shares": 20.704,
+   "stake": 20.0,
+   "fee": 0.034,
+   "hoursIn": 2.53,
+   "askSize": 195.6,
+   "other": 0.038,
    "status": "open"
   }
  ],
