@@ -1,5 +1,5 @@
 {
- "generated": 1798598044.8897486,
+ "generated": 1798599976.7504213,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -9,11 +9,11 @@
   "maxHours": 12,
   "maxSum": 1.06
  },
- "settled": 44,
- "won": 39,
- "staked": 880.0,
- "pnl": -47.0,
- "open": 8,
+ "settled": 45,
+ "won": 40,
+ "staked": 900.0,
+ "pnl": -46.21,
+ "open": 9,
  "byTag": {
   "tennis": {
    "n": 11,
@@ -34,10 +34,10 @@
    "pnl": 4.31
   },
   "nba": {
-   "n": 2,
-   "won": 2,
-   "staked": 40.0,
-   "pnl": 2.44
+   "n": 3,
+   "won": 3,
+   "staked": 60.0,
+   "pnl": 3.23
   },
   "nhl": {
    "n": 7,
@@ -60,49 +60,13 @@
   "open": 0
  },
  "sinceFilter": {
-  "n": 7,
-  "won": 7,
-  "staked": 140.0,
-  "pnl": 10.84,
-  "open": 3
+  "n": 8,
+  "won": 8,
+  "staked": 160.0,
+  "pnl": 11.63,
+  "open": 4
  },
  "recent": [
-  {
-   "ts": 1798306263.943786,
-   "cid": "0x02757bf42a202d89298c36b2973df0f56f000300000000000000000000000200",
-   "tag": "soccer",
-   "q": "Will Torquay United win on 2026-12-26?",
-   "slug": "nls-tru-tor-2026-12-26",
-   "side": "No",
-   "idx": 1,
-   "price": 0.95,
-   "shares": 21.053,
-   "stake": 20.0,
-   "fee": 0.05,
-   "hoursIn": 2.52,
-   "askSize": 2000.0,
-   "other": 0.7,
-   "status": "open"
-  },
-  {
-   "ts": 1798313583.7667482,
-   "cid": "0x013c2e40890c7f457f66a388ef29585e31000000000000000000000000000000",
-   "tag": "esports",
-   "q": "Dota 2: Daxak Club vs GPK Club (BO3) - Winline Star Series Playoffs",
-   "slug": "dota2-daxakc-gpkclu-2026-12-26",
-   "side": "GPK Club",
-   "idx": 1,
-   "price": 0.93,
-   "shares": 21.505,
-   "stake": 20.0,
-   "fee": 0.07,
-   "hoursIn": 3.55,
-   "askSize": 30.61,
-   "other": 0.08,
-   "status": "won",
-   "settledAt": 1798318519.893643,
-   "pnl": 1.435
-  },
   {
    "ts": 1798315863.769126,
    "cid": "0x0148cfee67222478e5c8a2615c5262ee73000000000000000000000000000000",
@@ -796,7 +760,9 @@
    "hoursIn": 2.53,
    "askSize": 76.0,
    "other": 0.041,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798599479.2013128,
+   "pnl": 0.793
   },
   {
    "ts": 1798597898.8633523,
@@ -814,7 +780,41 @@
    "askSize": 195.6,
    "other": 0.038,
    "status": "open"
+  },
+  {
+   "ts": 1798598158.8985913,
+   "cid": "0x01dcb6940293e7ec7282847d064dd4a1ae000000000000000000000000000000",
+   "tag": "nhl",
+   "q": "Nashville Predators vs. Tampa Bay Lightning",
+   "slug": "nhl-nsh-tb-2026-12-29",
+   "side": "Tampa Bay Lightning",
+   "idx": 1,
+   "price": 0.938,
+   "shares": 21.322,
+   "stake": 20.0,
+   "fee": 0.062,
+   "hoursIn": 2.6,
+   "askSize": 24.74,
+   "other": 0.068,
+   "status": "open"
+  },
+  {
+   "ts": 1798598158.8985913,
+   "cid": "0x01f687b4d3726a1ec8e4d099a6b96ea9cc000000000000000000000000000000",
+   "tag": "nhl",
+   "q": "Columbus Blue Jackets vs. Montreal Canadiens",
+   "slug": "nhl-cbj-mon-2026-12-29",
+   "side": "Columbus Blue Jackets",
+   "idx": 0,
+   "price": 0.931,
+   "shares": 21.482,
+   "stake": 20.0,
+   "fee": 0.069,
+   "hoursIn": 2.6,
+   "askSize": 167.818595,
+   "other": 0.07,
+   "status": "open"
   }
  ],
- "watching": 1048
+ "watching": 1039
 }
