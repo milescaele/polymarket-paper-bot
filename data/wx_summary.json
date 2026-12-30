@@ -1,5 +1,5 @@
 {
- "generated": 1798606298.0365846,
+ "generated": 1798608209.854258,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -32,24 +32,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798462993.0954278,
-   "cid": "0x02f8e3788a3ce9f796295d2de95035285d000b00000000000000000000000700",
-   "slug": "highest-temperature-in-milan-on-december-28-2026",
-   "icao": "LIMC",
-   "bucket": "11\u00b0C",
-   "rule": "late",
-   "maxSoFar": 9,
-   "localHour": 14.05,
-   "price": 0.89,
-   "shares": 22.472,
-   "stake": 20.0,
-   "fee": 0.022,
-   "askSize": 51.56,
-   "status": "lost",
-   "settledAt": 1798502045.1423755,
-   "pnl": -20.022
-  },
   {
    "ts": 1798462999.096543,
    "cid": "0x02ce63a9006b54c4390ede1d974a913301000b00000000000000000000000900",
@@ -801,7 +783,27 @@
    "fee": 0.012,
    "askSize": 32.56,
    "status": "open"
+  },
+  {
+   "ts": 1798607470.968825,
+   "cid": "0x02845397a70641e95e13a3ab3149b3a4a0000b00000000000000000000000800",
+   "slug": "highest-temperature-in-seoul-on-december-30-2026",
+   "icao": "RKSI",
+   "bucket": "6\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 5,
+   "maxRaw": 5,
+   "cur": 5,
+   "fcRest": 5.6,
+   "localHour": 14.18,
+   "price": 0.93,
+   "shares": 21.505,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.014,
+   "askSize": 100.0,
+   "status": "open"
   }
  ],
- "events": 111
+ "events": 142
 }
