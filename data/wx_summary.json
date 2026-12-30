@@ -1,5 +1,5 @@
 {
- "generated": 1798657313.8618133,
+ "generated": 1798659530.7664092,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -32,42 +32,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798487665.1568024,
-   "cid": "0x0232d7c239d57d75b7eab7c563e88d3c22000b00000000000000000000000200",
-   "slug": "highest-temperature-in-miami-on-december-28-2026",
-   "icao": "KMIA",
-   "bucket": "68\u00b0F to 69\u00b0F",
-   "rule": "late",
-   "maxSoFar": 67,
-   "localHour": 14.9,
-   "price": 0.94,
-   "shares": 21.277,
-   "stake": 20.0,
-   "fee": 0.012,
-   "askSize": 33.32,
-   "status": "won",
-   "settledAt": 1798526761.569189,
-   "pnl": 1.265
-  },
-  {
-   "ts": 1798488904.9053552,
-   "cid": "0x025ee2836e3c4af97b27fd772c0bb8a3d1000b00000000000000000000000900",
-   "slug": "highest-temperature-in-mexico-city-on-december-28-2026",
-   "icao": "MMMX",
-   "bucket": "23\u00b0C",
-   "rule": "late",
-   "maxSoFar": 21,
-   "localHour": 14.25,
-   "price": 0.87,
-   "shares": 22.989,
-   "stake": 20.0,
-   "fee": 0.026,
-   "askSize": 35.38,
-   "status": "won",
-   "settledAt": 1798529161.538031,
-   "pnl": 2.963
-  },
   {
    "ts": 1798489470.624335,
    "cid": "0x028c13fcb4f49052e17023b960b5e20959000b00000000000000000000000700",
@@ -835,7 +799,47 @@
    "fee": 0.016,
    "askSize": 25.0,
    "status": "open"
+  },
+  {
+   "ts": 1798657636.541975,
+   "cid": "0x02726b297ec62e2536ae898f5c2f012973000b00000000000000000000000700",
+   "slug": "highest-temperature-in-nyc-on-december-30-2026",
+   "icao": "KLGA",
+   "bucket": "46\u00b0F to 47\u00b0F",
+   "rule": "late-shadow",
+   "maxSoFar": 45,
+   "maxRaw": 45.0,
+   "cur": 45.0,
+   "fcRest": 42.6,
+   "localHour": 14.12,
+   "price": 0.924,
+   "shares": 21.645,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.0152,
+   "askSize": 40.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798658191.3431778,
+   "cid": "0x024f2b50764abe02a3e52afb7e44bf67a2000b00000000000000000000000300",
+   "slug": "highest-temperature-in-miami-on-december-30-2026",
+   "icao": "KMIA",
+   "bucket": "66\u00b0F to 67\u00b0F",
+   "rule": "late-shadow",
+   "maxSoFar": 61,
+   "maxRaw": 61.0,
+   "cur": 61.0,
+   "fcRest": 63.1,
+   "localHour": 14.27,
+   "price": 0.79,
+   "shares": 25.316,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.042,
+   "askSize": 142.85,
+   "status": "open"
   }
  ],
- "events": 128
+ "events": 126
 }
