@@ -1,5 +1,5 @@
 {
- "generated": 1798601895.7626336,
+ "generated": 1798603816.3191972,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -9,11 +9,11 @@
   "maxHours": 12,
   "maxSum": 1.06
  },
- "settled": 48,
- "won": 42,
- "staked": 960.0,
- "pnl": -64.19,
- "open": 7,
+ "settled": 49,
+ "won": 43,
+ "staked": 980.0,
+ "pnl": -62.53,
+ "open": 6,
  "byTag": {
   "tennis": {
    "n": 11,
@@ -34,10 +34,10 @@
    "pnl": 4.31
   },
   "nba": {
-   "n": 3,
-   "won": 3,
-   "staked": 60.0,
-   "pnl": 3.23
+   "n": 4,
+   "won": 4,
+   "staked": 80.0,
+   "pnl": 4.89
   },
   "nhl": {
    "n": 10,
@@ -60,11 +60,11 @@
   "open": 0
  },
  "sinceFilter": {
-  "n": 11,
-  "won": 10,
-  "staked": 220.0,
-  "pnl": -6.35,
-  "open": 2
+  "n": 12,
+  "won": 11,
+  "staked": 240.0,
+  "pnl": -4.69,
+  "open": 1
  },
  "recent": [
   {
@@ -817,8 +817,10 @@
    "hoursIn": 2.57,
    "askSize": 2890.37,
    "other": 0.09,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798603816.317173,
+   "pnl": 1.659
   }
  ],
- "watching": 1037
+ "watching": 1033
 }
