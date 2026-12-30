@@ -1,5 +1,5 @@
 {
- "generated": 1798661477.7735844,
+ "generated": 1798663850.5268734,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -32,24 +32,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798492544.5875344,
-   "cid": "0x026e24f3f63f1dd2decc1557751bc185f8000b00000000000000000000000600",
-   "slug": "highest-temperature-in-houston-on-december-28-2026",
-   "icao": "KHOU",
-   "bucket": "64\u00b0F to 65\u00b0F",
-   "rule": "late",
-   "maxSoFar": 63,
-   "localHour": 15.25,
-   "price": 0.93,
-   "shares": 21.505,
-   "stake": 20.0,
-   "fee": 0.014,
-   "askSize": 74.19,
-   "status": "won",
-   "settledAt": 1798529161.538048,
-   "pnl": 1.491
-  },
   {
    "ts": 1798495558.2276454,
    "cid": "0x029fb005f9a687dca8db833ad83b549126000b00000000000000000000000600",
@@ -840,6 +822,26 @@
    "stake": 20.0,
    "fee": 0.028,
    "askSize": 27.14,
+   "status": "open"
+  },
+  {
+   "ts": 1798662989.8204365,
+   "cid": "0x023c38b4a2ce14193de13c762a864395ab000b00000000000000000000000400",
+   "slug": "highest-temperature-in-chicago-on-december-30-2026",
+   "icao": "KORD",
+   "bucket": "42\u00b0F to 43\u00b0F",
+   "rule": "late-shadow",
+   "maxSoFar": 39,
+   "maxRaw": 39.0,
+   "cur": 39.0,
+   "fcRest": 39.2,
+   "localHour": 14.6,
+   "price": 0.892,
+   "shares": 22.422,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.0216,
+   "askSize": 30.0,
    "status": "open"
   }
  ],
