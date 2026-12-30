@@ -1,5 +1,5 @@
 {
- "generated": 1798671226.979413,
+ "generated": 1798673216.511436,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -24,32 +24,14 @@
    "pnl": 4.8
   },
   "late-shadow": {
-   "n": 19,
-   "won": 15,
-   "staked": 380.0,
-   "pnl": -43.68
+   "n": 21,
+   "won": 17,
+   "staked": 420.0,
+   "pnl": -39.52
   }
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798522081.0232158,
-   "cid": "0x029a242d7b95c33bfeba5fcce5c5b12f9c000b00000000000000000000000800",
-   "slug": "highest-temperature-in-busan-on-december-29-2026",
-   "icao": "RKPK",
-   "bucket": "8\u00b0C",
-   "rule": "late",
-   "maxSoFar": 7,
-   "localHour": 14.45,
-   "price": 0.91,
-   "shares": 21.978,
-   "stake": 20.0,
-   "fee": 0.018,
-   "askSize": 30.0,
-   "status": "won",
-   "settledAt": 1798559200.6230333,
-   "pnl": 1.96
-  },
   {
    "ts": 1798523213.7352545,
    "cid": "0x020a2810d68e5abe25537929f7e0b53894000b00000000000000000000000700",
@@ -630,7 +612,9 @@
    "stake": 20.0,
    "fee": 0.02,
    "askSize": 26.74,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798671725.7395883,
+   "pnl": 2.202
   },
   {
    "ts": 1798634033.5083826,
@@ -650,7 +634,9 @@
    "stake": 20.0,
    "fee": 0.018,
    "askSize": 36.14,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798671725.7396011,
+   "pnl": 1.96
   },
   {
    "ts": 1798646184.6892564,
@@ -851,7 +837,27 @@
    "fee": 0.026,
    "askSize": 27.69,
    "status": "open"
+  },
+  {
+   "ts": 1798672991.6755645,
+   "cid": "0x0240f255c336549061b0b7feac7cdee873000b00000000000000000000000600",
+   "slug": "highest-temperature-in-los-angeles-on-december-30-2026",
+   "icao": "KLAX",
+   "bucket": "64\u00b0F to 65\u00b0F",
+   "rule": "late-shadow",
+   "maxSoFar": 63,
+   "maxRaw": 63.0,
+   "cur": 63.0,
+   "fcRest": 61.4,
+   "localHour": 15.38,
+   "price": 0.93,
+   "shares": 21.505,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.014,
+   "askSize": 145.75,
+   "status": "open"
   }
  ],
- "events": 122
+ "events": 119
 }
