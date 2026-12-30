@@ -1,5 +1,5 @@
 {
- "generated": 1798645186.803828,
+ "generated": 1798647074.007262,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -32,24 +32,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798484716.6787872,
-   "cid": "0x02c793b0040bb1dda3770a71d6990b4dc8000b00000000000000000000000500",
-   "slug": "highest-temperature-in-nyc-on-december-28-2026",
-   "icao": "KLGA",
-   "bucket": "48\u00b0F to 49\u00b0F",
-   "rule": "late",
-   "maxSoFar": 47,
-   "localHour": 14.08,
-   "price": 0.74,
-   "shares": 27.027,
-   "stake": 20.0,
-   "fee": 0.052,
-   "askSize": 69.29,
-   "status": "lost",
-   "settledAt": 1798526761.5691712,
-   "pnl": -20.052
-  },
   {
    "ts": 1798484729.2106311,
    "cid": "0x02f7a13a028c2791ebacdf22302ea75235000b00000000000000000000000400",
@@ -826,6 +808,26 @@
    "stake": 20.0,
    "fee": 0.018,
    "askSize": 36.14,
+   "status": "open"
+  },
+  {
+   "ts": 1798646184.6892564,
+   "cid": "0x02b0215ad37b8221c3729dc215dbb645f0000b00000000000000000000000700",
+   "slug": "highest-temperature-in-warsaw-on-december-30-2026",
+   "icao": "EPWA",
+   "bucket": "8\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 7,
+   "maxRaw": 7,
+   "cur": 7,
+   "fcRest": 5.6,
+   "localHour": 16.93,
+   "price": 0.857,
+   "shares": 23.337,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.0286,
+   "askSize": 36.27,
    "status": "open"
   }
  ],
