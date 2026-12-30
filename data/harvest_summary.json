@@ -1,5 +1,5 @@
 {
- "generated": 1798599976.7504213,
+ "generated": 1798601895.7626336,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -9,11 +9,11 @@
   "maxHours": 12,
   "maxSum": 1.06
  },
- "settled": 45,
- "won": 40,
- "staked": 900.0,
- "pnl": -46.21,
- "open": 9,
+ "settled": 48,
+ "won": 42,
+ "staked": 960.0,
+ "pnl": -64.19,
+ "open": 7,
  "byTag": {
   "tennis": {
    "n": 11,
@@ -40,10 +40,10 @@
    "pnl": 3.23
   },
   "nhl": {
-   "n": 7,
-   "won": 7,
-   "staked": 140.0,
-   "pnl": 12.38
+   "n": 10,
+   "won": 9,
+   "staked": 200.0,
+   "pnl": -5.6
   },
   "nfl": {
    "n": 4,
@@ -60,32 +60,13 @@
   "open": 0
  },
  "sinceFilter": {
-  "n": 8,
-  "won": 8,
-  "staked": 160.0,
-  "pnl": 11.63,
-  "open": 4
+  "n": 11,
+  "won": 10,
+  "staked": 220.0,
+  "pnl": -6.35,
+  "open": 2
  },
  "recent": [
-  {
-   "ts": 1798315863.769126,
-   "cid": "0x0148cfee67222478e5c8a2615c5262ee73000000000000000000000000000000",
-   "tag": "cfb",
-   "q": "Virginia vs. Northwestern",
-   "slug": "cfb-vir-nw-2026-12-26",
-   "side": "Northwestern",
-   "idx": 1,
-   "price": 0.96,
-   "shares": 20.833,
-   "stake": 20.0,
-   "fee": 0.04,
-   "hoursIn": 3.18,
-   "askSize": 7590.5867,
-   "other": 0.05,
-   "status": "won",
-   "settledAt": 1798324277.812725,
-   "pnl": 0.793
-  },
   {
    "ts": 1798321143.7742972,
    "cid": "0x01983baa6e8e4cc9d8c2244435f52c6df9000000000000000000000000000000",
@@ -779,7 +760,9 @@
    "hoursIn": 2.53,
    "askSize": 195.6,
    "other": 0.038,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798600935.4142022,
+   "pnl": 0.67
   },
   {
    "ts": 1798598158.8985913,
@@ -796,7 +779,9 @@
    "hoursIn": 2.6,
    "askSize": 24.74,
    "other": 0.068,
-   "status": "open"
+   "status": "lost",
+   "settledAt": 1798600935.4142127,
+   "pnl": -20.062
   },
   {
    "ts": 1798598158.8985913,
@@ -813,8 +798,27 @@
    "hoursIn": 2.6,
    "askSize": 167.818595,
    "other": 0.07,
+   "status": "won",
+   "settledAt": 1798600199.0444252,
+   "pnl": 1.413
+  },
+  {
+   "ts": 1798601639.1421535,
+   "cid": "0x012a7eb5e6538dd002b6634d85edeab0c6000000000000000000000000000000",
+   "tag": "nba",
+   "q": "Heat vs. Mavericks",
+   "slug": "nba-mia-dal-2026-12-29",
+   "side": "Mavericks",
+   "idx": 1,
+   "price": 0.92,
+   "shares": 21.739,
+   "stake": 20.0,
+   "fee": 0.08,
+   "hoursIn": 2.57,
+   "askSize": 2890.37,
+   "other": 0.09,
    "status": "open"
   }
  ],
- "watching": 1039
+ "watching": 1037
 }
