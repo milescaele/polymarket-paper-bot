@@ -1,5 +1,5 @@
 {
- "generated": 1798591077.0384955,
+ "generated": 1798592993.9341757,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -9,10 +9,10 @@
   "maxHours": 12,
   "maxSum": 1.06
  },
- "settled": 43,
- "won": 38,
- "staked": 860.0,
- "pnl": -48.44,
+ "settled": 44,
+ "won": 39,
+ "staked": 880.0,
+ "pnl": -47.0,
  "open": 6,
  "byTag": {
   "tennis": {
@@ -28,10 +28,10 @@
    "pnl": 22.95
   },
   "cfb": {
-   "n": 3,
-   "won": 3,
-   "staked": 60.0,
-   "pnl": 2.88
+   "n": 4,
+   "won": 4,
+   "staked": 80.0,
+   "pnl": 4.31
   },
   "nba": {
    "n": 2,
@@ -60,32 +60,13 @@
   "open": 0
  },
  "sinceFilter": {
-  "n": 6,
-  "won": 6,
-  "staked": 120.0,
-  "pnl": 9.4,
+  "n": 7,
+  "won": 7,
+  "staked": 140.0,
+  "pnl": 10.84,
   "open": 1
  },
  "recent": [
-  {
-   "ts": 1798305183.7582333,
-   "cid": "0x018f6db245dfff6b86bcd15a01b9f1fff3000000000000000000000000000000",
-   "tag": "esports",
-   "q": "Dota 2: Zero Tenacity vs Spirit Academy (BO3) - CIS Battle Playoffs",
-   "slug": "dota2-z10-spirit1-2026-12-26",
-   "side": "Zero Tenacity",
-   "idx": 0,
-   "price": 0.91,
-   "shares": 21.978,
-   "stake": 20.0,
-   "fee": 0.09,
-   "hoursIn": 2.72,
-   "askSize": 10034.08,
-   "other": 0.12,
-   "status": "won",
-   "settledAt": 1798311303.9803257,
-   "pnl": 1.888
-  },
   {
    "ts": 1798306263.943786,
    "cid": "0x02757bf42a202d89298c36b2973df0f56f000300000000000000000000000000",
@@ -813,8 +794,27 @@
    "hoursIn": 3.23,
    "askSize": 4849.528615,
    "other": 0.08,
+   "status": "won",
+   "settledAt": 1798592034.581833,
+   "pnl": 1.435
+  },
+  {
+   "ts": 1798592498.8581634,
+   "cid": "0x012e2f7101868cc9c85b40546f00e700d8000000000000000000000000000000",
+   "tag": "cfb",
+   "q": "Oklahoma State vs. Clemson",
+   "slug": "cfb-okst-clmsn-2026-12-29",
+   "side": "Oklahoma State",
+   "idx": 0,
+   "price": 0.9,
+   "shares": 22.222,
+   "stake": 20.0,
+   "fee": 0.1,
+   "hoursIn": 2.53,
+   "askSize": 93905.17,
+   "other": 0.11,
    "status": "open"
   }
  ],
- "watching": 1049
+ "watching": 1048
 }
