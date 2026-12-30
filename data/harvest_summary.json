@@ -1,5 +1,5 @@
 {
- "generated": 1798605736.0469592,
+ "generated": 1798607656.4074845,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -9,10 +9,10 @@
   "maxHours": 12,
   "maxSum": 1.06
  },
- "settled": 50,
- "won": 44,
- "staked": 1000.0,
- "pnl": -60.41,
+ "settled": 51,
+ "won": 45,
+ "staked": 1020.0,
+ "pnl": -58.52,
  "open": 7,
  "byTag": {
   "tennis": {
@@ -40,10 +40,10 @@
    "pnl": 4.89
   },
   "nhl": {
-   "n": 10,
-   "won": 9,
-   "staked": 200.0,
-   "pnl": -5.6
+   "n": 11,
+   "won": 10,
+   "staked": 220.0,
+   "pnl": -3.71
   },
   "nfl": {
    "n": 4,
@@ -60,32 +60,13 @@
   "open": 0
  },
  "sinceFilter": {
-  "n": 13,
-  "won": 12,
-  "staked": 260.0,
-  "pnl": -2.57,
+  "n": 14,
+  "won": 13,
+  "staked": 280.0,
+  "pnl": -0.68,
   "open": 2
  },
  "recent": [
-  {
-   "ts": 1798338687.3415031,
-   "cid": "0x01a7ee7c0cfd43fa50ef905b5f4a4adbff000000000000000000000000000000",
-   "tag": "nhl",
-   "q": "Detroit Red Wings vs. Nashville Predators",
-   "slug": "nhl-det-nsh-2026-12-26",
-   "side": "Nashville Predators",
-   "idx": 1,
-   "price": 0.9,
-   "shares": 22.222,
-   "stake": 20.0,
-   "fee": 0.1,
-   "hoursIn": 2.52,
-   "askSize": 5739.35,
-   "other": 0.11,
-   "status": "won",
-   "settledAt": 1798341087.5382833,
-   "pnl": 2.122
-  },
   {
    "ts": 1798339527.3422837,
    "cid": "0x0181c49ea3f0c6f790f3dcc14a9ac6c9dd000000000000000000000000000000",
@@ -817,8 +798,27 @@
    "hoursIn": 2.57,
    "askSize": 9747.11,
    "other": 0.1,
+   "status": "won",
+   "settledAt": 1798607399.2014818,
+   "pnl": 1.888
+  },
+  {
+   "ts": 1798607518.9072466,
+   "cid": "0x012c249b235469f36652c4ecb2e572c80c000000000000000000000000000000",
+   "tag": "nhl",
+   "q": "Philadelphia Flyers vs. Seattle Kraken",
+   "slug": "nhl-phi-sea-2026-12-29",
+   "side": "Seattle Kraken",
+   "idx": 1,
+   "price": 0.961,
+   "shares": 20.812,
+   "stake": 20.0,
+   "fee": 0.039,
+   "hoursIn": 2.53,
+   "askSize": 65.24,
+   "other": 0.045,
    "status": "open"
   }
  ],
- "watching": 1031
+ "watching": 1030
 }
