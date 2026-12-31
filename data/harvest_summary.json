@@ -1,5 +1,5 @@
 {
- "generated": 1798690059.4415848,
+ "generated": 1798691982.9465098,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 48,
  "staked": 1080.0,
  "pnl": -54.83,
- "open": 6,
+ "open": 8,
  "byTag": {
   "tennis": {
    "n": 11,
@@ -64,47 +64,9 @@
   "won": 16,
   "staked": 340.0,
   "pnl": 3.01,
-  "open": 1
+  "open": 3
  },
  "recent": [
-  {
-   "ts": 1798342287.3451917,
-   "cid": "0x0135607c588e423d8f188973046cae1720000000000000000000000000000000",
-   "tag": "nhl",
-   "q": "Columbus Blue Jackets vs. Washington Capitals",
-   "slug": "nhl-cbj-wsh-2026-12-26",
-   "side": "Washington Capitals",
-   "idx": 1,
-   "price": 0.918,
-   "shares": 21.786,
-   "stake": 20.0,
-   "fee": 0.082,
-   "hoursIn": 2.52,
-   "askSize": 150.13,
-   "other": 0.084,
-   "status": "won",
-   "settledAt": 1798344695.7258081,
-   "pnl": 1.704
-  },
-  {
-   "ts": 1798349628.8566089,
-   "cid": "0x01f169cf81b52419c421da804d1316b4d7000000000000000000000000000000",
-   "tag": "nhl",
-   "q": "Vancouver Canucks vs. Calgary Flames",
-   "slug": "nhl-van-cal-2026-12-26",
-   "side": "Calgary Flames",
-   "idx": 1,
-   "price": 0.93,
-   "shares": 21.505,
-   "stake": 20.0,
-   "fee": 0.07,
-   "hoursIn": 2.56,
-   "askSize": 442.0,
-   "other": 0.08,
-   "status": "won",
-   "settledAt": 1798351429.0843554,
-   "pnl": 1.435
-  },
   {
    "ts": 1798355988.8626783,
    "cid": "0x01b09f68e10d49891063472f9790846817000000000000000000000000000000",
@@ -820,6 +782,40 @@
    "hoursIn": 3.36,
    "askSize": 2036.93,
    "other": 0.04,
+   "status": "open"
+  },
+  {
+   "ts": 1798691481.2928512,
+   "cid": "0x0151a83cf67d717a7287ada76ccbbbef17000000000000000000000000000000",
+   "tag": "nba",
+   "q": "76ers vs. Suns",
+   "slug": "nba-phi-phx-2026-12-30",
+   "side": "Suns",
+   "idx": 1,
+   "price": 0.959,
+   "shares": 20.855,
+   "stake": 20.0,
+   "fee": 0.041,
+   "hoursIn": 2.52,
+   "askSize": 41025.171391,
+   "other": 0.044,
+   "status": "open"
+  },
+  {
+   "ts": 1798691601.2929592,
+   "cid": "0x01389cd51171209645339fb300be84ce8a000000000000000000000000000000",
+   "tag": "nba",
+   "q": "Knicks vs. Jazz",
+   "slug": "nba-nyk-uta-2026-12-30",
+   "side": "Knicks",
+   "idx": 0,
+   "price": 0.91,
+   "shares": 21.978,
+   "stake": 20.0,
+   "fee": 0.09,
+   "hoursIn": 2.56,
+   "askSize": 14306.21,
+   "other": 0.1,
    "status": "open"
   }
  ],
