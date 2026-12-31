@@ -1,5 +1,5 @@
 {
- "generated": 1798731211.0477052,
+ "generated": 1798741122.0528724,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -15,7 +15,7 @@
  "won": 82,
  "staked": 1840.0,
  "pnl": 4.87,
- "open": 3,
+ "open": 4,
  "byRule": {
   "late": {
    "n": 92,
@@ -24,36 +24,14 @@
    "pnl": 4.8
   },
   "late-shadow": {
-   "n": 35,
-   "won": 28,
-   "staked": 700.0,
-   "pnl": -68.17
+   "n": 42,
+   "won": 33,
+   "staked": 840.0,
+   "pnl": -95.0
   }
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798574507.5261137,
-   "cid": "0x0230b919c638bf65a0680dfb42ee6e00ca000b00000000000000000000000400",
-   "slug": "highest-temperature-in-austin-on-december-29-2026",
-   "icao": "KAUS",
-   "bucket": "58\u00b0F to 59\u00b0F",
-   "rule": "late-shadow",
-   "maxSoFar": 56,
-   "maxRaw": 55.9,
-   "cur": 55.9,
-   "fcRest": 57.5,
-   "localHour": 14.02,
-   "price": 0.77,
-   "shares": 25.974,
-   "shadow": true,
-   "stake": 20.0,
-   "fee": 0.046,
-   "askSize": 45.0,
-   "status": "won",
-   "settledAt": 1798615385.3245475,
-   "pnl": 5.928
-  },
   {
    "ts": 1798575112.2086687,
    "cid": "0x02cf439f7b294d7740720df3b371f40a90000b00000000000000000000000900",
@@ -622,7 +600,9 @@
    "stake": 20.0,
    "fee": 0.034,
    "askSize": 25.88,
-   "status": "open"
+   "status": "lost",
+   "settledAt": 1798740950.2884216,
+   "pnl": -20.034
   },
   {
    "ts": 1798697019.6947627,
@@ -642,7 +622,9 @@
    "stake": 20.0,
    "fee": 0.026,
    "askSize": 37.07,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798740950.288438,
+   "pnl": 2.963
   },
   {
    "ts": 1798697041.272599,
@@ -662,7 +644,9 @@
    "stake": 20.0,
    "fee": 0.036,
    "askSize": 30.27,
-   "status": "open"
+   "status": "lost",
+   "settledAt": 1798740950.2884417,
+   "pnl": -20.036
   },
   {
    "ts": 1798698240.6992588,
@@ -682,7 +666,9 @@
    "stake": 20.0,
    "fee": 0.03,
    "askSize": 35.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798740950.2884438,
+   "pnl": 3.499
   },
   {
    "ts": 1798698857.2242024,
@@ -702,7 +688,9 @@
    "stake": 20.0,
    "fee": 0.018,
    "askSize": 25.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798740950.288446,
+   "pnl": 1.96
   },
   {
    "ts": 1798698893.032773,
@@ -722,7 +710,9 @@
    "stake": 20.0,
    "fee": 0.032,
    "askSize": 33.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798740950.2884479,
+   "pnl": 3.778
   },
   {
    "ts": 1798700003.2664516,
@@ -742,7 +732,9 @@
    "stake": 20.0,
    "fee": 0.01,
    "askSize": 61.89,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798740950.2884495,
+   "pnl": 1.043
   },
   {
    "ts": 1798713247.066159,
@@ -890,7 +882,28 @@
    "fee": 0.012,
    "askSize": 33.0,
    "status": "open"
+  },
+  {
+   "ts": 1798741020.9468908,
+   "cid": "0x0203148b53855b8d823a7b853f9c3c2d8c000b00000000000000000000000400",
+   "slug": "highest-temperature-in-los-angeles-on-december-31-2026",
+   "icao": "KLAX",
+   "bucket": "62\u00b0F to 63\u00b0F",
+   "rule": "dead",
+   "maxSoFar": 64,
+   "maxRaw": 64.0,
+   "cur": 63.0,
+   "fcRest": null,
+   "localHour": 10.28,
+   "price": 0.84,
+   "shares": 23.81,
+   "shadow": false,
+   "cooled": true,
+   "stake": 20.0,
+   "fee": 0.032,
+   "askSize": 80.0,
+   "status": "open"
   }
  ],
- "events": 141
+ "events": 126
 }
