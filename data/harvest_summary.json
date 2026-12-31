@@ -1,5 +1,5 @@
 {
- "generated": 1798688139.4994256,
+ "generated": 1798690059.4415848,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -9,10 +9,10 @@
   "maxHours": 12,
   "maxSum": 1.06
  },
- "settled": 53,
- "won": 47,
- "staked": 1060.0,
- "pnl": -55.62,
+ "settled": 54,
+ "won": 48,
+ "staked": 1080.0,
+ "pnl": -54.83,
  "open": 6,
  "byTag": {
   "tennis": {
@@ -40,10 +40,10 @@
    "pnl": 4.89
   },
   "nhl": {
-   "n": 12,
-   "won": 11,
-   "staked": 240.0,
-   "pnl": -2.94
+   "n": 13,
+   "won": 12,
+   "staked": 260.0,
+   "pnl": -2.15
   },
   "nfl": {
    "n": 4,
@@ -60,32 +60,13 @@
   "open": 0
  },
  "sinceFilter": {
-  "n": 16,
-  "won": 15,
-  "staked": 320.0,
-  "pnl": 2.21,
+  "n": 17,
+  "won": 16,
+  "staked": 340.0,
+  "pnl": 3.01,
   "open": 1
  },
  "recent": [
-  {
-   "ts": 1798342287.3451917,
-   "cid": "0x01e5b3d190e6e0cc258856319c94640d3c000000000000000000000000000000",
-   "tag": "nba",
-   "q": "Suns vs. Mavericks",
-   "slug": "nba-phx-dal-2026-12-26",
-   "side": "Mavericks",
-   "idx": 1,
-   "price": 0.93,
-   "shares": 21.505,
-   "stake": 20.0,
-   "fee": 0.07,
-   "hoursIn": 2.52,
-   "askSize": 3428.44,
-   "other": 0.08,
-   "status": "won",
-   "settledAt": 1798343967.5395634,
-   "pnl": 1.435
-  },
   {
    "ts": 1798342287.3451917,
    "cid": "0x0135607c588e423d8f188973046cae1720000000000000000000000000000000",
@@ -820,8 +801,27 @@
    "hoursIn": 2.56,
    "askSize": 3765.98,
    "other": 0.05,
+   "status": "won",
+   "settledAt": 1798689102.917453,
+   "pnl": 0.793
+  },
+  {
+   "ts": 1798689102.9175646,
+   "cid": "0x01d021a5233f60b78046820fff3516931b000000000000000000000000000000",
+   "tag": "cfb",
+   "q": "Miami (FL) vs. Utah",
+   "slug": "cfb-mia-utah-2026-12-30",
+   "side": "Utah",
+   "idx": 1,
+   "price": 0.97,
+   "shares": 20.619,
+   "stake": 20.0,
+   "fee": 0.03,
+   "hoursIn": 3.36,
+   "askSize": 2036.93,
+   "other": 0.04,
    "status": "open"
   }
  ],
- "watching": 1050
+ "watching": 1054
 }
