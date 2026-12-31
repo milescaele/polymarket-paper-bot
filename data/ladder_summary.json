@@ -1,7 +1,7 @@
 {
- "generated": 1798705105.1811786,
+ "generated": 1798706995.226621,
  "started": 1798519346.8423703,
- "days": 2.15,
+ "days": 2.172,
  "cfg": {
   "clip": 50,
   "maxInv": 150,
@@ -12,13 +12,13 @@
   "feeRate": 0.01,
   "rebate": 0.2
  },
- "quoting": 65,
- "fills": 372,
- "sharesFilled": 6905.1,
+ "quoting": 63,
+ "fills": 377,
+ "sharesFilled": 7038.7,
  "realised": 8.08,
- "unrealised": 68.45,
- "rebates": 1.91,
- "total": 78.44,
+ "unrealised": 70.01,
+ "rebates": 1.93,
+ "total": 80.02,
  "markout1h": {
   "n": 344,
   "avg": -0.0202
@@ -35,73 +35,8 @@
    "pnl": 19.79
   }
  },
- "openInventory": 2054.0,
+ "openInventory": 2013.4,
  "recentFills": [
-  {
-   "ts": 1798700921,
-   "cid": "0x018c7c218d768fc7ccc2031b533efcae0b000000000000000000000000000000",
-   "coin": "bit",
-   "q": "Will the price of Bitcoin be above $48,000 on January 1?",
-   "side": "bid",
-   "price": 0.966,
-   "n": 15.85,
-   "mid": 0.968,
-   "hrsLeft": 33.9,
-   "rebate": 0.001,
-   "mo1h": -0.0015
-  },
-  {
-   "ts": 1798700558,
-   "cid": "0x01e410c20ca946884f396daeb8c7a28193000000000000000000000000000000",
-   "coin": "bit",
-   "q": "Will the price of Bitcoin be above $48,000 on January 2?",
-   "side": "bid",
-   "price": 0.93,
-   "n": 50,
-   "mid": 0.94,
-   "hrsLeft": 58.0,
-   "rebate": 0.0065,
-   "mo1h": 0.01
-  },
-  {
-   "ts": 1798699072,
-   "cid": "0x0192db9e43966080552cfead5c151a0c64000000000000000000000000000000",
-   "coin": "bit",
-   "q": "Will the price of Bitcoin be above $52,000 on January 2?",
-   "side": "bid",
-   "price": 0.36,
-   "n": 15.0,
-   "mid": 0.365,
-   "hrsLeft": 58.4,
-   "rebate": 0.0069,
-   "mo1h": -0.01
-  },
-  {
-   "ts": 1798700534,
-   "cid": "0x0192db9e43966080552cfead5c151a0c64000000000000000000000000000000",
-   "coin": "bit",
-   "q": "Will the price of Bitcoin be above $52,000 on January 2?",
-   "side": "bid",
-   "price": 0.36,
-   "n": 5.0,
-   "mid": 0.365,
-   "hrsLeft": 58.0,
-   "rebate": 0.0023,
-   "mo1h": -0.02
-  },
-  {
-   "ts": 1798700611,
-   "cid": "0x0192db9e43966080552cfead5c151a0c64000000000000000000000000000000",
-   "coin": "bit",
-   "q": "Will the price of Bitcoin be above $52,000 on January 2?",
-   "side": "bid",
-   "price": 0.36,
-   "n": 13.0,
-   "mid": 0.365,
-   "hrsLeft": 57.9,
-   "rebate": 0.006,
-   "mo1h": -0.03
-  },
   {
    "ts": 1798698471,
    "cid": "0x01aac33a54b260780f6524a0fccb385436000000000000000000000000000000",
@@ -423,6 +358,66 @@
    "mid": 0.04,
    "hrsLeft": 32.7,
    "rebate": 0.0029
+  },
+  {
+   "ts": 1798705271,
+   "cid": "0x0192db9e43966080552cfead5c151a0c64000000000000000000000000000000",
+   "coin": "bit",
+   "q": "Will the price of Bitcoin be above $52,000 on January 2?",
+   "side": "ask",
+   "price": 0.31,
+   "n": 7.0,
+   "mid": 0.305,
+   "hrsLeft": 56.6,
+   "rebate": 0.003
+  },
+  {
+   "ts": 1798705279,
+   "cid": "0x01878a0900ee75ee1072e69b99dd245d8e000000000000000000000000000000",
+   "coin": "bit",
+   "q": "Will the price of Bitcoin be above $54,000 on January 3?",
+   "side": "ask",
+   "price": 0.111,
+   "n": 50,
+   "mid": 0.109,
+   "hrsLeft": 80.6,
+   "rebate": 0.0099
+  },
+  {
+   "ts": 1798705831,
+   "cid": "0x0187d91324d237c68b2dc4e3c8b0726383000000000000000000000000000000",
+   "coin": "bit",
+   "q": "Will the price of Bitcoin be above $52,000 on January 1?",
+   "side": "ask",
+   "price": 0.299,
+   "n": 16.61,
+   "mid": 0.2935,
+   "hrsLeft": 32.5,
+   "rebate": 0.007
+  },
+  {
+   "ts": 1798706536,
+   "cid": "0x018c7c218d768fc7ccc2031b533efcae0b000000000000000000000000000000",
+   "coin": "bit",
+   "q": "Will the price of Bitcoin be above $48,000 on January 1?",
+   "side": "ask",
+   "price": 0.967,
+   "n": 50,
+   "mid": 0.9655,
+   "hrsLeft": 32.3,
+   "rebate": 0.0032
+  },
+  {
+   "ts": 1798706651,
+   "cid": "0x01878a0900ee75ee1072e69b99dd245d8e000000000000000000000000000000",
+   "coin": "bit",
+   "q": "Will the price of Bitcoin be above $54,000 on January 3?",
+   "side": "bid",
+   "price": 0.111,
+   "n": 10.0,
+   "mid": 0.112,
+   "hrsLeft": 80.3,
+   "rebate": 0.002
   }
  ],
  "closed": [
