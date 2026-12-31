@@ -4,8 +4,9 @@ These markets settle on the airport's METAR readings, which anyone can read live
 buys NO, at the real best ask with enough size resting there, on temperature buckets the day can no longer (or very likely
 won't) reach:
   dead:  the bucket's top is already below today's high so far (it cannot win)            NO ask <= 0.985
-  late2: after 14:00 local, the bucket starts 1+ degree above today's high so far, the reading has fallen 0.5C (0.9F)+ below
-         that high (the peak has passed) and Open-Meteo's hourly forecast for the rest of today stays 0.5C+ under the bucket  NO ask 0.70-0.95
+  late2: after 14:00 local, the bucket starts 1+ degree above today's high so far and Open-Meteo's hourly forecast for the
+         rest of today stays 0.5C (0.9F)+ under the bucket                                                              NO ask 0.70-0.95
+         (Dec 29-31 also required the reading to have fallen 0.5C below the high; that blocked every bet, so it is now only recorded)
   (the old 'late' rule, without the last two checks, went 70-10 and -$24 by Dec 29; it is kept as unstaked 'late-shadow' bets)
 The Dec 1-25 backtest on price-history midpoints: 'late' NO won 88.5% at an average 85c (+3.6% a bet, both halves positive);
 'dead' buckets were rare but sometimes still priced well below $1. Midpoints may not be buyable; this tests the real asks.
@@ -64,7 +65,8 @@ def ask(tok):
         return a[0] if a else None
     except Exception: return None
 def scan():
-    held = {b['cid'] for b in st['bets']}
+    held = {b['cid'] for b in st['bets'] if not b.get('shadow')}          # a shadow bet no longer blocks a later real bet
+    shadowed = {b['cid'] for b in st['bets'] if b.get('shadow')}
     for e in EV:
         obs = metar(e['icao'])
         if not obs: continue
@@ -98,8 +100,12 @@ def scan():
             rule = None
             if m['hi'] < M: rule, lo, hi = 'dead', 0.0, cfg['deadHi']
             elif hr >= cfg['lateHour'] and m['lo'] - M >= cfg['lateGap']:
-                ok = cooled and fmax is not None and fmax < (m['lo'] - 0.5) - cfg['fcMarginC'] * k
+                # Dec 31: requiring 'cooled' as well blocked every bet (0 in 2 days). On the 31 settled shadow bets, the forecast check
+                # alone (set on Dec 29, before these outcomes) split them 14-1 +$12.73 when it passed v 11-5 -$65.62 when it failed.
+                # So the forecast check decides; 'cooled' is recorded on each bet to keep testing it.
+                ok = fmax is not None and fmax < (m['lo'] - 0.5) - cfg['fcMarginC'] * k
                 rule, lo, hi = ('late2' if ok else 'late-shadow'), cfg['lateLo'], cfg['lateHi']
+                if rule == 'late-shadow' and m['cid'] in shadowed: continue
             if not rule: continue
             a = ask(m['no'])
             if not a: continue
@@ -107,9 +113,9 @@ def scan():
             if lo <= p <= hi and size * p >= cfg['stake']:
                 sh = cfg['stake'] / p; shadow = rule == 'late-shadow'
                 st['bets'].append(dict(ts=now(), cid=m['cid'], slug=e['slug'], icao=sid, bucket=m['title'], rule=rule, maxSoFar=M, maxRaw=round(Mraw, 1), cur=round(cur, 1),
-                                       fcRest=None if fmax is None else round(fmax, 1), localHour=round(hr, 2), price=p, shares=round(sh, 3), shadow=shadow,
+                                       fcRest=None if fmax is None else round(fmax, 1), localHour=round(hr, 2), price=p, shares=round(sh, 3), shadow=shadow, cooled=cooled,
                                        stake=cfg['stake'], fee=round(sh * m['fee'] * p * (1 - p), 4), askSize=size, status='open'))
-                held.add(m['cid'])
+                (shadowed if shadow else held).add(m['cid'])
 FC = {}
 def fc_rest(sid, lat, lon, unit, z, lnow):
     """Highest hourly forecast temperature for the rest of today (local), from Open-Meteo. None if unavailable (then no late bet)."""
