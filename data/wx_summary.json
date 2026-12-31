@@ -1,5 +1,5 @@
 {
- "generated": 1798747844.0424392,
+ "generated": 1798750062.1755922,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -15,7 +15,7 @@
  "won": 82,
  "staked": 1840.0,
  "pnl": 4.87,
- "open": 10,
+ "open": 11,
  "byRule": {
   "late": {
    "n": 92,
@@ -32,28 +32,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798616011.9703827,
-   "cid": "0x023bacae7c48277d960001d67a3ad34acd000b00000000000000000000000400",
-   "slug": "highest-temperature-in-chongqing-on-december-30-2026",
-   "icao": "ZUCK",
-   "bucket": "11\u00b0C",
-   "rule": "late-shadow",
-   "maxSoFar": 10,
-   "maxRaw": 10,
-   "cur": 10,
-   "fcRest": 14.2,
-   "localHour": 15.55,
-   "price": 0.91,
-   "shares": 21.978,
-   "shadow": true,
-   "stake": 20.0,
-   "fee": 0.018,
-   "askSize": 85.0,
-   "status": "won",
-   "settledAt": 1798649763.1666963,
-   "pnl": 1.96
-  },
   {
    "ts": 1798630434.5184598,
    "cid": "0x02785c5c8412918e2f072d9a74ef657a46000b00000000000000000000000700",
@@ -897,6 +875,27 @@
    "stake": 20.0,
    "fee": 0.026,
    "askSize": 41.14,
+   "status": "open"
+  },
+  {
+   "ts": 1798749381.5074387,
+   "cid": "0x025b2d009844b39e8bb4aa74b2b14ad87e000b00000000000000000000000500",
+   "slug": "highest-temperature-in-atlanta-on-december-31-2026",
+   "icao": "KATL",
+   "bucket": "54\u00b0F to 55\u00b0F",
+   "rule": "late2",
+   "maxSoFar": 51,
+   "maxRaw": 51.1,
+   "cur": 51.1,
+   "fcRest": 51.8,
+   "localHour": 15.6,
+   "price": 0.93,
+   "shares": 21.505,
+   "shadow": false,
+   "cooled": false,
+   "stake": 20.0,
+   "fee": 0.014,
+   "askSize": 202.34,
    "status": "open"
   }
  ],
