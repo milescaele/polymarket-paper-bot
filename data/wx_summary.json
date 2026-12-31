@@ -1,5 +1,5 @@
 {
- "generated": 1798694224.4537919,
+ "generated": 1798696615.2805724,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -32,24 +32,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798524440.8133893,
-   "cid": "0x021757c7540a5365a13ca238aa110c9832000b00000000000000000000000700",
-   "slug": "highest-temperature-in-shenzhen-on-december-29-2026",
-   "icao": "ZGSZ",
-   "bucket": "20\u00b0C",
-   "rule": "late",
-   "maxSoFar": 19,
-   "localHour": 14.12,
-   "price": 0.94,
-   "shares": 21.277,
-   "stake": 20.0,
-   "fee": 0.012,
-   "askSize": 43.51065,
-   "status": "won",
-   "settledAt": 1798568409.592516,
-   "pnl": 1.265
-  },
   {
    "ts": 1798524449.7688773,
    "cid": "0x020910c1876f7bede99a9cd2eab14c5d23000b00000000000000000000000600",
@@ -867,7 +849,27 @@
    "fee": 0.018,
    "askSize": 22.22,
    "status": "open"
+  },
+  {
+   "ts": 1798695174.9425807,
+   "cid": "0x0292feda37fb0134b31d74ab66f0f703ef000b00000000000000000000000400",
+   "slug": "highest-temperature-in-seoul-on-december-31-2026",
+   "icao": "RKSI",
+   "bucket": "3\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 2,
+   "maxRaw": 2,
+   "cur": 1,
+   "fcRest": 2.2,
+   "localHour": 14.53,
+   "price": 0.937,
+   "shares": 21.345,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.0126,
+   "askSize": 35.87,
+   "status": "open"
   }
  ],
- "events": 110
+ "events": 141
 }
