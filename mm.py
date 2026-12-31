@@ -17,6 +17,9 @@ Run 2 (from Dec 25, dfracB 0.3, tighter): do tighter quotes earn more reward tha
 cls (from Dec 25): A's rewards, fills and 1h markouts split into 'data' markets (outcome set by a public running statistic:
 Ornn rental indexes, Netflix/Billboard charts, box office) v 'other', to test the pre-registered idea that 'data' markets lose on fills.
 byMarket keeps rewards, fills and closed P/L per market for every market ever quoted (A only), so rotated-out markets stay counted.
+From Dec 31 byMarket[cid]['byDay'] also keeps A's reward per UTC day. Pre-registered test (Dec 31 lab): geopolitics markets
+(ceasefire/war/capture/strike/country names) had 1h fill markouts of -$216 over 60 fills Dec 26-31 v about $188 of reward ever earned;
+exclude them only if, on days from Jan 1 on, their reward minus fill markout is negative and below the other markets' per market-day.
 Usage: python3 mm.py MINUTES
 """
 import os, sys, json, time, math, subprocess, requests, datetime as dt, concurrent.futures as cf
@@ -172,6 +175,7 @@ def step():
         r = quote_and_score(m, m, cfg['dfrac'], bids, asks, bb, ba, tick, mid)   # reward share this minute
         if r:
             st['rewards'][day] = st['rewards'].get(day, 0) + r; m['earned'] = m.get('earned', 0) + r; bym(m)['earned'] += r
+            bd = bym(m).setdefault('byDay', {}); bd[day] = round(bd.get(day, 0) + r, 4)   # per-market reward by day (Dec 31): lets the lab test market groups on held-out days
             st['cls'][mclass(m['q'])]['earned'] += r
         try:
             rB = quote_and_score(m, PB, cfg['dfracB'], bids, asks, bb, ba, tick, mid)
