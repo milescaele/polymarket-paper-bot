@@ -1,5 +1,5 @@
 {
- "generated": 1798754272.8429692,
+ "generated": 1798756655.7454486,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -11,10 +11,10 @@
   "coolC": 0.5,
   "fcMarginC": 0.5
  },
- "settled": 93,
- "won": 83,
- "staked": 1860.0,
- "pnl": 7.39,
+ "settled": 94,
+ "won": 84,
+ "staked": 1880.0,
+ "pnl": 8.43,
  "open": 10,
  "byRule": {
   "late": {
@@ -30,36 +30,14 @@
    "pnl": -90.94
   },
   "late2": {
-   "n": 1,
-   "won": 1,
-   "staked": 20.0,
-   "pnl": 2.53
+   "n": 2,
+   "won": 2,
+   "staked": 40.0,
+   "pnl": 3.57
   }
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798630434.5184598,
-   "cid": "0x02785c5c8412918e2f072d9a74ef657a46000b00000000000000000000000700",
-   "slug": "highest-temperature-in-istanbul-on-december-30-2026",
-   "icao": "LTFM",
-   "bucket": "12\u00b0C",
-   "rule": "late-shadow",
-   "maxSoFar": 11,
-   "maxRaw": 11,
-   "cur": 11,
-   "fcRest": 10.0,
-   "localHour": 14.55,
-   "price": 0.81,
-   "shares": 24.691,
-   "shadow": true,
-   "stake": 20.0,
-   "fee": 0.038,
-   "askSize": 25.26,
-   "status": "won",
-   "settledAt": 1798669325.7472334,
-   "pnl": 4.653
-  },
   {
    "ts": 1798632236.1932173,
    "cid": "0x0228b04224186645fe64d27f0d59e01fc8000b00000000000000000000000700",
@@ -631,7 +609,9 @@
    "stake": 20.0,
    "fee": 0.01,
    "askSize": 40.1,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798754755.9789548,
+   "pnl": 1.043
   },
   {
    "ts": 1798722334.2209845,
@@ -905,7 +885,28 @@
    "fee": 0.014,
    "askSize": 202.34,
    "status": "open"
+  },
+  {
+   "ts": 1798756586.9519804,
+   "cid": "0x024d6d1c00000de977c346113dc5d3b840000b00000000000000000000000200",
+   "slug": "highest-temperature-in-dallas-on-december-31-2026",
+   "icao": "KDAL",
+   "bucket": "64\u00b0F to 65\u00b0F",
+   "rule": "late2",
+   "maxSoFar": 63,
+   "maxRaw": 63.0,
+   "cur": 63.0,
+   "fcRest": 59.4,
+   "localHour": 16.6,
+   "price": 0.88,
+   "shares": 22.727,
+   "shadow": false,
+   "cooled": false,
+   "stake": 20.0,
+   "fee": 0.024,
+   "askSize": 36.66,
+   "status": "open"
   }
  ],
- "events": 122
+ "events": 120
 }
