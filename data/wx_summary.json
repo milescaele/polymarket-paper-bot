@@ -1,5 +1,5 @@
 {
- "generated": 1798698543.3610811,
+ "generated": 1798700608.3197968,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -24,76 +24,14 @@
    "pnl": 4.8
   },
   "late-shadow": {
-   "n": 24,
-   "won": 19,
-   "staked": 480.0,
-   "pnl": -52.73
+   "n": 27,
+   "won": 22,
+   "staked": 540.0,
+   "pnl": -42.87
   }
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798528604.9014277,
-   "cid": "0x02f42d427147697d13c81b2d2206502f5b000b00000000000000000000000800",
-   "slug": "highest-temperature-in-chengdu-on-december-29-2026",
-   "icao": "ZUUU",
-   "bucket": "14\u00b0C",
-   "rule": "late",
-   "maxSoFar": 13,
-   "localHour": 15.27,
-   "price": 0.9,
-   "shares": 22.222,
-   "stake": 20.0,
-   "fee": 0.02,
-   "askSize": 87.18,
-   "status": "won",
-   "settledAt": 1798568409.5925324,
-   "pnl": 2.202
-  },
-  {
-   "ts": 1798542990.647144,
-   "cid": "0x027b2b15054011e40abd46165b13789de8000b00000000000000000000000500",
-   "slug": "highest-temperature-in-ankara-on-december-29-2026",
-   "icao": "LTAC",
-   "bucket": "5\u00b0C",
-   "rule": "late-shadow",
-   "maxSoFar": 4,
-   "maxRaw": 4,
-   "cur": 4,
-   "fcRest": 4.5,
-   "localHour": 14.27,
-   "price": 0.8,
-   "shares": 25.0,
-   "shadow": true,
-   "stake": 20.0,
-   "fee": 0.04,
-   "askSize": 30.11,
-   "status": "won",
-   "settledAt": 1798582809.5568802,
-   "pnl": 4.96
-  },
-  {
-   "ts": 1798549586.8089852,
-   "cid": "0x022355b340bc2164f4025f7f29911cd43a000b00000000000000000000000800",
-   "slug": "highest-temperature-in-paris-on-december-29-2026",
-   "icao": "LFPB",
-   "bucket": "12\u00b0C",
-   "rule": "late-shadow",
-   "maxSoFar": 11,
-   "maxRaw": 11,
-   "cur": 11,
-   "fcRest": 10.7,
-   "localHour": 14.1,
-   "price": 0.95,
-   "shares": 21.053,
-   "shadow": true,
-   "stake": 20.0,
-   "fee": 0.01,
-   "askSize": 73.84,
-   "status": "won",
-   "settledAt": 1798587610.80334,
-   "pnl": 1.043
-  },
   {
    "ts": 1798549642.5379755,
    "cid": "0x02530b3ac11382a9001de3f33d66009e9a000b00000000000000000000000600",
@@ -596,7 +534,9 @@
    "stake": 20.0,
    "fee": 0.0152,
    "askSize": 40.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798699352.7912138,
+   "pnl": 1.6298
   },
   {
    "ts": 1798658191.3431778,
@@ -616,7 +556,9 @@
    "stake": 20.0,
    "fee": 0.042,
    "askSize": 142.85,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798699352.7912288,
+   "pnl": 5.274
   },
   {
    "ts": 1798661247.5910435,
@@ -716,7 +658,9 @@
    "stake": 20.0,
    "fee": 0.026,
    "askSize": 27.69,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798699352.7912328,
+   "pnl": 2.963
   },
   {
    "ts": 1798672991.6755645,
@@ -877,7 +821,67 @@
    "fee": 0.03,
    "askSize": 35.0,
    "status": "open"
+  },
+  {
+   "ts": 1798698857.2242024,
+   "cid": "0x0296e270c3033c4f1dc5ef5486dde3313c000b00000000000000000000000600",
+   "slug": "highest-temperature-in-shenzhen-on-december-31-2026",
+   "icao": "ZGSZ",
+   "bucket": "24\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 23,
+   "maxRaw": 23,
+   "cur": 22,
+   "fcRest": 23.0,
+   "localHour": 14.57,
+   "price": 0.91,
+   "shares": 21.978,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.018,
+   "askSize": 25.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798698893.032773,
+   "cid": "0x02cd3b64b663f86209ba8e4721d13295ab000b00000000000000000000000600",
+   "slug": "highest-temperature-in-guangzhou-on-december-31-2026",
+   "icao": "ZGGG",
+   "bucket": "24\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 23,
+   "maxRaw": 23,
+   "cur": 23,
+   "fcRest": 24.7,
+   "localHour": 14.57,
+   "price": 0.84,
+   "shares": 23.81,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.032,
+   "askSize": 33.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798700003.2664516,
+   "cid": "0x02cf84b523eb3154e050dfe8ba4fbce9ac000b00000000000000000000000400",
+   "slug": "highest-temperature-in-shanghai-on-december-31-2026",
+   "icao": "ZSPD",
+   "bucket": "11\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 10,
+   "maxRaw": 10,
+   "cur": 10,
+   "fcRest": 11.9,
+   "localHour": 14.88,
+   "price": 0.95,
+   "shares": 21.053,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.01,
+   "askSize": 61.89,
+   "status": "open"
   }
  ],
- "events": 139
+ "events": 136
 }
