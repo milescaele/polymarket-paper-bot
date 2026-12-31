@@ -1,7 +1,7 @@
 {
- "generated": 1798692140.6676297,
+ "generated": 1798694030.6640081,
  "started": 1798519346.8423703,
- "days": 2.0,
+ "days": 2.022,
  "cfg": {
   "clip": 50,
   "maxInv": 150,
@@ -12,13 +12,13 @@
   "feeRate": 0.01,
   "rebate": 0.2
  },
- "quoting": 64,
- "fills": 333,
- "sharesFilled": 6173.0,
+ "quoting": 66,
+ "fills": 335,
+ "sharesFilled": 6233.0,
  "realised": 8.08,
- "unrealised": 74.38,
- "rebates": 1.71,
- "total": 84.17,
+ "unrealised": 71.8,
+ "rebates": 1.74,
+ "total": 81.62,
  "markout1h": {
   "n": 308,
   "avg": -0.0215
@@ -35,34 +35,8 @@
    "pnl": 19.79
   }
  },
- "openInventory": 1966.9,
+ "openInventory": 2000.8,
  "recentFills": [
-  {
-   "ts": 1798676892,
-   "cid": "0x015b8df7c971bb2afb1e6c57d2754840a7000000000000000000000000000000",
-   "coin": "eth",
-   "q": "Will the price of Ethereum be above $1,700 on January 1?",
-   "side": "ask",
-   "price": 0.138,
-   "n": 5.72,
-   "mid": 0.13,
-   "hrsLeft": 40.5,
-   "rebate": 0.0014,
-   "mo1h": -0.124
-  },
-  {
-   "ts": 1798676901,
-   "cid": "0x0134be5dfa2850ccb3c32e4f1823024f93000000000000000000000000000000",
-   "coin": "bit",
-   "q": "Will the price of Bitcoin be above $52,000 on January 6?",
-   "side": "bid",
-   "price": 0.37,
-   "n": 50,
-   "mid": 0.38,
-   "hrsLeft": 160.5,
-   "rebate": 0.0233,
-   "mo1h": 0.06
-  },
   {
    "ts": 1798677579,
    "cid": "0x0187d91324d237c68b2dc4e3c8b0726383000000000000000000000000000000",
@@ -426,6 +400,30 @@
    "hrsLeft": 61.4,
    "rebate": 0.0073,
    "mo1h": -0.05
+  },
+  {
+   "ts": 1798692336,
+   "cid": "0x0187d91324d237c68b2dc4e3c8b0726383000000000000000000000000000000",
+   "coin": "bit",
+   "q": "Will the price of Bitcoin be above $52,000 on January 1?",
+   "side": "ask",
+   "price": 0.331,
+   "n": 50,
+   "mid": 0.3305,
+   "hrsLeft": 36.2,
+   "rebate": 0.0221
+  },
+  {
+   "ts": 1798693902,
+   "cid": "0x01878a0900ee75ee1072e69b99dd245d8e000000000000000000000000000000",
+   "coin": "bit",
+   "q": "Will the price of Bitcoin be above $54,000 on January 3?",
+   "side": "bid",
+   "price": 0.151,
+   "n": 10.0,
+   "mid": 0.1525,
+   "hrsLeft": 83.8,
+   "rebate": 0.0026
   }
  ],
  "closed": [
