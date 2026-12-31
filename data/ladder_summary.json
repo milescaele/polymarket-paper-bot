@@ -1,7 +1,7 @@
 {
- "generated": 1798716446.0885432,
+ "generated": 1798718335.5340464,
  "started": 1798519346.8423703,
- "days": 2.281,
+ "days": 2.303,
  "cfg": {
   "clip": 50,
   "maxInv": 150,
@@ -12,16 +12,16 @@
   "feeRate": 0.01,
   "rebate": 0.2
  },
- "quoting": 58,
- "fills": 388,
- "sharesFilled": 7201.7,
+ "quoting": 59,
+ "fills": 389,
+ "sharesFilled": 7251.7,
  "realised": 8.08,
- "unrealised": 71.04,
- "rebates": 1.97,
- "total": 81.09,
+ "unrealised": 71.56,
+ "rebates": 1.98,
+ "total": 81.62,
  "markout1h": {
-  "n": 361,
-  "avg": -0.0193
+  "n": 362,
+  "avg": -0.0192
  },
  "byCoin": {
   "eth": {
@@ -35,21 +35,8 @@
    "pnl": 19.79
   }
  },
- "openInventory": 2103.7,
+ "openInventory": 2153.7,
  "recentFills": [
-  {
-   "ts": 1798699207,
-   "cid": "0x011919eb6a8377d16083847d28c0783827000000000000000000000000000000",
-   "coin": "bit",
-   "q": "Will the price of Bitcoin be above $50,000 on January 3?",
-   "side": "bid",
-   "price": 0.7,
-   "n": 6.0,
-   "mid": 0.71,
-   "hrsLeft": 82.3,
-   "rebate": 0.0025,
-   "mo1h": 0.01
-  },
   {
    "ts": 1798699762,
    "cid": "0x011919eb6a8377d16083847d28c0783827000000000000000000000000000000",
@@ -411,7 +398,8 @@
    "n": 14.0,
    "mid": 0.26,
    "hrsLeft": 30.3,
-   "rebate": 0.0053
+   "rebate": 0.0053,
+   "mo1h": 0.0155
   },
   {
    "ts": 1798715312,
@@ -424,6 +412,18 @@
    "mid": 0.735,
    "hrsLeft": 29.9,
    "rebate": 0.0027
+  },
+  {
+   "ts": 1798718156,
+   "cid": "0x01878a0900ee75ee1072e69b99dd245d8e000000000000000000000000000000",
+   "coin": "bit",
+   "q": "Will the price of Bitcoin be above $54,000 on January 3?",
+   "side": "ask",
+   "price": 0.097,
+   "n": 50,
+   "mid": 0.094,
+   "hrsLeft": 77.1,
+   "rebate": 0.0088
   }
  ],
  "closed": [
