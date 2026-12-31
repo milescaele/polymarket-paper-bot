@@ -1,5 +1,5 @@
 {
- "generated": 1798692240.5789084,
+ "generated": 1798694224.4537919,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -32,24 +32,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798524431.73213,
-   "cid": "0x02e4d9bede5ee77b94cefc7b23a2d32073000b00000000000000000000000600",
-   "slug": "highest-temperature-in-wuhan-on-december-29-2026",
-   "icao": "ZHHH",
-   "bucket": "12\u00b0C",
-   "rule": "late",
-   "maxSoFar": 11,
-   "localHour": 14.12,
-   "price": 0.83,
-   "shares": 24.096,
-   "stake": 20.0,
-   "fee": 0.034,
-   "askSize": 25.88,
-   "status": "won",
-   "settledAt": 1798568409.5924973,
-   "pnl": 4.062
-  },
   {
    "ts": 1798524440.8133893,
    "cid": "0x021757c7540a5365a13ca238aa110c9832000b00000000000000000000000700",
@@ -864,6 +846,26 @@
    "stake": 20.0,
    "fee": 0.028,
    "askSize": 60.63,
+   "status": "open"
+  },
+  {
+   "ts": 1798693421.923689,
+   "cid": "0x024dda204bf4de16c2897ba50a0a87ee53000b00000000000000000000000400",
+   "slug": "highest-temperature-in-tokyo-on-december-31-2026",
+   "icao": "RJTT",
+   "bucket": "9\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 8,
+   "maxRaw": 8,
+   "cur": 7,
+   "fcRest": 8.6,
+   "localHour": 14.05,
+   "price": 0.91,
+   "shares": 21.978,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.018,
+   "askSize": 22.22,
    "status": "open"
   }
  ],
