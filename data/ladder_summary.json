@@ -1,7 +1,7 @@
 {
- "generated": 1798735510.987298,
+ "generated": 1798737401.176675,
  "started": 1798519346.8423703,
- "days": 2.502,
+ "days": 2.524,
  "cfg": {
   "clip": 50,
   "maxInv": 150,
@@ -12,16 +12,16 @@
   "feeRate": 0.01,
   "rebate": 0.2
  },
- "quoting": 55,
- "fills": 530,
- "sharesFilled": 9477.8,
+ "quoting": 64,
+ "fills": 535,
+ "sharesFilled": 9617.9,
  "realised": 8.08,
- "unrealised": -139.71,
- "rebates": 2.56,
- "total": -129.07,
+ "unrealised": -147.09,
+ "rebates": 2.6,
+ "total": -136.42,
  "markout1h": {
-  "n": 477,
-  "avg": -0.0282
+  "n": 486,
+  "avg": -0.0308
  },
  "byCoin": {
   "eth": {
@@ -35,73 +35,8 @@
    "pnl": 19.79
   }
  },
- "openInventory": 2733.7,
+ "openInventory": 2787.3,
  "recentFills": [
-  {
-   "ts": 1798730507,
-   "cid": "0x015f89c40379be6768e3aef2365431db70000000000000000000000000000000",
-   "coin": "eth",
-   "q": "Will the price of Ethereum be above $1,600 on January 5?",
-   "side": "bid",
-   "price": 0.63,
-   "n": 5.0,
-   "mid": 0.645,
-   "hrsLeft": 121.6,
-   "rebate": 0.0023,
-   "mo1h": -0.145
-  },
-  {
-   "ts": 1798731209,
-   "cid": "0x01811aa26519c34f476908fe645e156249000000000000000000000000000000",
-   "coin": "bit",
-   "q": "Will the price of Bitcoin be above $46,000 on January 6?",
-   "side": "bid",
-   "price": 0.91,
-   "n": 50,
-   "mid": 0.92,
-   "hrsLeft": 145.4,
-   "rebate": 0.0082,
-   "mo1h": -0.055
-  },
-  {
-   "ts": 1798730417,
-   "cid": "0x018f024bf7225a00ea8e7f57e676ddd531000000000000000000000000000000",
-   "coin": "bit",
-   "q": "Will the price of Bitcoin be above $50,000 on January 6?",
-   "side": "bid",
-   "price": 0.59,
-   "n": 6.0,
-   "mid": 0.605,
-   "hrsLeft": 145.7,
-   "rebate": 0.0029,
-   "mo1h": -0.165
-  },
-  {
-   "ts": 1798731485,
-   "cid": "0x0134be5dfa2850ccb3c32e4f1823024f93000000000000000000000000000000",
-   "coin": "bit",
-   "q": "Will the price of Bitcoin be above $52,000 on January 6?",
-   "side": "bid",
-   "price": 0.37,
-   "n": 10.0,
-   "mid": 0.38,
-   "hrsLeft": 145.4,
-   "rebate": 0.0047,
-   "mo1h": -0.165
-  },
-  {
-   "ts": 1798731665,
-   "cid": "0x016e439eb774464cf9ac5f80d075ce0a5d000000000000000000000000000000",
-   "coin": "bit",
-   "q": "Will the price of Bitcoin be above $54,000 on January 6?",
-   "side": "bid",
-   "price": 0.17,
-   "n": 50,
-   "mid": 0.19,
-   "hrsLeft": 145.3,
-   "rebate": 0.0141,
-   "mo1h": -0.085
-  },
   {
    "ts": 1798731824,
    "cid": "0x018c7c218d768fc7ccc2031b533efcae0b000000000000000000000000000000",
@@ -138,7 +73,8 @@
    "n": 5.0,
    "mid": 0.485,
    "hrsLeft": 25.1,
-   "rebate": 0.0025
+   "rebate": 0.0025,
+   "mo1h": -0.27
   },
   {
    "ts": 1798732373,
@@ -150,7 +86,8 @@
    "n": 10.0,
    "mid": 0.485,
    "hrsLeft": 25.1,
-   "rebate": 0.005
+   "rebate": 0.005,
+   "mo1h": -0.27
   },
   {
    "ts": 1798732390,
@@ -162,7 +99,8 @@
    "n": 13.74,
    "mid": 0.485,
    "hrsLeft": 25.1,
-   "rebate": 0.0069
+   "rebate": 0.0069,
+   "mo1h": -0.27
   },
   {
    "ts": 1798732792,
@@ -174,7 +112,8 @@
    "n": 9.0,
    "mid": 0.47,
    "hrsLeft": 97.0,
-   "rebate": 0.0045
+   "rebate": 0.0045,
+   "mo1h": -0.1
   },
   {
    "ts": 1798733161,
@@ -186,7 +125,8 @@
    "n": 5.0,
    "mid": 0.0625,
    "hrsLeft": 24.9,
-   "rebate": 0.0006
+   "rebate": 0.0006,
+   "mo1h": -0.026
   },
   {
    "ts": 1798733110,
@@ -198,7 +138,8 @@
    "n": 20.0,
    "mid": 0.901,
    "hrsLeft": 24.9,
-   "rebate": 0.0036
+   "rebate": 0.0036,
+   "mo1h": -0.1045
   },
   {
    "ts": 1798733107,
@@ -210,7 +151,8 @@
    "n": 5.0,
    "mid": 0.635,
    "hrsLeft": 24.9,
-   "rebate": 0.0023
+   "rebate": 0.0023,
+   "mo1h": -0.29
   },
   {
    "ts": 1798733158,
@@ -222,7 +164,8 @@
    "n": 6.0,
    "mid": 0.465,
    "hrsLeft": 120.9,
-   "rebate": 0.003
+   "rebate": 0.003,
+   "mo1h": -0.1
   },
   {
    "ts": 1798733471,
@@ -234,7 +177,8 @@
    "n": 28.47,
    "mid": 0.871,
    "hrsLeft": 24.8,
-   "rebate": 0.0066
+   "rebate": 0.0066,
+   "mo1h": -0.072
   },
   {
    "ts": 1798733807,
@@ -403,6 +347,66 @@
    "mid": 0.23,
    "hrsLeft": 24.3,
    "rebate": 0.0182
+  },
+  {
+   "ts": 1798735886,
+   "cid": "0x011919eb6a8377d16083847d28c0783827000000000000000000000000000000",
+   "coin": "bit",
+   "q": "Will the price of Bitcoin be above $50,000 on January 3?",
+   "side": "bid",
+   "price": 0.33,
+   "n": 6.0,
+   "mid": 0.335,
+   "hrsLeft": 72.1,
+   "rebate": 0.0027
+  },
+  {
+   "ts": 1798735886,
+   "cid": "0x011919eb6a8377d16083847d28c0783827000000000000000000000000000000",
+   "coin": "bit",
+   "q": "Will the price of Bitcoin be above $50,000 on January 3?",
+   "side": "bid",
+   "price": 0.33,
+   "n": 28.0,
+   "mid": 0.335,
+   "hrsLeft": 72.1,
+   "rebate": 0.0124
+  },
+  {
+   "ts": 1798736099,
+   "cid": "0x018c7c218d768fc7ccc2031b533efcae0b000000000000000000000000000000",
+   "coin": "bit",
+   "q": "Will the price of Bitcoin be above $48,000 on January 1?",
+   "side": "ask",
+   "price": 0.808,
+   "n": 6.17,
+   "mid": 0.8035,
+   "hrsLeft": 24.1,
+   "rebate": 0.0019
+  },
+  {
+   "ts": 1798736342,
+   "cid": "0x0155c3c97704e22cfd0d49a68ac3f9c478000000000000000000000000000000",
+   "coin": "eth",
+   "q": "Will the price of Ethereum be above $1,700 on January 2?",
+   "side": "bid",
+   "price": 0.035,
+   "n": 50,
+   "mid": 0.042,
+   "hrsLeft": 48.0,
+   "rebate": 0.0034
+  },
+  {
+   "ts": 1798736703,
+   "cid": "0x0163f54055cc95a6fd59906dae5a08f074000000000000000000000000000000",
+   "coin": "bit",
+   "q": "Will the price of Bitcoin be above $48,000 on January 5?",
+   "side": "ask",
+   "price": 0.68,
+   "n": 50,
+   "mid": 0.67,
+   "hrsLeft": 119.9,
+   "rebate": 0.0218
   }
  ],
  "closed": [
