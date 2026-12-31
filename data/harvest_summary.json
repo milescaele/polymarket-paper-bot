@@ -1,5 +1,5 @@
 {
- "generated": 1798744571.7831326,
+ "generated": 1798746491.5226803,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 51,
  "staked": 1140.0,
  "pnl": -51.54,
- "open": 5,
+ "open": 6,
  "byTag": {
   "tennis": {
    "n": 11,
@@ -64,28 +64,9 @@
   "won": 19,
   "staked": 400.0,
   "pnl": 6.3,
-  "open": 0
+  "open": 1
  },
  "recent": [
-  {
-   "ts": 1798355988.8626783,
-   "cid": "0x01b09f68e10d49891063472f9790846817000000000000000000000000000000",
-   "tag": "tennis",
-   "q": "W35 Pune: Victoria Milovanova vs Sahaja Yamalapalli",
-   "slug": "itf-milova2-yamala1-2026-12-27",
-   "side": "Sahaja Yamalapalli",
-   "idx": 1,
-   "price": 0.96,
-   "shares": 20.833,
-   "stake": 20.0,
-   "fee": 0.04,
-   "hoursIn": 2.62,
-   "askSize": 1679.69,
-   "other": 0.05,
-   "status": "won",
-   "settledAt": 1798359371.6315205,
-   "pnl": 0.793
-  },
   {
    "ts": 1798360789.2886333,
    "cid": "0x0159d365f52aec8923fd07924e78224632000000000000000000000000000000",
@@ -823,7 +804,24 @@
    "status": "won",
    "settledAt": 1798694862.979967,
    "pnl": 1.888
+  },
+  {
+   "ts": 1798745535.3035707,
+   "cid": "0x019a6ff0505c085f9a50767622ebd19785000000000000000000000000000000",
+   "tag": "cfb",
+   "q": "Florida vs. Nebraska",
+   "slug": "cfb-fl-nebr-2026-12-31",
+   "side": "Florida",
+   "idx": 0,
+   "price": 0.91,
+   "shares": 21.978,
+   "stake": 20.0,
+   "fee": 0.09,
+   "hoursIn": 2.54,
+   "askSize": 6487.216501,
+   "other": 0.1,
+   "status": "open"
   }
  ],
- "watching": 1068
+ "watching": 1065
 }
