@@ -1,5 +1,5 @@
 {
- "generated": 1798714758.719326,
+ "generated": 1798716927.2233777,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -15,7 +15,7 @@
  "won": 82,
  "staked": 1840.0,
  "pnl": 4.87,
- "open": 0,
+ "open": 1,
  "byRule": {
   "late": {
    "n": 92,
@@ -32,28 +32,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798550210.7728503,
-   "cid": "0x0297407dc562e07af8dc7925b72defc6c6000b00000000000000000000000600",
-   "slug": "highest-temperature-in-milan-on-december-29-2026",
-   "icao": "LIMC",
-   "bucket": "11\u00b0C",
-   "rule": "late-shadow",
-   "maxSoFar": 10,
-   "maxRaw": 10,
-   "cur": 10,
-   "fcRest": 8.7,
-   "localHour": 14.27,
-   "price": 0.796,
-   "shares": 25.126,
-   "shadow": true,
-   "stake": 20.0,
-   "fee": 0.0408,
-   "askSize": 105.372742,
-   "status": "lost",
-   "settledAt": 1798588809.649799,
-   "pnl": -20.0408
-  },
   {
    "ts": 1798550212.575473,
    "cid": "0x02ebc623e7f62dd4396c390a6611b5e8e8000b00000000000000000000000700",
@@ -889,6 +867,27 @@
    "stake": 20.0,
    "fee": 0.034,
    "askSize": 27.22,
+   "status": "open"
+  },
+  {
+   "ts": 1798715140.0530493,
+   "cid": "0x0234339ae2cff06c5d99f77e5c4e135d2b000b00000000000000000000000600",
+   "slug": "highest-temperature-in-jeddah-on-december-31-2026",
+   "icao": "OEJN",
+   "bucket": "28\u00b0C",
+   "rule": "late2",
+   "maxSoFar": 27,
+   "maxRaw": 27,
+   "cur": 27,
+   "fcRest": 26.8,
+   "localHour": 14.08,
+   "price": 0.887,
+   "shares": 22.548,
+   "shadow": false,
+   "cooled": false,
+   "stake": 20.0,
+   "fee": 0.0226,
+   "askSize": 28.84,
    "status": "open"
   }
  ],
