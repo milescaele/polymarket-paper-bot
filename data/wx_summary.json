@@ -1,5 +1,5 @@
 {
- "generated": 1798712683.199493,
+ "generated": 1798714758.719326,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -32,28 +32,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798549642.5379755,
-   "cid": "0x02530b3ac11382a9001de3f33d66009e9a000b00000000000000000000000600",
-   "slug": "highest-temperature-in-istanbul-on-december-29-2026",
-   "icao": "LTFM",
-   "bucket": "10\u00b0C",
-   "rule": "late-shadow",
-   "maxSoFar": 9,
-   "maxRaw": 9,
-   "cur": 9,
-   "fcRest": 8.9,
-   "localHour": 16.12,
-   "price": 0.93,
-   "shares": 21.505,
-   "shadow": true,
-   "stake": 20.0,
-   "fee": 0.014,
-   "askSize": 28.56,
-   "status": "won",
-   "settledAt": 1798582809.556894,
-   "pnl": 1.491
-  },
   {
    "ts": 1798550210.7728503,
    "cid": "0x0297407dc562e07af8dc7925b72defc6c6000b00000000000000000000000600",
@@ -891,7 +869,28 @@
    "fee": 0.01,
    "askSize": 61.89,
    "status": "open"
+  },
+  {
+   "ts": 1798713247.066159,
+   "cid": "0x021be8bc2a305394815479c4242903725c000b00000000000000000000000600",
+   "slug": "highest-temperature-in-karachi-on-december-31-2026",
+   "icao": "OPKC",
+   "bucket": "25\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 24,
+   "maxRaw": 24,
+   "cur": 24,
+   "fcRest": 24.4,
+   "localHour": 15.57,
+   "price": 0.83,
+   "shares": 24.096,
+   "shadow": true,
+   "cooled": false,
+   "stake": 20.0,
+   "fee": 0.034,
+   "askSize": 27.22,
+   "status": "open"
   }
  ],
- "events": 135
+ "events": 144
 }
