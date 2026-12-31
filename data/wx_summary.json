@@ -1,5 +1,5 @@
 {
- "generated": 1798677769.5450857,
+ "generated": 1798679580.056514,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -32,24 +32,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798523213.7352545,
-   "cid": "0x020a2810d68e5abe25537929f7e0b53894000b00000000000000000000000700",
-   "slug": "highest-temperature-in-tokyo-on-december-29-2026",
-   "icao": "RJTT",
-   "bucket": "12\u00b0C",
-   "rule": "late",
-   "maxSoFar": 11,
-   "localHour": 14.77,
-   "price": 0.95,
-   "shares": 21.053,
-   "stake": 20.0,
-   "fee": 0.01,
-   "askSize": 59.97896,
-   "status": "won",
-   "settledAt": 1798559200.6230364,
-   "pnl": 1.043
-  },
   {
    "ts": 1798524431.73213,
    "cid": "0x02e4d9bede5ee77b94cefc7b23a2d32073000b00000000000000000000000600",
@@ -859,7 +841,27 @@
    "fee": 0.014,
    "askSize": 145.75,
    "status": "open"
+  },
+  {
+   "ts": 1798678961.613703,
+   "cid": "0x027aab8b736bfc2cea1e448901ce897cf0000b00000000000000000000000800",
+   "slug": "highest-temperature-in-wellington-on-december-31-2026",
+   "icao": "NZWN",
+   "bucket": "25\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 24,
+   "maxRaw": 24,
+   "cur": 24,
+   "fcRest": 21.6,
+   "localHour": 14.03,
+   "price": 0.86,
+   "shares": 23.256,
+   "shadow": true,
+   "stake": 20.0,
+   "fee": 0.028,
+   "askSize": 60.63,
+   "status": "open"
   }
  ],
- "events": 113
+ "events": 112
 }
