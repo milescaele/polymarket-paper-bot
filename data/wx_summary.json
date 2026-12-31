@@ -1,5 +1,5 @@
 {
- "generated": 1798729241.8030562,
+ "generated": 1798731211.0477052,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -24,10 +24,10 @@
    "pnl": 4.8
   },
   "late-shadow": {
-   "n": 33,
-   "won": 26,
-   "staked": 660.0,
-   "pnl": -71.46
+   "n": 35,
+   "won": 28,
+   "staked": 700.0,
+   "pnl": -68.17
   }
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
@@ -578,7 +578,9 @@
    "stake": 20.0,
    "fee": 0.018,
    "askSize": 22.22,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798731211.0456753,
+   "pnl": 1.96
   },
   {
    "ts": 1798695174.9425807,
@@ -598,7 +600,9 @@
    "stake": 20.0,
    "fee": 0.0126,
    "askSize": 35.87,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798731211.0456846,
+   "pnl": 1.3324
   },
   {
    "ts": 1798697014.5302966,
