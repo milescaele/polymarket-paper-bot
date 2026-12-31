@@ -1,5 +1,5 @@
 {
- "generated": 1798743541.685858,
+ "generated": 1798745858.0302174,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -15,7 +15,7 @@
  "won": 82,
  "staked": 1840.0,
  "pnl": 4.87,
- "open": 4,
+ "open": 6,
  "byRule": {
   "late": {
    "n": 92,
@@ -24,80 +24,14 @@
    "pnl": 4.8
   },
   "late-shadow": {
-   "n": 42,
-   "won": 33,
-   "staked": 840.0,
-   "pnl": -95.0
+   "n": 43,
+   "won": 34,
+   "staked": 860.0,
+   "pnl": -90.94
   }
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798575112.2086687,
-   "cid": "0x02cf439f7b294d7740720df3b371f40a90000b00000000000000000000000900",
-   "slug": "highest-temperature-in-mexico-city-on-december-29-2026",
-   "icao": "MMMX",
-   "bucket": "22\u00b0C",
-   "rule": "late-shadow",
-   "maxSoFar": 20,
-   "maxRaw": 20,
-   "cur": 20,
-   "fcRest": 20.9,
-   "localHour": 14.18,
-   "price": 0.93,
-   "shares": 21.505,
-   "shadow": true,
-   "stake": 20.0,
-   "fee": 0.014,
-   "askSize": 34.28,
-   "status": "won",
-   "settledAt": 1798615385.3245523,
-   "pnl": 1.491
-  },
-  {
-   "ts": 1798575664.5782826,
-   "cid": "0x027abcd158bfbc62edf079c4ea40d4e6f7000b00000000000000000000000700",
-   "slug": "highest-temperature-in-warsaw-on-december-29-2026",
-   "icao": "EPWA",
-   "bucket": "7\u00b0C",
-   "rule": "late-shadow",
-   "maxSoFar": 6,
-   "maxRaw": 6,
-   "cur": 6,
-   "fcRest": 5.5,
-   "localHour": 21.35,
-   "price": 0.944,
-   "shares": 21.186,
-   "shadow": true,
-   "stake": 20.0,
-   "fee": 0.0112,
-   "askSize": 40.0,
-   "status": "won",
-   "settledAt": 1798587610.8033626,
-   "pnl": 1.1748
-  },
-  {
-   "ts": 1798579894.5784464,
-   "cid": "0x02cf439f7b294d7740720df3b371f40a90000b00000000000000000000000800",
-   "slug": "highest-temperature-in-mexico-city-on-december-29-2026",
-   "icao": "MMMX",
-   "bucket": "21\u00b0C",
-   "rule": "late-shadow",
-   "maxSoFar": 20,
-   "maxRaw": 20,
-   "cur": 20,
-   "fcRest": 20.9,
-   "localHour": 15.52,
-   "price": 0.82,
-   "shares": 24.39,
-   "shadow": true,
-   "stake": 20.0,
-   "fee": 0.036,
-   "askSize": 25.55,
-   "status": "lost",
-   "settledAt": 1798615385.3245559,
-   "pnl": -20.036
-  },
   {
    "ts": 1798582868.9218225,
    "cid": "0x0214873ce4ac4d27ce7e45e168020dbdd5000b00000000000000000000000800",
@@ -755,7 +689,9 @@
    "stake": 20.0,
    "fee": 0.034,
    "askSize": 27.22,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798745750.1413634,
+   "pnl": 4.062
   },
   {
    "ts": 1798715140.0530493,
@@ -903,7 +839,70 @@
    "fee": 0.032,
    "askSize": 80.0,
    "status": "open"
+  },
+  {
+   "ts": 1798744005.9833128,
+   "cid": "0x028b93e663d8f710fb6f9c42a52bb1d543000b00000000000000000000000700",
+   "slug": "highest-temperature-in-nyc-on-december-31-2026",
+   "icao": "KLGA",
+   "bucket": "48\u00b0F to 49\u00b0F",
+   "rule": "late2",
+   "maxSoFar": 46,
+   "maxRaw": 46.0,
+   "cur": 46.0,
+   "fcRest": 44.4,
+   "localHour": 14.1,
+   "price": 0.901,
+   "shares": 22.198,
+   "shadow": false,
+   "cooled": false,
+   "stake": 20.0,
+   "fee": 0.0198,
+   "askSize": 25.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798744588.4585137,
+   "cid": "0x02b0058b7b59b2be81bf857db1bbdf8028000b00000000000000000000000a00",
+   "slug": "highest-temperature-in-buenos-aires-on-december-31-2026",
+   "icao": "SAEZ",
+   "bucket": "30\u00b0C or higher",
+   "rule": "late2",
+   "maxSoFar": 29,
+   "maxRaw": 29,
+   "cur": 29,
+   "fcRest": 27.2,
+   "localHour": 16.27,
+   "price": 0.95,
+   "shares": 21.053,
+   "shadow": false,
+   "cooled": false,
+   "stake": 20.0,
+   "fee": 0.01,
+   "askSize": 200.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798745175.6142452,
+   "cid": "0x0284e40cdb7c4016f89bd8d97dc07835ba000b00000000000000000000000600",
+   "slug": "highest-temperature-in-miami-on-december-31-2026",
+   "icao": "KMIA",
+   "bucket": "74\u00b0F to 75\u00b0F",
+   "rule": "late-shadow",
+   "maxSoFar": 73,
+   "maxRaw": 73.4,
+   "cur": 72.0,
+   "fcRest": 75.0,
+   "localHour": 14.43,
+   "price": 0.94,
+   "shares": 21.277,
+   "shadow": true,
+   "cooled": true,
+   "stake": 20.0,
+   "fee": 0.012,
+   "askSize": 30.0,
+   "status": "open"
   }
  ],
- "events": 126
+ "events": 124
 }
