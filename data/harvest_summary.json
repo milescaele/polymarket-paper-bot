@@ -1,5 +1,5 @@
 {
- "generated": 1798760188.5289395,
+ "generated": 1798762107.3334162,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 51,
  "staked": 1160.0,
  "pnl": -71.63,
- "open": 5,
+ "open": 6,
  "byTag": {
   "tennis": {
    "n": 11,
@@ -64,26 +64,9 @@
   "won": 19,
   "staked": 420.0,
   "pnl": -13.79,
-  "open": 0
+  "open": 1
  },
  "recent": [
-  {
-   "ts": 1798360789.2886333,
-   "cid": "0x0159d365f52aec8923fd07924e78224632000000000000000000000000000000",
-   "tag": "tennis",
-   "q": "M25 Bali: Ethan David Zapp vs Yu Tanaka",
-   "slug": "itf-zapp1-tanaka1-2026-12-27",
-   "side": "Yu Tanaka",
-   "idx": 1,
-   "price": 0.96,
-   "shares": 20.833,
-   "stake": 20.0,
-   "fee": 0.04,
-   "hoursIn": 2.53,
-   "askSize": 30.0,
-   "other": 0.5,
-   "status": "open"
-  },
   {
    "ts": 1798368011.2734668,
    "cid": "0x01e9826e339a4e9067bb7cf7d8f948ff2f000000000000000000000000000000",
@@ -823,7 +806,24 @@
    "status": "lost",
    "settledAt": 1798757306.9207752,
    "pnl": -20.09
+  },
+  {
+   "ts": 1798761153.876238,
+   "cid": "0x0104e2f819c606e49535499a0817a18e87000000000000000000000000000000",
+   "tag": "cfb",
+   "q": "USC vs. Ole Miss",
+   "slug": "cfb-usc-miss-2026-12-31",
+   "side": "Ole Miss",
+   "idx": 1,
+   "price": 0.92,
+   "shares": 21.739,
+   "stake": 20.0,
+   "fee": 0.08,
+   "hoursIn": 3.13,
+   "askSize": 13294.89,
+   "other": 0.09,
+   "status": "open"
   }
  ],
- "watching": 1055
+ "watching": 1054
 }
