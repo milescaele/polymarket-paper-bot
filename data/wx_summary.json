@@ -1,5 +1,5 @@
 {
- "generated": 1798791840.1847656,
+ "generated": 1798793660.7044444,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -15,7 +15,7 @@
  "won": 91,
  "staked": 2060.0,
  "pnl": -11.04,
- "open": 2,
+ "open": 3,
  "byRule": {
   "late": {
    "n": 92,
@@ -38,28 +38,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798646184.6892564,
-   "cid": "0x02b0215ad37b8221c3729dc215dbb645f0000b00000000000000000000000700",
-   "slug": "highest-temperature-in-warsaw-on-december-30-2026",
-   "icao": "EPWA",
-   "bucket": "8\u00b0C",
-   "rule": "late-shadow",
-   "maxSoFar": 7,
-   "maxRaw": 7,
-   "cur": 7,
-   "fcRest": 5.6,
-   "localHour": 16.93,
-   "price": 0.857,
-   "shares": 23.337,
-   "shadow": true,
-   "stake": 20.0,
-   "fee": 0.0286,
-   "askSize": 36.27,
-   "status": "won",
-   "settledAt": 1798674125.675261,
-   "pnl": 3.3084
-  },
   {
    "ts": 1798650448.2295437,
    "cid": "0x02456fff68d39fe92d2a52cd7e20e33384000b00000000000000000000000600",
@@ -929,6 +907,27 @@
    "stake": 20.0,
    "fee": 0.012,
    "askSize": 33.33,
+   "status": "open"
+  },
+  {
+   "ts": 1798792385.214978,
+   "cid": "0x02d9da831a60845c1c4530ba8a831f8af0000b00000000000000000000000700",
+   "slug": "highest-temperature-in-lucknow-on-january-1-2027",
+   "icao": "VILK",
+   "bucket": "22\u00b0C",
+   "rule": "late2",
+   "maxSoFar": 21,
+   "maxRaw": 21,
+   "cur": 21,
+   "fcRest": 19.5,
+   "localHour": 14.05,
+   "price": 0.92,
+   "shares": 21.739,
+   "shadow": false,
+   "cooled": false,
+   "stake": 20.0,
+   "fee": 0.016,
+   "askSize": 39.03,
    "status": "open"
   }
  ],
