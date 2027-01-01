@@ -1,5 +1,5 @@
 {
- "generated": 1798812787.6666844,
+ "generated": 1798814699.097077,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -57,7 +57,7 @@
   "won": 0,
   "staked": 20.0,
   "pnl": -20.08,
-  "open": 0
+  "open": 1
  },
  "sinceFilter": {
   "n": 25,
@@ -67,25 +67,6 @@
   "open": 0
  },
  "recent": [
-  {
-   "ts": 1798379779.982886,
-   "cid": "0x017efe1b8454aa76dc6fe666edc07ffc4b000000000000000000000000000000",
-   "tag": "esports",
-   "q": "Dota 2: Zero Tenacity vs MODUS (BO3) - CIS Battle Playoffs",
-   "slug": "dota2-z10-modus-2026-12-27",
-   "side": "Zero Tenacity",
-   "idx": 0,
-   "price": 0.95,
-   "shares": 21.053,
-   "stake": 20.0,
-   "fee": 0.05,
-   "hoursIn": 2.94,
-   "askSize": 7416.49,
-   "other": 0.07,
-   "status": "won",
-   "settledAt": 1798385539.4186475,
-   "pnl": 1.003
-  },
   {
    "ts": 1798381811.2877555,
    "cid": "0x01a8a4c073dc116af855bff454ee14e621000000000000000000000000000000",
@@ -825,6 +806,24 @@
    "status": "won",
    "settledAt": 1798776270.6739943,
    "pnl": 0.589
+  },
+  {
+   "ts": 1798813851.2558382,
+   "cid": "0x01a4bccea291c143ea632070d1ac3130ac000000000000000000000000000000",
+   "tag": "esports",
+   "q": "Honor of Kings: Dominator Esports vs Natus Vincere (BO7) - Honor of Kings International Championship",
+   "slug": "hok-dmt-navi-2027-01-01",
+   "side": "Natus Vincere",
+   "idx": 1,
+   "price": 0.94,
+   "shares": 21.277,
+   "stake": 20.0,
+   "fee": 0.06,
+   "hoursIn": 2.76,
+   "askSize": 50.0,
+   "other": null,
+   "status": "open",
+   "shadow": true
   }
  ],
  "watching": 1074
