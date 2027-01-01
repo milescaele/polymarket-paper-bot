@@ -1,5 +1,5 @@
 {
- "generated": 1798807451.69145,
+ "generated": 1798809773.8840442,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -44,28 +44,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798662989.8204365,
-   "cid": "0x023c38b4a2ce14193de13c762a864395ab000b00000000000000000000000400",
-   "slug": "highest-temperature-in-chicago-on-december-30-2026",
-   "icao": "KORD",
-   "bucket": "42\u00b0F to 43\u00b0F",
-   "rule": "late-shadow",
-   "maxSoFar": 39,
-   "maxRaw": 39.0,
-   "cur": 39.0,
-   "fcRest": 39.2,
-   "localHour": 14.6,
-   "price": 0.892,
-   "shares": 22.422,
-   "shadow": true,
-   "stake": 20.0,
-   "fee": 0.0216,
-   "askSize": 30.0,
-   "status": "won",
-   "settledAt": 1798701752.8316164,
-   "pnl": 2.4004
-  },
   {
    "ts": 1798664192.365373,
    "cid": "0x028a1bc39940296db04cdf50ea5ed71ebb000b00000000000000000000000500",
@@ -933,6 +911,27 @@
    "stake": 20.0,
    "fee": 0.014,
    "askSize": 25.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798808613.3667681,
+   "cid": "0x02ea8449b2652d35e733ac81562251d643000b00000000000000000000000600",
+   "slug": "highest-temperature-in-milan-on-january-1-2027",
+   "icao": "LIMC",
+   "bucket": "8\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 7,
+   "maxRaw": 7,
+   "cur": 7,
+   "fcRest": 7.3,
+   "localHour": 14.05,
+   "price": 0.95,
+   "shares": 21.053,
+   "shadow": true,
+   "cooled": false,
+   "stake": 20.0,
+   "fee": 0.01,
+   "askSize": 50.0,
    "status": "open"
   }
  ],
