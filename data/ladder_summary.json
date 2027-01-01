@@ -1,7 +1,7 @@
 {
- "generated": 1798805976.8360958,
+ "generated": 1798807866.1704304,
  "started": 1798519346.8423703,
- "days": 3.317,
+ "days": 3.339,
  "cfg": {
   "clip": 50,
   "maxInv": 150,
@@ -15,15 +15,15 @@
   "rebate": 0.2
  },
  "quoting": 28,
- "fills": 581,
- "sharesFilled": 10526.2,
+ "fills": 582,
+ "sharesFilled": 10536.2,
  "realised": -7.78,
- "unrealised": -81.24,
+ "unrealised": -84.97,
  "rebates": 2.8,
- "total": -86.22,
+ "total": -89.95,
  "markout1h": {
-  "n": 548,
-  "avg": -0.0283
+  "n": 551,
+  "avg": -0.0281
  },
  "byCoin": {
   "eth": {
@@ -37,21 +37,8 @@
    "pnl": 5.89
   }
  },
- "openInventory": 2604.7,
+ "openInventory": 2594.7,
  "recentFills": [
-  {
-   "ts": 1798760107,
-   "cid": "0x01aee52c76350ce725a9940b6f0ab77ad6000000000000000000000000000000",
-   "coin": "bit",
-   "q": "Will the price of Bitcoin be above $44,000 on January 4?",
-   "side": "ask",
-   "price": 0.971,
-   "n": 50,
-   "mid": 0.9655,
-   "hrsLeft": 89.4,
-   "rebate": 0.0028,
-   "mo1h": 0.0025
-  },
   {
    "ts": 1798771010,
    "cid": "0x014de38b5863a055e1351bd65f516671de000000000000000000000000000000",
@@ -374,7 +361,8 @@
    "n": 5.41,
    "mid": 0.58,
    "hrsLeft": 29.5,
-   "rebate": 0.0026
+   "rebate": 0.0026,
+   "mo1h": 0.01
   },
   {
    "ts": 1798803046,
@@ -386,7 +374,8 @@
    "n": 7.0,
    "mid": 0.58,
    "hrsLeft": 29.5,
-   "rebate": 0.0034
+   "rebate": 0.0034,
+   "mo1h": 0.01
   },
   {
    "ts": 1798803074,
@@ -398,7 +387,8 @@
    "n": 10.0,
    "mid": 0.58,
    "hrsLeft": 29.5,
-   "rebate": 0.0048
+   "rebate": 0.0048,
+   "mo1h": 0.01
   },
   {
    "ts": 1798799545,
@@ -425,6 +415,18 @@
    "hrsLeft": 150.8,
    "rebate": 0.006,
    "mo1h": 0.015
+  },
+  {
+   "ts": 1798807810,
+   "cid": "0x01e410c20ca946884f396daeb8c7a28193000000000000000000000000000000",
+   "coin": "bit",
+   "q": "Will the price of Bitcoin be above $48,000 on January 2?",
+   "side": "ask",
+   "price": 0.87,
+   "n": 9.98,
+   "mid": 0.865,
+   "hrsLeft": 28.2,
+   "rebate": 0.0023
   }
  ],
  "closed": [
