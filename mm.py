@@ -28,7 +28,7 @@ DATA = 'data'; STATE = f'{DATA}/mm_state.json'
 CFG = dict(markets=15, clip=100, dfrac=0.5, dfracB=0.7, minDays=4, stopDays=3, minRate=20, maxMinSize=200, bankroll=5000.0)
 now = time.time
 import re
-DATA_MKT = re.compile(r'netflix|billboard|box office|domestic gross|top us|#\d|global top|spotify|chart|rental price|gdp|cpi|inflation|rate in|say "|jobs report|unemployment', re.I)
+DATA_MKT = re.compile(r'netflix|billboard|box office|domestic gross|top us|#\d|global top|spotify|chart|rental price|gdp|cpi|inflation|rate in|say "|jobs report|unemployment|\bppi\b|\bpce\b|jolts|payrolls|retail sales', re.I)   # ppi..retail sales added Jan 1: economic prints the Dec 26 rule meant to cover
 
 def load():
     if os.path.exists(STATE): return json.load(open(STATE))
