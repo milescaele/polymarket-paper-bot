@@ -1,5 +1,5 @@
 {
- "generated": 1798767490.888952,
+ "generated": 1798769869.404817,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -15,7 +15,7 @@
  "won": 85,
  "staked": 1900.0,
  "pnl": 13.39,
- "open": 9,
+ "open": 10,
  "byRule": {
   "late": {
    "n": 92,
@@ -38,28 +38,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798632236.1932173,
-   "cid": "0x0228b04224186645fe64d27f0d59e01fc8000b00000000000000000000000700",
-   "slug": "highest-temperature-in-cape-town-on-december-30-2026",
-   "icao": "FACT",
-   "bucket": "27\u00b0C",
-   "rule": "late-shadow",
-   "maxSoFar": 25,
-   "maxRaw": 25,
-   "cur": 25,
-   "fcRest": 27.7,
-   "localHour": 14.05,
-   "price": 0.9,
-   "shares": 22.222,
-   "shadow": true,
-   "stake": 20.0,
-   "fee": 0.02,
-   "askSize": 26.74,
-   "status": "won",
-   "settledAt": 1798671725.7395883,
-   "pnl": 2.202
-  },
   {
    "ts": 1798634033.5083826,
    "cid": "0x0236e3c2a04a03084fd2a57082b50a28b1000b00000000000000000000000600",
@@ -913,6 +891,27 @@
    "stake": 20.0,
    "fee": 0.024,
    "askSize": 36.66,
+   "status": "open"
+  },
+  {
+   "ts": 1798768642.1781917,
+   "cid": "0x02e7272b733e471ceebb1cdc0b526ec999000b00000000000000000000000900",
+   "slug": "highest-temperature-in-wellington-on-january-1-2027",
+   "icao": "NZWN",
+   "bucket": "25\u00b0C",
+   "rule": "late2",
+   "maxSoFar": 23,
+   "maxRaw": 23,
+   "cur": 23,
+   "fcRest": 21.3,
+   "localHour": 14.95,
+   "price": 0.907,
+   "shares": 22.051,
+   "shadow": false,
+   "cooled": false,
+   "stake": 20.0,
+   "fee": 0.0186,
+   "askSize": 26.56,
    "status": "open"
   }
  ],
