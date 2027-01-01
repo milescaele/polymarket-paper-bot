@@ -36,7 +36,8 @@ def load():
 st = load(); st['cfg'] = {**CFG, **st.get('cfg', {})}; cfg = st['cfg']
 st.setdefault('B', dict(started=now(), fills=[], rewards={}, closed=[]))
 DFRAC_B = 0.3                                # shadow B run 2 (tighter); a change here archives the old run and restarts B
-if st['B'].get('dfrac', 0.7) != DFRAC_B:
+RULES_B = 'r3'                               # B run 3 (Jan research/rewards R*-lite): dfrac 0.3 + pull both sides 1h after any B fill + skip crypto/AI-tech markets
+if st['B'].get('dfrac', 0.7) != DFRAC_B or st['B'].get('rules') != RULES_B:
     _B = st['B']; _mt = 0.0
     for _m in st.get('markets', {}).values():
         _P = _m.get('B')
@@ -45,8 +46,13 @@ if st['B'].get('dfrac', 0.7) != DFRAC_B:
     _rw = sum(_B['rewards'].values()); _re = sum(c['pnl'] for c in _B['closed'])
     st.setdefault('B_runs', []).append(dict(dfrac=_B.get('dfrac', 0.7), started=_B['started'], ended=now(), rewards=round(_rw, 2), realised=round(_re, 2),
         unrealisedAtEnd=round(_mt, 2), total=round(_rw + _re + _mt, 2), fills=_B['fills'], closed=_B['closed'], rewardsByDay=_B['rewards']))
-    st['B'] = dict(started=now(), dfrac=DFRAC_B, fills=[], rewards={}, closed=[]); cfg['dfracB'] = DFRAC_B
+    st['B'] = dict(started=now(), dfrac=DFRAC_B, rules=RULES_B, fills=[], rewards={}, closed=[]); cfg['dfracB'] = DFRAC_B
 DATA_WORDS = ('ornn', 'netflix', 'billboard', 'box office', 'domestic gross', 'opening weekend')
+# B run 3 skips these: in the Nov-Dec historical simulation they were the only groups that lost money even among the best reward-per-competition
+# markets (crypto -$102/-$71, AI/tech +$6/-$15 over Dec / late Dec), and AI/tech was the live bot's worst group Dec 23-Jan 1 (-$389 net).
+SKIP_B = re.compile(r'bitcoin|\bbtc\b|ethereum|\beth\b|solana|crypto|\bxrp\b|dogecoin|\bai\b|openai|chatgpt|gpt-|gemini|claude|anthropic|grok|llm|model release|nvidia|deepseek|benchmark|\bapp store\b', re.I)
+SKIP_B_TAGS = {'Crypto', 'Bitcoin', 'Ethereum', 'Solana', 'AI', 'Tech', 'OpenAI', 'Open AI', 'Anthropic', 'google', 'Gemini', 'AI Benchmarks', 'AI Rankings', 'Big Tech'}
+def skip_B(m): return bool(SKIP_B.search(m.get('q', ''))) or bool(SKIP_B_TAGS & set(m.get('tags') or []))
 def mclass(q): return 'data' if any(w in q.lower() for w in DATA_WORDS) else 'other'
 st.setdefault('cls', dict(since=now(), data=dict(earned=0.0, fills=0, markout=0.0, nmk=0), other=dict(earned=0.0, fills=0, markout=0.0, nmk=0)))
 st.setdefault('byMarket', {})
@@ -102,7 +108,7 @@ def select():
         n = max(cfg['clip'], m['rewards']['min_size']); d = max(cfg['dfrac'] * v, (ba - bb) * 50)
         ours = ((v - d) / v) ** 2 * n if d < v else 0
         if not ours: return None
-        return dict(cid=m['condition_id'], q=m['question'], slug=m['market_slug'], yes=m['tokens'][0]['token_id'], rate=rate, v=v, minsize=m['rewards']['min_size'],
+        return dict(cid=m['condition_id'], q=m['question'], slug=m['market_slug'], yes=m['tokens'][0]['token_id'], rate=rate, v=v, minsize=m['rewards']['min_size'], tags=m.get('tags') or [],
                     end=e, n=n, est=ours / (ours + their) * rate / (n * 1.0))
     with cf.ThreadPoolExecutor(12) as ex: R = [r for r in ex.map(ev, cand) if r]
     R.sort(key=lambda r: -r['est'])
@@ -113,7 +119,7 @@ def select():
         if r['cid'] not in keep:
             old = st['markets'].get(r['cid'], {})
             keep[r['cid']] = {**r, 'yesPos': old.get('yesPos', 0), 'yesCost': old.get('yesCost', 0), 'noPos': old.get('noPos', 0), 'noCost': old.get('noCost', 0), 'quotes': None}
-        else: keep[r['cid']].update({k: r[k] for k in ('rate', 'v', 'minsize', 'end', 'n')})
+        else: keep[r['cid']].update({k: r[k] for k in ('rate', 'v', 'minsize', 'end', 'n', 'tags')})
     st['markets'] = keep; st['log'].append(dict(ts=now(), text=f'basket: {len(keep)} markets, {len(R)} eligible'))
 
 def fill(m, side, px, n, why, P=None, book=None):
@@ -158,8 +164,10 @@ def step():
             if q.get('ask') is not None and bb >= q['ask']: fill(m, 'NO', 1 - q['ask'], q['n'], f'best bid {bb} >= our ask')
         PB = m.setdefault('B', dict(yesPos=0, yesCost=0.0, noPos=0, noCost=0.0, quotes=None)); qB = PB.get('quotes')
         if qB:                                 # shadow variant B, same rule, wider quotes
+            nB = len(st['B']['fills'])
             if qB.get('bid') is not None and ba <= qB['bid']: fill(m, 'YES', qB['bid'], qB['n'], f'best ask {ba} <= our bid', PB, st['B'])
             if qB.get('ask') is not None and bb >= qB['ask']: fill(m, 'NO', 1 - qB['ask'], qB['n'], f'best bid {bb} >= our ask', PB, st['B'])
+            if len(st['B']['fills']) > nB: PB['pullUntil'] = t + 3600       # run 3: after any fill, pull both B quotes in this market for an hour
         # markout: how the midpoint moved against each fill one hour later (adverse selection, per the Glosten-Milgrom idea)
         for f in st['fills']:
             if f['cid'] == m['cid'] and f.get('markout') is None and t - f['ts'] >= 3600:
@@ -178,6 +186,7 @@ def step():
             bd = bym(m).setdefault('byDay', {}); bd[day] = round(bd.get(day, 0) + r, 4)   # per-market reward by day (Dec 31): lets the lab test market groups on held-out days
             st['cls'][mclass(m['q'])]['earned'] += r
         try:
+            if PB.get('pullUntil', 0) > t or skip_B(m): PB['quotes'] = None; continue
             rB = quote_and_score(m, PB, cfg['dfracB'], bids, asks, bb, ba, tick, mid)
             if rB: st['B']['rewards'][day] = st['B']['rewards'].get(day, 0) + rB
         except Exception as e: st['log'].append(dict(ts=t, text='shadow B error: ' + repr(e)[:150]))
