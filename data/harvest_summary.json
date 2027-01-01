@@ -1,5 +1,5 @@
 {
- "generated": 1798767866.5527182,
+ "generated": 1798769786.1510653,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 51,
  "staked": 1160.0,
  "pnl": -71.63,
- "open": 6,
+ "open": 7,
  "byTag": {
   "tennis": {
    "n": 11,
@@ -64,28 +64,9 @@
   "won": 19,
   "staked": 420.0,
   "pnl": -13.79,
-  "open": 1
+  "open": 2
  },
  "recent": [
-  {
-   "ts": 1798368011.2734668,
-   "cid": "0x01e9826e339a4e9067bb7cf7d8f948ff2f000000000000000000000000000000",
-   "tag": "tennis",
-   "q": "UTR: Kotaro Mochizuki vs. Kodai Abe",
-   "slug": "utr-mochizu-abe-2026-12-27",
-   "side": "Kotaro Mochizuki",
-   "idx": 0,
-   "price": 0.94,
-   "shares": 21.277,
-   "stake": 20.0,
-   "fee": 0.06,
-   "hoursIn": 3.92,
-   "askSize": 50.0,
-   "other": null,
-   "status": "lost",
-   "settledAt": 1798371143.3426461,
-   "pnl": -20.06
-  },
   {
    "ts": 1798373171.2780511,
    "cid": "0x01562ab23d39b52e13863c30547c5dc69a000000000000000000000000000000",
@@ -823,7 +804,24 @@
    "askSize": 13294.89,
    "other": 0.09,
    "status": "open"
+  },
+  {
+   "ts": 1798769051.7606914,
+   "cid": "0x01d688de7123266e5f47259b15960b092a000000000000000000000000000000",
+   "tag": "nhl",
+   "q": "Colorado Avalanche vs. Utah",
+   "slug": "nhl-col-utah-2026-12-31",
+   "side": "Utah",
+   "idx": 1,
+   "price": 0.96,
+   "shares": 20.833,
+   "stake": 20.0,
+   "fee": 0.04,
+   "hoursIn": 3.07,
+   "askSize": 5572.69,
+   "other": 0.05,
+   "status": "open"
   }
  ],
- "watching": 1062
+ "watching": 1061
 }
