@@ -6,7 +6,7 @@ both halves (to Nov 13: +$138K, 76% of days positive; from Nov 14: +$183K, 71%),
 expiry makers lost (6-24h: -$110K / +$55K; under 6h: -$67K / -$21K). That is all makers together, not one bot, so this
 tests whether a small quote that joins the touch actually gets filled, and what those fills earn.
 
-Rule: every ~90s, for each strike in a ladder whose expiry is 24h+ away, with a YES mid of 3-97c and a spread of 10c or
+Rule: every ~90s, for each strike in a ladder whose expiry is 24h+ away, with a YES mid of 3-15c or 85-97c (mid-priced strikes dropped Jan 1: adverse selection) and a spread of 10c or
 less, rest a pretend bid at the best bid and a pretend ask at the best ask (YES terms), CLIP shares each, inventory capped
 at +/-MAXINV shares per strike. Under 24h to expiry it stops quoting and holds what it has to resolution.
 Fills come from REAL trades only: a taker trade through our price fills us; a trade at our price fills us only after the
@@ -18,7 +18,7 @@ import os, sys, json, time, subprocess, requests, concurrent.futures as cf
 from datetime import datetime, timezone, timedelta
 S = requests.Session(); G = 'https://gamma-api.polymarket.com'; C = 'https://clob.polymarket.com'; D = 'https://data-api.polymarket.com'
 DATA = 'data'; STATE = f'{DATA}/ladder_state.json'
-CFG = dict(clip=50, maxInv=150, minHours=24, midLo=0.03, midHi=0.97, maxSpread=0.10, feeRate=0.01, rebate=0.2)
+CFG = dict(clip=50, maxInv=150, minHours=24, midLo=0.03, midHi=0.97, coreLo=0.15, coreHi=0.85, maxSpread=0.10, feeRate=0.01, rebate=0.2)
 now = time.time
 st = json.load(open(STATE)) if os.path.exists(STATE) else dict(started=now(), cfg=CFG, mk={}, fills=[], closed=[], log=[])
 cfg = {**CFG, **st.get('cfg', {})}; st['cfg'] = cfg
@@ -101,6 +101,10 @@ def requote(m, t):
     if not b or not b[0] or not b[1]: return
     (bb, bq), (ba, aq) = b[0][0], b[1][0]; mid = (bb + ba) / 2
     if not (cfg['midLo'] <= mid <= cfg['midHi']) or ba - bb > cfg['maxSpread']: return
+    # Jan 1 lab: skip mid-priced strikes (15-85c). Our own fills Dec 29-Jan 1: 1h markout -2.95c/share (Dec 29-30, 148 fills)
+    # and -4.18c (Dec 31, 162 fills), resolved fills -$54.57; tail strikes -0.07c and -0.63c, resolved +$46.78. Held inventory
+    # in mid strikes is kept to resolution.
+    if cfg['coreLo'] < mid < cfg['coreHi']: return
     q = dict(ts=int(t), mid=round(mid, 4))
     if inv(m) + cfg['clip'] <= cfg['maxInv']: q['bid'] = dict(px=bb, left=cfg['clip'], queue=bq)
     if -inv(m) + cfg['clip'] <= cfg['maxInv']: q['ask'] = dict(px=ba, left=cfg['clip'], queue=aq)
