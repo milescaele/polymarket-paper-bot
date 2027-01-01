@@ -1,5 +1,5 @@
 {
- "generated": 1798781792.633791,
+ "generated": 1798789418.4135087,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -11,11 +11,11 @@
   "coolC": 0.5,
   "fcMarginC": 0.5
  },
- "settled": 96,
- "won": 86,
- "staked": 1920.0,
- "pnl": 14.44,
- "open": 9,
+ "settled": 103,
+ "won": 91,
+ "staked": 2060.0,
+ "pnl": -11.04,
+ "open": 2,
  "byRule": {
   "late": {
    "n": 92,
@@ -24,42 +24,20 @@
    "pnl": 4.8
   },
   "late-shadow": {
-   "n": 46,
+   "n": 47,
    "won": 35,
-   "staked": 920.0,
-   "pnl": -128.76
+   "staked": 940.0,
+   "pnl": -148.77
   },
   "late2": {
-   "n": 4,
-   "won": 4,
-   "staked": 80.0,
-   "pnl": 9.57
+   "n": 11,
+   "won": 9,
+   "staked": 220.0,
+   "pnl": -15.92
   }
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798634033.5083826,
-   "cid": "0x0236e3c2a04a03084fd2a57082b50a28b1000b00000000000000000000000600",
-   "slug": "highest-temperature-in-helsinki-on-december-30-2026",
-   "icao": "EFHK",
-   "bucket": "3\u00b0C",
-   "rule": "late-shadow",
-   "maxSoFar": 2,
-   "maxRaw": 2,
-   "cur": 2,
-   "fcRest": 2.1,
-   "localHour": 14.55,
-   "price": 0.91,
-   "shares": 21.978,
-   "shadow": true,
-   "stake": 20.0,
-   "fee": 0.018,
-   "askSize": 36.14,
-   "status": "won",
-   "settledAt": 1798671725.7396011,
-   "pnl": 1.96
-  },
   {
    "ts": 1798646184.6892564,
    "cid": "0x02b0215ad37b8221c3729dc215dbb645f0000b00000000000000000000000700",
@@ -723,7 +701,9 @@
    "stake": 20.0,
    "fee": 0.0198,
    "askSize": 25.0,
-   "status": "open"
+   "status": "lost",
+   "settledAt": 1798789374.4672308,
+   "pnl": -20.0198
   },
   {
    "ts": 1798744588.4585137,
@@ -767,7 +747,9 @@
    "stake": 20.0,
    "fee": 0.012,
    "askSize": 30.0,
-   "status": "open"
+   "status": "lost",
+   "settledAt": 1798789374.4672534,
+   "pnl": -20.012
   },
   {
    "ts": 1798747607.4345226,
@@ -788,7 +770,9 @@
    "stake": 20.0,
    "fee": 0.0356,
    "askSize": 32.51,
-   "status": "open"
+   "status": "lost",
+   "settledAt": 1798789374.4672587,
+   "pnl": -20.0356
   },
   {
    "ts": 1798747607.6963673,
@@ -809,7 +793,9 @@
    "stake": 20.0,
    "fee": 0.046,
    "askSize": 40.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798789374.4672632,
+   "pnl": 5.928
   },
   {
    "ts": 1798747620.4689317,
@@ -830,7 +816,9 @@
    "stake": 20.0,
    "fee": 0.014,
    "askSize": 46.88,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798789374.4672678,
+   "pnl": 1.491
   },
   {
    "ts": 1798747623.901196,
@@ -851,7 +839,9 @@
    "stake": 20.0,
    "fee": 0.026,
    "askSize": 41.14,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798789374.4672713,
+   "pnl": 2.963
   },
   {
    "ts": 1798749381.5074387,
@@ -872,7 +862,9 @@
    "stake": 20.0,
    "fee": 0.014,
    "askSize": 202.34,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798789374.467278,
+   "pnl": 1.491
   },
   {
    "ts": 1798756586.9519804,
@@ -893,7 +885,9 @@
    "stake": 20.0,
    "fee": 0.024,
    "askSize": 36.66,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798789374.467282,
+   "pnl": 2.703
   },
   {
    "ts": 1798768642.1781917,
@@ -915,7 +909,28 @@
    "fee": 0.0186,
    "askSize": 26.56,
    "status": "open"
+  },
+  {
+   "ts": 1798789381.4010696,
+   "cid": "0x02c44ee3ec202342232740a47fcf10f65b000b00000000000000000000000500",
+   "slug": "highest-temperature-in-seoul-on-january-1-2027",
+   "icao": "RKSI",
+   "bucket": "-5\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": -6,
+   "maxRaw": -6,
+   "cur": -6,
+   "fcRest": -2.6,
+   "localHour": 16.72,
+   "price": 0.94,
+   "shares": 21.277,
+   "shadow": true,
+   "cooled": false,
+   "stake": 20.0,
+   "fee": 0.012,
+   "askSize": 33.33,
+   "status": "open"
   }
  ],
- "events": 139
+ "events": 136
 }
