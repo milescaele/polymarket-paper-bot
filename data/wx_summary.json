@@ -1,5 +1,5 @@
 {
- "generated": 1798831981.9311073,
+ "generated": 1798833798.0643363,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -44,28 +44,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798664192.365373,
-   "cid": "0x028a1bc39940296db04cdf50ea5ed71ebb000b00000000000000000000000500",
-   "slug": "highest-temperature-in-austin-on-december-30-2026",
-   "icao": "KAUS",
-   "bucket": "68\u00b0F to 69\u00b0F",
-   "rule": "late-shadow",
-   "maxSoFar": 66,
-   "maxRaw": 66.0,
-   "cur": 66.0,
-   "fcRest": 64.5,
-   "localHour": 14.93,
-   "price": 0.82,
-   "shares": 24.39,
-   "shadow": true,
-   "stake": 20.0,
-   "fee": 0.036,
-   "askSize": 25.0,
-   "status": "won",
-   "settledAt": 1798701752.831619,
-   "pnl": 4.354
-  },
   {
    "ts": 1798664248.9060504,
    "cid": "0x02b298f1e36debe1d1eed423a7b723c9c5000b00000000000000000000000800",
@@ -936,6 +914,27 @@
    "stake": 20.0,
    "fee": 0.01,
    "askSize": 50.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798832334.4368036,
+   "cid": "0x0291384721b6324c21d4210af677d0d081000b00000000000000000000000600",
+   "slug": "highest-temperature-in-atlanta-on-january-1-2027",
+   "icao": "KATL",
+   "bucket": "58\u00b0F to 59\u00b0F",
+   "rule": "late-shadow",
+   "maxSoFar": 54,
+   "maxRaw": 54.0,
+   "cur": 54.0,
+   "fcRest": 57.8,
+   "localHour": 14.63,
+   "price": 0.79,
+   "shares": 25.316,
+   "shadow": true,
+   "cooled": false,
+   "stake": 20.0,
+   "fee": 0.042,
+   "askSize": 30.0,
    "status": "open"
   }
  ],
