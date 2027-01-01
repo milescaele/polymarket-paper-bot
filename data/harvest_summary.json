@@ -1,5 +1,5 @@
 {
- "generated": 1798773627.0973403,
+ "generated": 1798774811.8089192,
  "started": 1798281054.375542,
  "cfg": {
   "stake": 20.0,
@@ -13,7 +13,7 @@
  "won": 53,
  "staked": 1200.0,
  "pnl": -69.18,
- "open": 5,
+ "open": 7,
  "byTag": {
   "tennis": {
    "n": 11,
@@ -64,47 +64,9 @@
   "won": 21,
   "staked": 460.0,
   "pnl": -11.34,
-  "open": 0
+  "open": 2
  },
  "recent": [
-  {
-   "ts": 1798373171.2780511,
-   "cid": "0x01562ab23d39b52e13863c30547c5dc69a000000000000000000000000000000",
-   "tag": "esports",
-   "q": "Dota 2: Xtreme Gaming vs Team Tidebound (BO5) - ESL Challenger China Playoffs",
-   "slug": "dota2-xtreme-tt2-2026-12-27",
-   "side": "Xtreme Gaming",
-   "idx": 0,
-   "price": 0.97,
-   "shares": 20.619,
-   "stake": 20.0,
-   "fee": 0.03,
-   "hoursIn": 3.1,
-   "askSize": 40.0,
-   "other": 0.031,
-   "status": "won",
-   "settledAt": 1798383371.5220523,
-   "pnl": 0.589
-  },
-  {
-   "ts": 1798374491.2792227,
-   "cid": "0x012364caff9d751a02499592c3c13de822000000000000000000000000000000",
-   "tag": "esports",
-   "q": "Counter-Strike: Team Shadowkek vs Team chopper (BO3) - BetBoom Streamers Battle Playoffs",
-   "slug": "cs2-shad-cho2-2026-12-27",
-   "side": "Team Shadowkek",
-   "idx": 0,
-   "price": 0.91,
-   "shares": 21.978,
-   "stake": 20.0,
-   "fee": 0.09,
-   "hoursIn": 2.97,
-   "askSize": 38.0,
-   "other": 0.1,
-   "status": "won",
-   "settledAt": 1798380491.5962422,
-   "pnl": 1.888
-  },
   {
    "ts": 1798379779.982886,
    "cid": "0x017efe1b8454aa76dc6fe666edc07ffc4b000000000000000000000000000000",
@@ -825,6 +787,40 @@
    "status": "won",
    "settledAt": 1798770971.9071105,
    "pnl": 0.793
+  },
+  {
+   "ts": 1798773971.7652445,
+   "cid": "0x01c55d8351708281008b915331c1f1fa88000000000000000000000000000000",
+   "tag": "cfb",
+   "q": "Baylor vs. Missouri",
+   "slug": "cfb-bayl-missr-2026-12-31",
+   "side": "Missouri",
+   "idx": 1,
+   "price": 0.9,
+   "shares": 22.222,
+   "stake": 20.0,
+   "fee": 0.1,
+   "hoursIn": 2.94,
+   "askSize": 34.43112,
+   "other": 0.11,
+   "status": "open"
+  },
+  {
+   "ts": 1798774331.7655792,
+   "cid": "0x01d12d5005314b12e107c4b19aa4788cf5000000000000000000000000000000",
+   "tag": "nba",
+   "q": "Heat vs. Thunder",
+   "slug": "nba-mia-okc-2026-12-31",
+   "side": "Thunder",
+   "idx": 1,
+   "price": 0.97,
+   "shares": 20.619,
+   "stake": 20.0,
+   "fee": 0.03,
+   "hoursIn": 2.54,
+   "askSize": 469.4,
+   "other": 0.04,
+   "status": "open"
   }
  ],
  "watching": 1059
