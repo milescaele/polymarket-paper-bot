@@ -1,5 +1,5 @@
 {
- "generated": 1798801595.4467316,
+ "generated": 1798803830.0733871,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -11,10 +11,10 @@
   "coolC": 0.5,
   "fcMarginC": 0.5
  },
- "settled": 104,
- "won": 92,
- "staked": 2080.0,
- "pnl": -7.26,
+ "settled": 105,
+ "won": 93,
+ "staked": 2100.0,
+ "pnl": -5.23,
  "open": 2,
  "byRule": {
   "late": {
@@ -30,10 +30,10 @@
    "pnl": -148.77
   },
   "late2": {
-   "n": 11,
-   "won": 9,
-   "staked": 220.0,
-   "pnl": -15.92
+   "n": 12,
+   "won": 10,
+   "staked": 240.0,
+   "pnl": -13.89
   },
   "dead": {
    "n": 1,
@@ -44,50 +44,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798650448.2295437,
-   "cid": "0x02456fff68d39fe92d2a52cd7e20e33384000b00000000000000000000000600",
-   "slug": "highest-temperature-in-buenos-aires-on-december-30-2026",
-   "icao": "SAEZ",
-   "bucket": "24\u00b0C",
-   "rule": "late-shadow",
-   "maxSoFar": 22,
-   "maxRaw": 22,
-   "cur": 22,
-   "fcRest": 23.2,
-   "localHour": 14.12,
-   "price": 0.85,
-   "shares": 23.529,
-   "shadow": true,
-   "stake": 20.0,
-   "fee": 0.03,
-   "askSize": 26.66,
-   "status": "won",
-   "settledAt": 1798689752.7042232,
-   "pnl": 3.499
-  },
-  {
-   "ts": 1798652223.8328362,
-   "cid": "0x02f6accd88abb86d46401bd6306a2832ae000b00000000000000000000000800",
-   "slug": "highest-temperature-in-sao-paulo-on-december-30-2026",
-   "icao": "SBGR",
-   "bucket": "37\u00b0C",
-   "rule": "late-shadow",
-   "maxSoFar": 36,
-   "maxRaw": 36,
-   "cur": 36,
-   "fcRest": 36.2,
-   "localHour": 14.62,
-   "price": 0.92,
-   "shares": 21.739,
-   "shadow": true,
-   "stake": 20.0,
-   "fee": 0.016,
-   "askSize": 25.0,
-   "status": "lost",
-   "settledAt": 1798687325.5706766,
-   "pnl": -20.016
-  },
   {
    "ts": 1798657636.541975,
    "cid": "0x02726b297ec62e2536ae898f5c2f012973000b00000000000000000000000700",
@@ -894,7 +850,9 @@
    "stake": 20.0,
    "fee": 0.0186,
    "askSize": 26.56,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798803774.6981306,
+   "pnl": 2.0324
   },
   {
    "ts": 1798789381.4010696,
@@ -937,7 +895,49 @@
    "fee": 0.016,
    "askSize": 39.03,
    "status": "open"
+  },
+  {
+   "ts": 1798801983.2455015,
+   "cid": "0x020a06cf376871a3afcbca89ac14bb423c000b00000000000000000000000300",
+   "slug": "highest-temperature-in-ankara-on-january-1-2027",
+   "icao": "LTAC",
+   "bucket": "6\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 5,
+   "maxRaw": 5,
+   "cur": 5,
+   "fcRest": 5.8,
+   "localHour": 14.22,
+   "price": 0.95,
+   "shares": 21.053,
+   "shadow": true,
+   "cooled": false,
+   "stake": 20.0,
+   "fee": 0.01,
+   "askSize": 40.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798802620.1380372,
+   "cid": "0x02cfdb901df3fee335eba71b681f1b265d000b00000000000000000000000600",
+   "slug": "highest-temperature-in-jeddah-on-january-1-2027",
+   "icao": "OEJN",
+   "bucket": "32\u00b0C",
+   "rule": "late2",
+   "maxSoFar": 31,
+   "maxRaw": 31,
+   "cur": 31,
+   "fcRest": 28.8,
+   "localHour": 14.38,
+   "price": 0.94,
+   "shares": 21.277,
+   "shadow": false,
+   "cooled": false,
+   "stake": 20.0,
+   "fee": 0.012,
+   "askSize": 38.88,
+   "status": "open"
   }
  ],
- "events": 141
+ "events": 140
 }
