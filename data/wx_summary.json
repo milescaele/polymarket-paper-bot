@@ -1,5 +1,5 @@
 {
- "generated": 1798803830.0733871,
+ "generated": 1798805638.6877367,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -44,28 +44,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798657636.541975,
-   "cid": "0x02726b297ec62e2536ae898f5c2f012973000b00000000000000000000000700",
-   "slug": "highest-temperature-in-nyc-on-december-30-2026",
-   "icao": "KLGA",
-   "bucket": "46\u00b0F to 47\u00b0F",
-   "rule": "late-shadow",
-   "maxSoFar": 45,
-   "maxRaw": 45.0,
-   "cur": 45.0,
-   "fcRest": 42.6,
-   "localHour": 14.12,
-   "price": 0.924,
-   "shares": 21.645,
-   "shadow": true,
-   "stake": 20.0,
-   "fee": 0.0152,
-   "askSize": 40.0,
-   "status": "won",
-   "settledAt": 1798699352.7912138,
-   "pnl": 1.6298
-  },
   {
    "ts": 1798658191.3431778,
    "cid": "0x024f2b50764abe02a3e52afb7e44bf67a2000b00000000000000000000000300",
@@ -936,6 +914,27 @@
    "stake": 20.0,
    "fee": 0.012,
    "askSize": 38.88,
+   "status": "open"
+  },
+  {
+   "ts": 1798805000.6349542,
+   "cid": "0x025f4f62606039d27137798bd1d667237e000b00000000000000000000000600",
+   "slug": "highest-temperature-in-tel-aviv-on-january-1-2027",
+   "icao": "LLBG",
+   "bucket": "19\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 18,
+   "maxRaw": 18,
+   "cur": 18,
+   "fcRest": 18.8,
+   "localHour": 14.05,
+   "price": 0.85,
+   "shares": 23.529,
+   "shadow": true,
+   "cooled": false,
+   "stake": 20.0,
+   "fee": 0.03,
+   "askSize": 53.23,
    "status": "open"
   }
  ],
