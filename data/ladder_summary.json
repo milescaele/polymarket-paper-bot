@@ -1,7 +1,7 @@
 {
- "generated": 1798782965.0356913,
+ "generated": 1798784855.130527,
  "started": 1798519346.8423703,
- "days": 3.051,
+ "days": 3.073,
  "cfg": {
   "clip": 50,
   "maxInv": 150,
@@ -12,16 +12,16 @@
   "feeRate": 0.01,
   "rebate": 0.2
  },
- "quoting": 62,
- "fills": 554,
- "sharesFilled": 10007.2,
+ "quoting": 60,
+ "fills": 556,
+ "sharesFilled": 10057.2,
  "realised": -7.78,
- "unrealised": -120.39,
- "rebates": 2.69,
- "total": -125.48,
+ "unrealised": -103.41,
+ "rebates": 2.7,
+ "total": -108.49,
  "markout1h": {
-  "n": 523,
-  "avg": -0.0297
+  "n": 524,
+  "avg": -0.0296
  },
  "byCoin": {
   "eth": {
@@ -35,34 +35,8 @@
    "pnl": 5.89
   }
  },
- "openInventory": 2557.5,
+ "openInventory": 2507.5,
  "recentFills": [
-  {
-   "ts": 1798735007,
-   "cid": "0x01425ea3856a1cecdd91aeeec8fd52c4b7000000000000000000000000000000",
-   "coin": "eth",
-   "q": "Will the price of Ethereum be above $1,600 on January 1?",
-   "side": "bid",
-   "price": 0.4,
-   "n": 12.0,
-   "mid": 0.405,
-   "hrsLeft": 24.4,
-   "rebate": 0.0058,
-   "mo1h": -0.055
-  },
-  {
-   "ts": 1798735268,
-   "cid": "0x0187d91324d237c68b2dc4e3c8b0726383000000000000000000000000000000",
-   "coin": "bit",
-   "q": "Will the price of Bitcoin be above $52,000 on January 1?",
-   "side": "ask",
-   "price": 0.052,
-   "n": 50,
-   "mid": 0.046,
-   "hrsLeft": 24.3,
-   "rebate": 0.0049,
-   "mo1h": 0.0165
-  },
   {
    "ts": 1798735355,
    "cid": "0x018c7c218d768fc7ccc2031b533efcae0b000000000000000000000000000000",
@@ -424,7 +398,32 @@
    "n": 14.87,
    "mid": 0.34,
    "hrsLeft": 83.9,
-   "rebate": 0.0066
+   "rebate": 0.0066,
+   "mo1h": 0.01
+  },
+  {
+   "ts": 1798784750,
+   "cid": "0x01e410c20ca946884f396daeb8c7a28193000000000000000000000000000000",
+   "coin": "bit",
+   "q": "Will the price of Bitcoin be above $48,000 on January 2?",
+   "side": "ask",
+   "price": 0.83,
+   "n": 32.0,
+   "mid": 0.825,
+   "hrsLeft": 34.6,
+   "rebate": 0.009
+  },
+  {
+   "ts": 1798784753,
+   "cid": "0x01e410c20ca946884f396daeb8c7a28193000000000000000000000000000000",
+   "coin": "bit",
+   "q": "Will the price of Bitcoin be above $48,000 on January 2?",
+   "side": "ask",
+   "price": 0.83,
+   "n": 18.0,
+   "mid": 0.825,
+   "hrsLeft": 34.6,
+   "rebate": 0.0051
   }
  ],
  "closed": [
