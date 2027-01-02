@@ -1,5 +1,5 @@
 {
- "generated": 1798896138.3653855,
+ "generated": 1798898375.2643528,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -44,29 +44,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798717425.6249359,
-   "cid": "0x02c08f5b0ca8bbb06a3027cb9c5d866845000b00000000000000000000000600",
-   "slug": "highest-temperature-in-ankara-on-december-31-2026",
-   "icao": "LTAC",
-   "bucket": "7\u00b0C",
-   "rule": "late2",
-   "maxSoFar": 6,
-   "maxRaw": 6,
-   "cur": 5,
-   "fcRest": 4.3,
-   "localHour": 14.72,
-   "price": 0.95,
-   "shares": 21.053,
-   "shadow": false,
-   "cooled": true,
-   "stake": 20.0,
-   "fee": 0.01,
-   "askSize": 40.1,
-   "status": "won",
-   "settledAt": 1798754755.9789548,
-   "pnl": 1.043
-  },
   {
    "ts": 1798722334.2209845,
    "cid": "0x029bd1409fc4a01c505938eb388ab0570c000b00000000000000000000000800",
@@ -940,6 +917,27 @@
    "stake": 20.0,
    "fee": 0.016,
    "askSize": 25.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798896961.3420906,
+   "cid": "0x02bba944e7979cb8c849d757cec9164d71000b00000000000000000000000600",
+   "slug": "highest-temperature-in-milan-on-january-2-2027",
+   "icao": "LIMC",
+   "bucket": "8\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 7,
+   "maxRaw": 7,
+   "cur": 7,
+   "fcRest": null,
+   "localHour": 14.6,
+   "price": 0.8,
+   "shares": 25.0,
+   "shadow": true,
+   "cooled": false,
+   "stake": 20.0,
+   "fee": 0.04,
+   "askSize": 32.8,
    "status": "open"
   }
  ],
