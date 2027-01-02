@@ -1,5 +1,5 @@
 {
- "generated": 1798867473.1474328,
+ "generated": 1798869601.6060448,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -15,7 +15,7 @@
  "won": 97,
  "staked": 2180.0,
  "pnl": 1.7,
- "open": 4,
+ "open": 5,
  "byRule": {
   "late": {
    "n": 92,
@@ -44,28 +44,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798695174.9425807,
-   "cid": "0x0292feda37fb0134b31d74ab66f0f703ef000b00000000000000000000000400",
-   "slug": "highest-temperature-in-seoul-on-december-31-2026",
-   "icao": "RKSI",
-   "bucket": "3\u00b0C",
-   "rule": "late-shadow",
-   "maxSoFar": 2,
-   "maxRaw": 2,
-   "cur": 1,
-   "fcRest": 2.2,
-   "localHour": 14.53,
-   "price": 0.937,
-   "shares": 21.345,
-   "shadow": true,
-   "stake": 20.0,
-   "fee": 0.0126,
-   "askSize": 35.87,
-   "status": "won",
-   "settledAt": 1798731211.0456846,
-   "pnl": 1.3324
-  },
   {
    "ts": 1798697014.5302966,
    "cid": "0x02b5179d452e1185aa984425515c6b7182000b00000000000000000000000500",
@@ -943,7 +921,28 @@
    "fee": 0.0042,
    "askSize": 47.61,
    "status": "open"
+  },
+  {
+   "ts": 1798868462.3751895,
+   "cid": "0x028165f58397f637e740a3dd3e39921eb7000b00000000000000000000000600",
+   "slug": "highest-temperature-in-busan-on-january-2-2027",
+   "icao": "RKPK",
+   "bucket": "5\u00b0C",
+   "rule": "late2",
+   "maxSoFar": 4,
+   "maxRaw": 4,
+   "cur": 4,
+   "fcRest": 3.2,
+   "localHour": 14.68,
+   "price": 0.899,
+   "shares": 22.247,
+   "shadow": false,
+   "cooled": false,
+   "stake": 20.0,
+   "fee": 0.0202,
+   "askSize": 49.21,
+   "status": "open"
   }
  ],
- "events": 108
+ "events": 137
 }
