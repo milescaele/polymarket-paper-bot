@@ -1,5 +1,5 @@
 {
- "generated": 1798889368.2044551,
+ "generated": 1798891683.4641588,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -44,29 +44,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798713247.066159,
-   "cid": "0x021be8bc2a305394815479c4242903725c000b00000000000000000000000600",
-   "slug": "highest-temperature-in-karachi-on-december-31-2026",
-   "icao": "OPKC",
-   "bucket": "25\u00b0C",
-   "rule": "late-shadow",
-   "maxSoFar": 24,
-   "maxRaw": 24,
-   "cur": 24,
-   "fcRest": 24.4,
-   "localHour": 15.57,
-   "price": 0.83,
-   "shares": 24.096,
-   "shadow": true,
-   "cooled": false,
-   "stake": 20.0,
-   "fee": 0.034,
-   "askSize": 27.22,
-   "status": "won",
-   "settledAt": 1798745750.1413634,
-   "pnl": 4.062
-  },
   {
    "ts": 1798715140.0530493,
    "cid": "0x0234339ae2cff06c5d99f77e5c4e135d2b000b00000000000000000000000600",
@@ -945,7 +922,28 @@
    "fee": 0.014,
    "askSize": 38.15,
    "status": "open"
+  },
+  {
+   "ts": 1798890318.3969529,
+   "cid": "0x025aacc7b7c9a628bf941756056a9bb16a000b00000000000000000000000700",
+   "slug": "highest-temperature-in-ankara-on-january-2-2027",
+   "icao": "LTAC",
+   "bucket": "10\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 9,
+   "maxRaw": 9,
+   "cur": 9,
+   "fcRest": null,
+   "localHour": 14.75,
+   "price": 0.95,
+   "shares": 21.053,
+   "shadow": true,
+   "cooled": false,
+   "stake": 20.0,
+   "fee": 0.01,
+   "askSize": 39.0,
+   "status": "open"
   }
  ],
- "events": 141
+ "events": 140
 }
