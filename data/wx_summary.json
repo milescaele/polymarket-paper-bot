@@ -1,5 +1,5 @@
 {
- "generated": 1798871811.6301908,
+ "generated": 1798873910.994945,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -11,11 +11,11 @@
   "coolC": 0.5,
   "fcMarginC": 0.5
  },
- "settled": 109,
- "won": 97,
- "staked": 2180.0,
- "pnl": 1.7,
- "open": 9,
+ "settled": 110,
+ "won": 98,
+ "staked": 2200.0,
+ "pnl": 5.2,
+ "open": 8,
  "byRule": {
   "late": {
    "n": 92,
@@ -24,16 +24,16 @@
    "pnl": 4.8
   },
   "late-shadow": {
-   "n": 51,
+   "n": 52,
    "won": 39,
-   "staked": 1020.0,
-   "pnl": -141.93
+   "staked": 1040.0,
+   "pnl": -161.97
   },
   "late2": {
-   "n": 16,
-   "won": 14,
-   "staked": 320.0,
-   "pnl": -6.96
+   "n": 17,
+   "won": 15,
+   "staked": 340.0,
+   "pnl": -3.46
   },
   "dead": {
    "n": 1,
@@ -705,7 +705,9 @@
    "stake": 20.0,
    "fee": 0.042,
    "askSize": 30.0,
-   "status": "open"
+   "status": "lost",
+   "settledAt": 1798872543.973986,
+   "pnl": -20.042
   },
   {
    "ts": 1798834161.2424946,
@@ -726,7 +728,9 @@
    "stake": 20.0,
    "fee": 0.03,
    "askSize": 25.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798872543.9740024,
+   "pnl": 3.499
   },
   {
    "ts": 1798835352.2654579,
@@ -939,5 +943,5 @@
    "status": "open"
   }
  ],
- "events": 137
+ "events": 134
 }
