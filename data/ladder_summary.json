@@ -1,7 +1,7 @@
 {
- "generated": 1798874523.6405187,
+ "generated": 1798876050.9731376,
  "started": 1798519346.8423703,
- "days": 4.111,
+ "days": 4.129,
  "cfg": {
   "clip": 50,
   "maxInv": 150,
@@ -14,13 +14,13 @@
   "feeRate": 0.01,
   "rebate": 0.2
  },
- "quoting": 34,
- "fills": 656,
- "sharesFilled": 11901.8,
+ "quoting": 35,
+ "fills": 658,
+ "sharesFilled": 12001.8,
  "realised": 21.77,
- "unrealised": -154.63,
- "rebates": 3.0,
- "total": -129.85,
+ "unrealised": -158.61,
+ "rebates": 3.01,
+ "total": -133.83,
  "markout1h": {
   "n": 623,
   "avg": -0.0256
@@ -37,34 +37,8 @@
    "pnl": 43.63
   }
  },
- "openInventory": 2487.5,
+ "openInventory": 2587.5,
  "recentFills": [
-  {
-   "ts": 1798838408,
-   "cid": "0x01a07edf567274f1f9d0c3b7345c5b15f7000000000000000000000000000000",
-   "coin": "bit",
-   "q": "Will the price of Bitcoin be above $44,000 on January 8?",
-   "side": "bid",
-   "price": 0.88,
-   "n": 21.69,
-   "mid": 0.895,
-   "hrsLeft": 163.7,
-   "rebate": 0.0046,
-   "mo1h": -0.03
-  },
-  {
-   "ts": 1798838444,
-   "cid": "0x01ed1509fd888acb5cf5d35c75e2444d23000000000000000000000000000000",
-   "coin": "eth",
-   "q": "Will the price of Ethereum be above $1,500 on January 3?",
-   "side": "ask",
-   "price": 0.892,
-   "n": 15.6,
-   "mid": 0.8915,
-   "hrsLeft": 43.7,
-   "rebate": 0.003,
-   "mo1h": -0.0095
-  },
   {
    "ts": 1798838891,
    "cid": "0x01a5d5ddc4c801256cbdea52eb915f343b000000000000000000000000000000",
@@ -427,6 +401,30 @@
    "mid": 0.0355,
    "hrsLeft": 33.9,
    "rebate": 0.0021
+  },
+  {
+   "ts": 1798874960,
+   "cid": "0x01593ee715cefdd8977730ee8ec537c10a000000000000000000000000000000",
+   "coin": "bit",
+   "q": "Will the price of Bitcoin be above $44,000 on January 3?",
+   "side": "bid",
+   "price": 0.95,
+   "n": 50,
+   "mid": 0.953,
+   "hrsLeft": 33.5,
+   "rebate": 0.0048
+  },
+  {
+   "ts": 1798875724,
+   "cid": "0x01b469ec977ec62d6fe569818140a3d13d000000000000000000000000000000",
+   "coin": "bit",
+   "q": "Will the price of Bitcoin be above $52,000 on January 4?",
+   "side": "bid",
+   "price": 0.03,
+   "n": 50,
+   "mid": 0.0305,
+   "hrsLeft": 57.3,
+   "rebate": 0.0029
   }
  ],
  "closed": [
