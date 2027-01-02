@@ -1,5 +1,5 @@
 {
- "generated": 1798865522.4694462,
+ "generated": 1798867473.1474328,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -15,7 +15,7 @@
  "won": 97,
  "staked": 2180.0,
  "pnl": 1.7,
- "open": 3,
+ "open": 4,
  "byRule": {
   "late": {
    "n": 92,
@@ -44,28 +44,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798693421.923689,
-   "cid": "0x024dda204bf4de16c2897ba50a0a87ee53000b00000000000000000000000400",
-   "slug": "highest-temperature-in-tokyo-on-december-31-2026",
-   "icao": "RJTT",
-   "bucket": "9\u00b0C",
-   "rule": "late-shadow",
-   "maxSoFar": 8,
-   "maxRaw": 8,
-   "cur": 7,
-   "fcRest": 8.6,
-   "localHour": 14.05,
-   "price": 0.91,
-   "shares": 21.978,
-   "shadow": true,
-   "stake": 20.0,
-   "fee": 0.018,
-   "askSize": 22.22,
-   "status": "won",
-   "settledAt": 1798731211.0456753,
-   "pnl": 1.96
-  },
   {
    "ts": 1798695174.9425807,
    "cid": "0x0292feda37fb0134b31d74ab66f0f703ef000b00000000000000000000000400",
@@ -943,6 +921,27 @@
    "stake": 20.0,
    "fee": 0.04,
    "askSize": 25.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798865979.161989,
+   "cid": "0x0252b0d0a91fc11225c0dd25421293c0e6000b00000000000000000000000400",
+   "slug": "highest-temperature-in-singapore-on-january-2-2027",
+   "icao": "WSSS",
+   "bucket": "30\u00b0C",
+   "rule": "dead",
+   "maxSoFar": 31,
+   "maxRaw": 31,
+   "cur": 31,
+   "fcRest": null,
+   "localHour": 12.98,
+   "price": 0.979,
+   "shares": 20.429,
+   "shadow": false,
+   "cooled": false,
+   "stake": 20.0,
+   "fee": 0.0042,
+   "askSize": 47.61,
    "status": "open"
   }
  ],
