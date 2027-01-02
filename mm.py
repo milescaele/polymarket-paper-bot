@@ -87,6 +87,15 @@ def end_ts(m):
     try: return dt.datetime.fromisoformat(m['end_date_iso'].replace('Z', '+00:00')).timestamp()
     except Exception: return None
 
+_MONTHS = r'(january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec)'
+def family(q):
+    """Event family of a question: drop dates, numbers and the by/through/before/on words around them, so a date or strike ladder shares one key."""
+    q = q.lower()
+    q = re.sub(_MONTHS + r'\.?\s*\d{0,2}(st|nd|rd|th)?,?\s*(\d{4})?', ' ', q)
+    q = re.sub(r'[$€£]?\d[\d,.]*\s*(%|k|m|bn|b|million|billion)?', ' ', q)
+    q = re.sub(r'\b(by|through|before|on|in|end of|after|or higher|or more|at least|above|below|under|over)\b', ' ', q)
+    return ' '.join(re.sub(r'[^a-z ]', ' ', q).split())[:60]
+
 def select():
     """Pick the basket: best expected reward per dollar among eligible markets (keeps markets we hold inventory in)."""
     M = sampling(); cand = []
@@ -124,9 +133,15 @@ def select():
         if lm and rw.get('max_spread'): v['v'] = rw['max_spread']
         if lm and rw.get('min_size') is not None: v['minsize'] = rw['min_size']
         v['unwind'] = True
-    picked = 0
+    picked = 0; fams = {}
     for r in R:
         if picked >= cfg['markets']: break
+        # Jan 2: one market per event family. An Israel-Iran ceasefire ladder (through Jan 3/5/8/15/31) and a Grok-release ladder
+        # (Dec 31/Jan 6/Jan 8 + a benchmark market) were all quoted at once; each took a fill before the news and together they
+        # marked about -$565 while earning $41. Same-event markets move together, so they count as one risk.
+        f = family(r['q'])
+        if fams.get(f, 0) >= cfg.get('perFamily', 1): continue
+        fams[f] = fams.get(f, 0) + 1
         picked += 1
         if r['cid'] not in keep:
             old = st['markets'].get(r['cid'], {})
