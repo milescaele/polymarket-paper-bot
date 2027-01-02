@@ -1,5 +1,5 @@
 {
- "generated": 1798873910.994945,
+ "generated": 1798876191.0820312,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -11,11 +11,11 @@
   "coolC": 0.5,
   "fcMarginC": 0.5
  },
- "settled": 110,
- "won": 98,
- "staked": 2200.0,
- "pnl": 5.2,
- "open": 8,
+ "settled": 112,
+ "won": 100,
+ "staked": 2240.0,
+ "pnl": 11.23,
+ "open": 6,
  "byRule": {
   "late": {
    "n": 92,
@@ -24,16 +24,16 @@
    "pnl": 4.8
   },
   "late-shadow": {
-   "n": 52,
+   "n": 53,
    "won": 39,
-   "staked": 1040.0,
-   "pnl": -161.97
+   "staked": 1060.0,
+   "pnl": -182.01
   },
   "late2": {
-   "n": 17,
-   "won": 15,
-   "staked": 340.0,
-   "pnl": -3.46
+   "n": 19,
+   "won": 17,
+   "staked": 380.0,
+   "pnl": 2.57
   },
   "dead": {
    "n": 1,
@@ -44,28 +44,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798698893.032773,
-   "cid": "0x02cd3b64b663f86209ba8e4721d13295ab000b00000000000000000000000600",
-   "slug": "highest-temperature-in-guangzhou-on-december-31-2026",
-   "icao": "ZGGG",
-   "bucket": "24\u00b0C",
-   "rule": "late-shadow",
-   "maxSoFar": 23,
-   "maxRaw": 23,
-   "cur": 23,
-   "fcRest": 24.7,
-   "localHour": 14.57,
-   "price": 0.84,
-   "shares": 23.81,
-   "shadow": true,
-   "stake": 20.0,
-   "fee": 0.032,
-   "askSize": 33.0,
-   "status": "won",
-   "settledAt": 1798740950.2884479,
-   "pnl": 3.778
-  },
   {
    "ts": 1798700003.2664516,
    "cid": "0x02cf84b523eb3154e050dfe8ba4fbce9ac000b00000000000000000000000400",
@@ -751,7 +729,9 @@
    "stake": 20.0,
    "fee": 0.036,
    "askSize": 40.0,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798874943.5924103,
+   "pnl": 4.354
   },
   {
    "ts": 1798835941.5832984,
@@ -772,7 +752,9 @@
    "stake": 20.0,
    "fee": 0.0156,
    "askSize": 47.13,
-   "status": "open"
+   "status": "won",
+   "settledAt": 1798874943.592428,
+   "pnl": 1.6764
   },
   {
    "ts": 1798835975.8527644,
@@ -793,7 +775,9 @@
    "stake": 20.0,
    "fee": 0.04,
    "askSize": 25.0,
-   "status": "open"
+   "status": "lost",
+   "settledAt": 1798874943.5924313,
+   "pnl": -20.04
   },
   {
    "ts": 1798865979.161989,
@@ -941,7 +925,28 @@
    "fee": 0.016,
    "askSize": 140.286963,
    "status": "open"
+  },
+  {
+   "ts": 1798874381.570987,
+   "cid": "0x020d4b86246f8fef36e952e5d1c2e2b369000b00000000000000000000000700",
+   "slug": "highest-temperature-in-guangzhou-on-january-2-2027",
+   "icao": "ZGGG",
+   "bucket": "15\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 14,
+   "maxRaw": 14,
+   "cur": 14,
+   "fcRest": 15.9,
+   "localHour": 15.32,
+   "price": 0.93,
+   "shares": 21.505,
+   "shadow": true,
+   "cooled": false,
+   "stake": 20.0,
+   "fee": 0.014,
+   "askSize": 45.0,
+   "status": "open"
   }
  ],
- "events": 134
+ "events": 136
 }
