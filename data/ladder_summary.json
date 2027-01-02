@@ -1,7 +1,7 @@
 {
- "generated": 1798857513.8315763,
+ "generated": 1798859403.7543902,
  "started": 1798519346.8423703,
- "days": 3.914,
+ "days": 3.936,
  "cfg": {
   "clip": 50,
   "maxInv": 150,
@@ -14,13 +14,13 @@
   "feeRate": 0.01,
   "rebate": 0.2
  },
- "quoting": 35,
- "fills": 645,
- "sharesFilled": 11746.1,
+ "quoting": 36,
+ "fills": 647,
+ "sharesFilled": 11768.1,
  "realised": 21.77,
- "unrealised": -160.81,
+ "unrealised": -160.2,
  "rebates": 2.99,
- "total": -136.05,
+ "total": -135.44,
  "markout1h": {
   "n": 613,
   "avg": -0.026
@@ -37,34 +37,8 @@
    "pnl": 43.63
   }
  },
- "openInventory": 2424.9,
+ "openInventory": 2446.9,
  "recentFills": [
-  {
-   "ts": 1798834885,
-   "cid": "0x01811aa26519c34f476908fe645e156249000000000000000000000000000000",
-   "coin": "bit",
-   "q": "Will the price of Bitcoin be above $46,000 on January 6?",
-   "side": "bid",
-   "price": 0.88,
-   "n": 9.0,
-   "mid": 0.89,
-   "hrsLeft": 116.6,
-   "rebate": 0.0019,
-   "mo1h": -0.03
-  },
-  {
-   "ts": 1798834556,
-   "cid": "0x012b98b6714d0017100f1e70e2f8b65839000000000000000000000000000000",
-   "coin": "bit",
-   "q": "Will the price of Bitcoin be above $46,000 on January 7?",
-   "side": "bid",
-   "price": 0.85,
-   "n": 14.0,
-   "mid": 0.855,
-   "hrsLeft": 140.7,
-   "rebate": 0.0036,
-   "mo1h": 0.005
-  },
   {
    "ts": 1798835009,
    "cid": "0x016fea05b6ddcfa4d6c65b48a7905e8efa000000000000000000000000000000",
@@ -428,6 +402,30 @@
    "hrsLeft": 64.2,
    "rebate": 0.0048,
    "mo1h": -0.037
+  },
+  {
+   "ts": 1798858838,
+   "cid": "0x01a3a0fde2d9177ca75eb637022e1923af000000000000000000000000000000",
+   "coin": "eth",
+   "q": "Will the price of Ethereum be above $1,400 on January 3?",
+   "side": "ask",
+   "price": 0.964,
+   "n": 5.0,
+   "mid": 0.9605,
+   "hrsLeft": 38.0,
+   "rebate": 0.0003
+  },
+  {
+   "ts": 1798858846,
+   "cid": "0x01d0cd650bb3be2e3b2e3d51fbf08033af000000000000000000000000000000",
+   "coin": "bit",
+   "q": "Will the price of Bitcoin be above $42,000 on January 5?",
+   "side": "ask",
+   "price": 0.948,
+   "n": 17.01,
+   "mid": 0.9415,
+   "hrsLeft": 86.0,
+   "rebate": 0.0017
   }
  ],
  "closed": [
