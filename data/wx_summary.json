@@ -1,5 +1,5 @@
 {
- "generated": 1798887420.4565327,
+ "generated": 1798889368.2044551,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -44,28 +44,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798700003.2664516,
-   "cid": "0x02cf84b523eb3154e050dfe8ba4fbce9ac000b00000000000000000000000400",
-   "slug": "highest-temperature-in-shanghai-on-december-31-2026",
-   "icao": "ZSPD",
-   "bucket": "11\u00b0C",
-   "rule": "late-shadow",
-   "maxSoFar": 10,
-   "maxRaw": 10,
-   "cur": 10,
-   "fcRest": 11.9,
-   "localHour": 14.88,
-   "price": 0.95,
-   "shares": 21.053,
-   "shadow": true,
-   "stake": 20.0,
-   "fee": 0.01,
-   "askSize": 61.89,
-   "status": "won",
-   "settledAt": 1798740950.2884495,
-   "pnl": 1.043
-  },
   {
    "ts": 1798713247.066159,
    "cid": "0x021be8bc2a305394815479c4242903725c000b00000000000000000000000600",
@@ -945,6 +923,27 @@
    "stake": 20.0,
    "fee": 0.014,
    "askSize": 45.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798889166.9414723,
+   "cid": "0x027ec0d62b0d06e40b29a3c4bff5ade9be000b00000000000000000000000700",
+   "slug": "highest-temperature-in-istanbul-on-january-2-2027",
+   "icao": "LTFM",
+   "bucket": "17\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 15,
+   "maxRaw": 15,
+   "cur": 15,
+   "fcRest": null,
+   "localHour": 14.43,
+   "price": 0.93,
+   "shares": 21.505,
+   "shadow": true,
+   "cooled": false,
+   "stake": 20.0,
+   "fee": 0.014,
+   "askSize": 38.15,
    "status": "open"
   }
  ],
