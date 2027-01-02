@@ -113,13 +113,27 @@ def select():
     with cf.ThreadPoolExecutor(12) as ex: R = [r for r in ex.map(ev, cand) if r]
     R.sort(key=lambda r: -r['est'])
     keep = {k: v for k, v in st['markets'].items() if v.get('yesPos', 0) or v.get('noPos', 0) or (v.get('B') or {}).get('yesPos', 0) or (v.get('B') or {}).get('noPos', 0)}
-    nheld = len(keep)                                   # markets kept only for held inventory don't use up quoting slots
+    # Jan 2 fix: markets kept only for held inventory used to keep quoting both sides at the reward rate they had when picked.
+    # On Jan 2, 78 markets were quoting (61 held) at a stored 11,266/day of pools against 5,231/day live, so rewards were overstated
+    # and the basket was far past its 15 slots. Now every kept market takes the live rate (0 if its pool ended), and markets outside
+    # the selected basket only quote the side that unwinds what we hold.
+    live = {m['condition_id']: m for m in M}
+    for k, v in keep.items():
+        lm = live.get(k); rw = (lm or {}).get('rewards') or {}
+        v['rate'] = sum(r.get('rewards_daily_rate', 0) for r in rw.get('rates') or []) if lm else 0
+        if lm and rw.get('max_spread'): v['v'] = rw['max_spread']
+        if lm and rw.get('min_size') is not None: v['minsize'] = rw['min_size']
+        v['unwind'] = True
+    picked = 0
     for r in R:
-        if len(keep) - nheld >= cfg['markets']: break
+        if picked >= cfg['markets']: break
+        picked += 1
         if r['cid'] not in keep:
             old = st['markets'].get(r['cid'], {})
             keep[r['cid']] = {**r, 'yesPos': old.get('yesPos', 0), 'yesCost': old.get('yesCost', 0), 'noPos': old.get('noPos', 0), 'noCost': old.get('noCost', 0), 'quotes': None}
+            if 'B' in old: keep[r['cid']]['B'] = old['B']
         else: keep[r['cid']].update({k: r[k] for k in ('rate', 'v', 'minsize', 'end', 'n', 'tags')})
+        keep[r['cid']]['unwind'] = False
     st['markets'] = keep; st['log'].append(dict(ts=now(), text=f'basket: {len(keep)} markets, {len(R)} eligible'))
 
 def fill(m, side, px, n, why, P=None, book=None):
@@ -139,7 +153,7 @@ def quote_and_score(m, P, dfrac, bids, asks, bb, ba, tick, mid):
     v, n = m['v'], m['n']; d = dfrac * v / 100
     bid = math.floor((mid - d) / tick) * tick; ask = math.ceil((mid + d) / tick) * tick
     bid = min(bid, bb); ask = max(ask, ba)                  # never better than the best prices
-    if DATA_MKT.search(m.get('q', '')):                     # held from before the data-market exclusion: only quote to unwind
+    if DATA_MKT.search(m.get('q', '')) or m.get('unwind'):  # held from before the data-market exclusion, or outside the basket: only quote to unwind
         bid = bid if P['noPos'] > 0 and bid > 0 else None; ask = ask if P['yesPos'] > 0 and ask < 1 else None
     else:
         bid = bid if P['yesPos'] < n and bid > 0 else None      # inventory cap: one clip each way
