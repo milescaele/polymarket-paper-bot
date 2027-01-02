@@ -1,14 +1,14 @@
 {
- "generated": 1798847834.2736595,
+ "generated": 1798849646.432102,
  "started": 1798025239.7721448,
- "days": 9.521,
- "rewards": 1410.04,
+ "days": 9.542,
+ "rewards": 1413.93,
  "realised": 8.4,
- "unrealised": -1400.85,
- "total": 17.59,
+ "unrealised": -1446.65,
+ "total": -24.32,
  "capital": 12500.0,
- "perDay": 1.85,
- "fills": 332,
+ "perDay": -2.55,
+ "fills": 335,
  "rewardsByDay": {
   "2026-12-23": 95.43,
   "2026-12-24": 75.17,
@@ -19,7 +19,8 @@
   "2026-12-29": 214.73,
   "2026-12-30": 250.65,
   "2026-12-31": 222.7,
-  "2027-01-01": 229.11
+  "2027-01-01": 229.38,
+  "2027-01-02": 3.63
  },
  "markets": [
   {
@@ -77,7 +78,7 @@
    "slug": "will-canadas-gdp-growth-rate-mom-in-november-2026-be-between-0pt0-and-0pt1",
    "rate": 51,
    "mid": 0.295,
-   "earned": 18.25,
+   "earned": 18.31,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -135,7 +136,7 @@
    "slug": "next-fable-model-5pt3-released-by-january-31-2027",
    "rate": 30,
    "mid": 0.615,
-   "earned": 4.24,
+   "earned": 4.25,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -149,7 +150,7 @@
    "slug": "will-google-acquire-or-acquihire-an-ai-lab-before-2028",
    "rate": 200,
    "mid": 0.275,
-   "earned": 5.86,
+   "earned": 5.87,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -163,7 +164,7 @@
    "slug": "will-amazon-acquire-or-acquihire-an-ai-lab-before-2028",
    "rate": 100,
    "mid": 0.33,
-   "earned": 2.21,
+   "earned": 2.22,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -200,7 +201,7 @@
    "q": "Will the US federal government take a stake in Micron Technology, Inc. by December 31, 202",
    "slug": "will-the-us-federal-government-take-a-stake-in-micron-technology-incpt-by-december-31-2027",
    "rate": 20,
-   "mid": 0.155,
+   "mid": 0.15,
    "earned": 0.67,
    "yesPos": 100,
    "noPos": 0,
@@ -263,7 +264,7 @@
    "slug": "ex-cuba-leader-raul-castro-in-us-custody-by-december-31-2027",
    "rate": 75,
    "mid": 0.19,
-   "earned": 2.71,
+   "earned": 2.72,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -276,13 +277,13 @@
    "q": "Will UMich Consumer Sentiment be between 55.0 and 57.9 in January?",
    "slug": "will-umich-consumer-sentiment-be-between-55pt0-and-57pt9-in-january",
    "rate": 55,
-   "mid": 0.28,
-   "earned": 10.44,
+   "mid": 0.27,
+   "earned": 10.46,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
     "bid": null,
-    "ask": 0.31,
+    "ask": 0.3,
     "n": 100
    }
   },
@@ -318,11 +319,7 @@
    "earned": 9.84,
    "yesPos": 100,
    "noPos": 0,
-   "quotes": {
-    "bid": null,
-    "ask": 0.17,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Will Elon Musk post 1400+ tweets in January 2027?",
@@ -342,7 +339,7 @@
    "q": "Will \"MECCHA CHAMELEON\" win Defies Description at the 2026 Steam Awards?",
    "slug": "will-meccha-chameleon-win-defies-description-steam-awards-20270102",
    "rate": 60,
-   "mid": 0.751,
+   "mid": 0.746,
    "earned": 23.32,
    "yesPos": 100,
    "noPos": 0,
@@ -352,13 +349,13 @@
    "q": "Cuban airspace closed by January 31, 2027?",
    "slug": "cuban-airspace-closed-by-january-31-2027",
    "rate": 50,
-   "mid": 0.17,
-   "earned": 6.92,
-   "yesPos": 0,
+   "mid": 0.125,
+   "earned": 6.94,
+   "yesPos": 100,
    "noPos": 0,
    "quotes": {
-    "bid": 0.13,
-    "ask": 0.21,
+    "bid": null,
+    "ask": 0.16,
     "n": 100
    }
   },
@@ -367,7 +364,7 @@
    "slug": "gemini-krypton-released-by-january-31-2027-20261110",
    "rate": 30,
    "mid": 0.225,
-   "earned": 6.71,
+   "earned": 6.75,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -381,7 +378,7 @@
    "slug": "us-x-cuba-diplomatic-meeting-by-march-31-2027",
    "rate": 40,
    "mid": 0.52,
-   "earned": 3.43,
+   "earned": 3.44,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -408,15 +405,11 @@
    "q": "Will Core PCE MoM be 0.3% in December?",
    "slug": "will-core-pce-mom-be-0pt3-in-december",
    "rate": 103,
-   "mid": 0.425,
-   "earned": 19.08,
+   "mid": 0.405,
+   "earned": 19.32,
    "yesPos": 0,
    "noPos": 100,
-   "quotes": {
-    "bid": 0.4,
-    "ask": null,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Cuba expels U.S. diplomat by March 31, 2027?",
@@ -446,21 +439,17 @@
    "q": "Congress passes Cuba War Powers Resolution by January 31, 2027?",
    "slug": "congress-passes-cuba-war-powers-resolution-by-january-31-2027",
    "rate": 50,
-   "mid": 0.765,
-   "earned": 11.09,
+   "mid": 0.785,
+   "earned": 11.13,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": {
-    "bid": 0.73,
-    "ask": 0.8,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Chris Pratt as Star-Lord?",
    "slug": "chris-pratt-as-star-lord-in-avengers-secret-wars",
    "rate": 100,
-   "mid": 0.315,
+   "mid": 0.32,
    "earned": 2.9,
    "yesPos": 100,
    "noPos": 0,
@@ -480,7 +469,7 @@
    "q": "Will ByteDance's valuation hit (HIGH) $575B by June 30, 2027?",
    "slug": "will-bytedances-valuation-hit-high-575b-by-june-30-2027",
    "rate": 50,
-   "mid": 0.55,
+   "mid": 0.545,
    "earned": 0.91,
    "yesPos": 100,
    "noPos": 0,
@@ -520,7 +509,7 @@
    "q": "Will Glean's valuation hit (HIGH) $6B by June 30, 2027?",
    "slug": "will-gleans-valuation-hit-high-6b-by-june-30-2027",
    "rate": 50,
-   "mid": 0.47,
+   "mid": 0.475,
    "earned": 12.93,
    "yesPos": 100,
    "noPos": 0,
@@ -541,7 +530,7 @@
    "slug": "will-gpt-6pt3-astra-max-be-the-best-ai-model-on-january-11-2027",
    "rate": 60,
    "mid": 0.825,
-   "earned": 9.02,
+   "earned": 9.12,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -565,7 +554,7 @@
    "slug": "will-the-odyssey-win-best-director-at-the-2027-bafta-awards",
    "rate": 100,
    "mid": 0.885,
-   "earned": 8.62,
+   "earned": 9.15,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -579,7 +568,7 @@
    "slug": "260-house-votes-for-cuba-war-powers-resolution-by-january-31",
    "rate": 50,
    "mid": 0.23,
-   "earned": 8.58,
+   "earned": 8.6,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -592,7 +581,7 @@
    "q": "Will \"The Angry Birds Movie 3\" gross at least $8M on its 2nd weekend?",
    "slug": "the-angry-birds-movie-3-2nd-weekend-box-office-threshold-32",
    "rate": 100,
-   "mid": 0.9,
+   "mid": 0.94,
    "earned": 4.97,
    "yesPos": 0,
    "noPos": 100,
@@ -617,7 +606,7 @@
    "slug": "will-donald-trump-visit-turkey-in-2027",
    "rate": 40,
    "mid": 0.19,
-   "earned": 1.84,
+   "earned": 1.85,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -631,7 +620,7 @@
    "slug": "will-no-one-dissent-the-march-fed-decision-2027",
    "rate": 117,
    "mid": 0.63,
-   "earned": 5.25,
+   "earned": 5.3,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -659,7 +648,7 @@
    "slug": "will-donald-trump-visit-ireland-in-2027",
    "rate": 40,
    "mid": 0.71,
-   "earned": 2.59,
+   "earned": 2.6,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -686,7 +675,7 @@
    "q": "Will the next Grok model (4.8+) debut with an HLE-Diamond score of 40% or higher?",
    "slug": "will-the-next-grok-model-4pt8-debut-with-an-hle-diamond-score-of-40-or-higher",
    "rate": 30,
-   "mid": 0.905,
+   "mid": 0.9,
    "earned": 2.01,
    "yesPos": 0,
    "noPos": 100,
@@ -696,17 +685,21 @@
    "q": "Will Layso Roy win Luxembourg Song Contest 2027?",
    "slug": "will-layso-roy-win-luxembourg-song-contest-2027",
    "rate": 33,
-   "mid": 0.205,
-   "earned": 6.28,
+   "mid": 0.215,
+   "earned": 6.29,
    "yesPos": 100,
    "noPos": 0,
-   "quotes": null
+   "quotes": {
+    "bid": null,
+    "ask": 0.25,
+    "n": 100
+   }
   },
   {
    "q": "Will two people dissent the April Fed decision?",
    "slug": "will-two-people-dissent-the-april-fed-decision-2027",
    "rate": 52,
-   "mid": 0.17,
+   "mid": 0.18,
    "earned": 1.12,
    "yesPos": 100,
    "noPos": 0,
@@ -717,7 +710,7 @@
    "slug": "us-imposes-new-sanctions-on-cuba-by-january-31-2027",
    "rate": 40,
    "mid": 0.52,
-   "earned": 1.98,
+   "earned": 1.99,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -754,36 +747,36 @@
    "q": "Will Claude go down 5-7 times in January 2027?",
    "slug": "will-claude-go-down-5-7-times-in-january-2027",
    "rate": 25,
-   "mid": 0.435,
+   "mid": 0.45,
    "earned": 1.46,
    "yesPos": 0,
    "noPos": 100,
-   "quotes": null
+   "quotes": {
+    "bid": 0.41,
+    "ask": null,
+    "n": 100
+   }
   },
   {
    "q": "Moscow air traffic suspended by January 15, 2027?",
    "slug": "moscow-air-traffic-suspended-by-january-15-2027-20261228",
    "rate": 40,
-   "mid": 0.6,
-   "earned": 4.46,
-   "yesPos": 0,
+   "mid": 0.47,
+   "earned": 4.49,
+   "yesPos": 100,
    "noPos": 0,
-   "quotes": {
-    "bid": 0.56,
-    "ask": 0.64,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "China birth rate up in 2026?",
    "slug": "china-birth-rate-up-in-2026",
    "rate": 100,
-   "mid": 0.565,
-   "earned": 8.18,
+   "mid": 0.56,
+   "earned": 8.32,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.53,
+    "bid": 0.52,
     "ask": null,
     "n": 100
    }
@@ -812,7 +805,7 @@
    "q": "Will Donald Trump publicly insult Thomas Massie by January 31, 2027?",
    "slug": "will-donald-trump-publicly-insult-thomas-massie-by-january-31-2027",
    "rate": 100,
-   "mid": 0.405,
+   "mid": 0.52,
    "earned": 0.4,
    "yesPos": 0,
    "noPos": 100,
@@ -847,7 +840,7 @@
    "slug": "will-marijanas-win-eurovizija-lt-2027",
    "rate": 43,
    "mid": 0.13,
-   "earned": 1.4,
+   "earned": 1.41,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -888,7 +881,7 @@
    "q": "US x Cuba effective ceasefire continues through January 5, 2027?",
    "slug": "us-x-cuba-effective-ceasefire-continues-through-january-5-2027",
    "rate": 500,
-   "mid": 0.875,
+   "mid": 0.82,
    "earned": 1.64,
    "yesPos": 0,
    "noPos": 0,
@@ -899,7 +892,7 @@
    "slug": "will-no-one-dissent-the-april-fed-decision-2027",
    "rate": 86,
    "mid": 0.465,
-   "earned": 6.12,
+   "earned": 6.23,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -912,8 +905,8 @@
    "q": "Israel military action against Syria by January 31, 2027?",
    "slug": "israel-military-action-against-syria-by-january-31-2027-20261229",
    "rate": 40,
-   "mid": 0.475,
-   "earned": 3.78,
+   "mid": 0.47,
+   "earned": 3.84,
    "yesPos": 100,
    "noPos": 0,
    "quotes": null
@@ -936,7 +929,7 @@
    "q": "Next Kimi K Pro model (3.2+) released by January 31, 2027?",
    "slug": "next-kimi-k-pro-model-3pt2-released-by-january-31-2027",
    "rate": 30,
-   "mid": 0.635,
+   "mid": 0.595,
    "earned": 0.65,
    "yesPos": 100,
    "noPos": 0,
@@ -946,22 +939,26 @@
    "q": "US x Cuba effective ceasefire continues through January 31, 2027?",
    "slug": "us-x-cuba-effective-ceasefire-continues-through-january-31-2027",
    "rate": 1000,
-   "mid": 0.595,
-   "earned": 2.28,
+   "mid": 0.605,
+   "earned": 2.3,
    "yesPos": 100,
    "noPos": 0,
-   "quotes": null
+   "quotes": {
+    "bid": null,
+    "ask": 0.63,
+    "n": 100
+   }
   },
   {
    "q": "Miguel D\u00edaz-Canel out as leader of Cuba by January 31, 2027?",
    "slug": "miguel-diaz-canel-out-as-leader-of-cuba-by-january-31-2027",
    "rate": 300,
-   "mid": 0.1,
-   "earned": 0.61,
+   "mid": 0.125,
+   "earned": 0.63,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.07,
+    "bid": 0.1,
     "ask": null,
     "n": 100
    }
@@ -984,7 +981,7 @@
    "q": "Next general-purpose Gemini model released by January 7, 2027?",
    "slug": "next-general-purpose-gemini-model-released-by-january-7-2027",
    "rate": 40,
-   "mid": 0.22,
+   "mid": 0.235,
    "earned": 1.98,
    "yesPos": 100,
    "noPos": 0,
@@ -1009,7 +1006,7 @@
    "slug": "will-mike-lawler-be-the-next-nominee-for-us-ambassador-to-the-un",
    "rate": 106,
    "mid": 0.27,
-   "earned": 4.79,
+   "earned": 5.06,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -1022,12 +1019,12 @@
    "q": "Next general-purpose Gemini model released by January 5, 2027?",
    "slug": "next-general-purpose-gemini-model-released-by-january-5-2027",
    "rate": 40,
-   "mid": 0.13,
-   "earned": 1.38,
+   "mid": 0.135,
+   "earned": 1.45,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.09,
+    "bid": 0.1,
     "ask": null,
     "n": 100
    }
@@ -1046,12 +1043,12 @@
    "q": "Will the next Grok model (4.8+) debut in the top 20 of the Text Arena leaderboard by June ",
    "slug": "will-the-next-grok-model-4pt8-debut-in-the-top-20-of-the-text-arena-leaderboard-by-june-30-2027",
    "rate": 30,
-   "mid": 0.575,
-   "earned": 1.65,
+   "mid": 0.57,
+   "earned": 1.69,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.54,
+    "bid": 0.53,
     "ask": null,
     "n": 100
    }
@@ -1061,7 +1058,7 @@
    "slug": "will-tesla-release-optimus-by-march-31-2027",
    "rate": 40,
    "mid": 0.13,
-   "earned": 1.96,
+   "earned": 2.0,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -1074,45 +1071,53 @@
    "q": "Will Iran target a Gulf State by January 15, 2027?",
    "slug": "will-iran-target-a-gulf-state-by-january-15-2027-20261214",
    "rate": 40,
-   "mid": 0.987,
+   "mid": 0.995,
    "earned": 2.22,
    "yesPos": 0,
    "noPos": 100,
-   "quotes": null
+   "quotes": {
+    "bid": 0.962,
+    "ask": null,
+    "n": 100
+   }
   },
   {
    "q": "Will Iran target Kuwait by January 15, 2027?",
    "slug": "will-iran-target-kuwait-by-january-15-2027-20261214",
    "rate": 40,
-   "mid": 0.91,
+   "mid": 0.92,
    "earned": 1.87,
    "yesPos": 0,
    "noPos": 100,
-   "quotes": null
+   "quotes": {
+    "bid": 0.88,
+    "ask": null,
+    "n": 100
+   }
   },
   {
    "q": "Will USD be at least 3.2M Iranian rials on January 31?",
    "slug": "will-usd-be-at-least-3pt2m-iranian-rials-on-january-31",
    "rate": 30,
-   "mid": 0.64,
-   "earned": 1.23,
+   "mid": 0.62,
+   "earned": 1.28,
    "yesPos": 100,
    "noPos": 0,
-   "quotes": null
+   "quotes": {
+    "bid": null,
+    "ask": 0.65,
+    "n": 100
+   }
   },
   {
    "q": "US announces evacuation of Havana Embassy by January 31, 2027?",
    "slug": "us-announces-evacuation-of-havana-embassy-by-january-31-2027",
    "rate": 50,
-   "mid": 0.235,
-   "earned": 0.74,
+   "mid": 0.155,
+   "earned": 0.75,
    "yesPos": 100,
    "noPos": 0,
-   "quotes": {
-    "bid": null,
-    "ask": 0.27,
-    "n": 100
-   }
+   "quotes": null
   },
   {
    "q": "Israel x Iran ceasefire continues through January 31, 2027?",
@@ -1161,7 +1166,7 @@
    "slug": "will-bierstadt-yosemite-valley-sell-for-less-than-5m-at-auction",
    "rate": 54,
    "mid": 0.46,
-   "earned": 2.86,
+   "earned": 3.09,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -1215,27 +1220,23 @@
   {
    "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31",
    "slug": "section-232-rate-on-canadian-aluminum-end-of-2027-above-40-to-50",
-   "rate": 99,
-   "mid": 0.43,
-   "earned": 0.82,
+   "rate": 111,
+   "mid": 0.485,
+   "earned": 0.83,
    "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.4,
-    "ask": 0.46,
-    "n": 100
-   }
+   "noPos": 100,
+   "quotes": null
   },
   {
    "q": "Will Russia re-enter Dobropillia by February 28, 2027?",
    "slug": "will-russia-re-enter-dobropillia-by-february-28-2027",
    "rate": 40,
-   "mid": 0.575,
-   "earned": 1.27,
+   "mid": 0.56,
+   "earned": 1.32,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.54,
+    "bid": 0.52,
     "ask": null,
     "n": 100
    }
@@ -1245,7 +1246,7 @@
    "slug": "democratic-2028-presidential-odds-up-or-down-2027-01-08",
    "rate": 50,
    "mid": 0.565,
-   "earned": 1.42,
+   "earned": 1.55,
    "yesPos": 100,
    "noPos": 0,
    "quotes": {
@@ -1272,12 +1273,12 @@
    "q": "Democratic 2028 presidential odds 68-70% on January 8?",
    "slug": "democratic-2028-presidential-odds-68-70-on-january-8",
    "rate": 56,
-   "mid": 0.79,
-   "earned": 0.64,
+   "mid": 0.795,
+   "earned": 0.69,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.76,
+    "bid": 0.77,
     "ask": null,
     "n": 100
    }
@@ -1287,7 +1288,7 @@
    "slug": "cho-jung-tai-announced-resignation-or-removal-by-march-31-2027",
    "rate": 75,
    "mid": 0.305,
-   "earned": 0.27,
+   "earned": 0.28,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
@@ -1314,35 +1315,29 @@
    "q": "US x Cuba effective ceasefire continues through February 28, 2027?",
    "slug": "us-x-cuba-effective-ceasefire-continues-through-february-28-2027",
    "rate": 500,
-   "mid": 0.44,
-   "earned": 1.43,
+   "mid": 0.445,
+   "earned": 1.52,
    "yesPos": 0,
    "noPos": 100,
    "quotes": {
-    "bid": 0.41,
+    "bid": 0.42,
     "ask": null,
     "n": 100
    }
   },
   {
-   "q": "US x Cuba effective ceasefire continues through January 8, 2027?",
-   "slug": "us-x-cuba-effective-ceasefire-continues-through-january-8-2027",
-   "rate": 500,
-   "mid": 0.835,
-   "earned": 0.79,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
    "q": "US x Cuba effective ceasefire continues through January 22, 2027?",
    "slug": "us-x-cuba-effective-ceasefire-continues-through-january-22-2027",
    "rate": 500,
-   "mid": 0.635,
-   "earned": 1.77,
+   "mid": 0.66,
+   "earned": 1.78,
    "yesPos": 0,
    "noPos": 100,
-   "quotes": null
+   "quotes": {
+    "bid": 0.63,
+    "ask": null,
+    "n": 100
+   }
   },
   {
    "q": "Will Ognjen Pribi\u0107evi\u0107 be the next Serbian Minister of Foreign Affairs?",
@@ -1358,8 +1353,84 @@
    "q": "Iran leadership change by March 31, 2027?",
    "slug": "iran-leadership-change-by-march-31-2027",
    "rate": 75,
-   "mid": 0.665,
+   "mid": 0.76,
    "earned": 0.05,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": null
+  },
+  {
+   "q": "Will OpenAI or Anthropic announce recursive self-improvement by December 31, 2027?",
+   "slug": "will-openai-or-anthropic-announce-recursive-self-improvement-by-december-31-2027",
+   "rate": 40,
+   "mid": 0.445,
+   "earned": 0.09,
+   "yesPos": 100,
+   "noPos": 0,
+   "quotes": null
+  },
+  {
+   "q": "Iran leadership change by February 28, 2027?",
+   "slug": "iran-leadership-change-by-february-28-2027",
+   "rate": 75,
+   "mid": 0.75,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.72,
+    "ask": 0.78,
+    "n": 100
+   }
+  },
+  {
+   "q": "Next Z.ai GLM (5.5+) released by January 8, 2027?",
+   "slug": "next-zptai-glm-5pt5-released-by-january-8-2027",
+   "rate": 40,
+   "mid": 0.66,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.62,
+    "ask": 0.7,
+    "n": 100
+   }
+  },
+  {
+   "q": "Next Z.ai GLM (5.5+) released by January 13, 2027?",
+   "slug": "next-zptai-glm-5pt5-released-by-january-13-2027",
+   "rate": 40,
+   "mid": 0.72,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.68,
+    "ask": 0.76,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will the 7-day average ship traffic through the Strait of Hormuz reach 5+ by February 28?",
+   "slug": "will-the-7-day-average-ship-traffic-through-the-strait-of-hormuz-reach-5-by-february-28",
+   "rate": 40,
+   "mid": 0.325,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.29,
+    "ask": 0.36,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will Trump's approval rating be at least 38.0 on January 8, 2027?",
+   "slug": "will-trumps-approval-rating-be-at-least-38pt0-on-january-8-2027",
+   "rate": 25,
+   "mid": 0.42,
+   "earned": 0,
    "yesPos": 0,
    "noPos": 0,
    "quotes": null
@@ -1369,169 +1440,77 @@
    "slug": "us-x-cuba-effective-ceasefire-continues-through-january-15-2027",
    "rate": 1000,
    "mid": 0.725,
-   "earned": 0.15,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Will the candidate from the Kuomintang (KMT) win the Changhua 4th District legislative by-",
-   "slug": "will-the-candidate-from-the-kuomintang-kmt-win-the-changhua-4th-district-legislative-by-election",
-   "rate": 44,
-   "mid": 0.225,
    "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Cuban airspace closed by June 30, 2027?",
-   "slug": "cuban-airspace-closed-by-june-30-2027",
-   "rate": 50,
-   "mid": 0.28,
-   "earned": 0.09,
-   "yesPos": 0,
-   "noPos": 0,
    "quotes": {
-    "bid": 0.24,
-    "ask": 0.32,
+    "bid": 0.7,
+    "ask": 0.75,
     "n": 100
    }
   },
   {
-   "q": "Will Sherritt be acquired by June 30, 2027?",
-   "slug": "will-sherritt-be-acquired-by-june-30-2027",
-   "rate": 50,
-   "mid": 0.58,
-   "earned": 0.08,
+   "q": "Will ISM Services PMI be between 54.0 and 54.9 in December?",
+   "slug": "will-ism-services-pmi-be-between-54pt0-and-54pt9-in-december",
+   "rate": 66,
+   "mid": 0.275,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.54,
-    "ask": 0.62,
+    "bid": 0.25,
+    "ask": 0.3,
     "n": 100
    }
   },
   {
-   "q": "Iran leadership change by February 28, 2027?",
-   "slug": "iran-leadership-change-by-february-28-2027",
-   "rate": 75,
-   "mid": 0.65,
-   "earned": 0.03,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Will Ilia Topuria fight Paddy Pimblett next?",
-   "slug": "will-ilia-topuria-fight-paddy-pimblett-next-20260616144856073",
-   "rate": 31,
-   "mid": 0.495,
-   "earned": 0.25,
+   "q": "US x Cuba effective ceasefire continues through January 8, 2027?",
+   "slug": "us-x-cuba-effective-ceasefire-continues-through-january-8-2027",
+   "rate": 500,
+   "mid": 0.79,
+   "earned": 0.0,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.47,
-    "ask": 0.52,
+    "bid": 0.76,
+    "ask": 0.82,
     "n": 100
    }
   },
   {
-   "q": "Will OpenAI or Anthropic announce recursive self-improvement by December 31, 2027?",
-   "slug": "will-openai-or-anthropic-announce-recursive-self-improvement-by-december-31-2027",
-   "rate": 40,
-   "mid": 0.465,
-   "earned": 0.09,
-   "yesPos": 100,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Will the 2-year Treasury yield dip below 3.75% in 2027?",
-   "slug": "will-the-2-year-treasury-yield-dip-below-3-75-in-2027",
-   "rate": 40,
-   "mid": 0.305,
-   "earned": 0.29,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": null
-  },
-  {
-   "q": "Will the candidate from the Democratic Progressive Party (DPP) win the Changhua 4th Distri",
-   "slug": "will-the-candidate-from-the-democratic-progressive-party-dpp-win-the-changhua-4th-district-legislative-by-election",
-   "rate": 54,
-   "mid": 0.665,
-   "earned": 0.13,
+   "q": "Will Partit dels Socialistes de Catalunya (PSC) win the Barcelona city council election?",
+   "slug": "will-partit-dels-socialistes-de-catalunya-psc-win-the-barcelona-city-council-election",
+   "rate": 60,
+   "mid": 0.62,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.63,
-    "ask": 0.7,
+    "bid": 0.58,
+    "ask": 0.66,
     "n": 100
    }
   },
   {
-   "q": "Cuban airspace closed by March 31, 2027?",
-   "slug": "cuban-airspace-closed-by-march-31-2027",
-   "rate": 40,
-   "mid": 0.21,
-   "earned": 0.07,
+   "q": "US announces end of Iranian blockade by March 31, 2027?",
+   "slug": "us-announces-end-of-iranian-blockade-by-march-31-2027",
+   "rate": 95,
+   "mid": 0.3,
+   "earned": 0.0,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.17,
-    "ask": 0.25,
-    "n": 100
-   }
-  },
-  {
-   "q": "Ethereum quantum-resistant signature upgrade activated by June 30, 2027?",
-   "slug": "ethereum-quantum-resistant-signature-upgrade-activated-by-june-30-2027",
-   "rate": 200,
-   "mid": 0.405,
-   "earned": 0.22,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.37,
-    "ask": 0.44,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will Trump's approval rating be between 38.0 and 38.4 on January 8, 2027?",
-   "slug": "will-trumps-approval-rating-be-between-38pt0-and-38pt4-on-january-8-2027",
-   "rate": 20,
-   "mid": 0.305,
-   "earned": 0.09,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.28,
+    "bid": 0.27,
     "ask": 0.33,
     "n": 100
    }
   },
   {
-   "q": "Cuba nationwide internet/power outage by January 31?",
-   "slug": "cuba-nationwide-internetpower-outage-by-january-31-2027",
-   "rate": 25,
-   "mid": 0.225,
-   "earned": 0.14,
-   "yesPos": 0,
-   "noPos": 0,
-   "quotes": {
-    "bid": 0.19,
-    "ask": 0.26,
-    "n": 100
-   }
-  },
-  {
-   "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31",
-   "slug": "section-232-rate-on-canadian-aluminum-end-of-2027-above-20-to-40",
-   "rate": 94,
+   "q": "Will Trump's approval rating be between 37.5 and 37.9 on January 8, 2027?",
+   "slug": "will-trumps-approval-rating-be-between-37pt5-and-37pt9-on-january-8-2027",
+   "rate": 23,
    "mid": 0.395,
-   "earned": 0.14,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
@@ -1541,58 +1520,67 @@
    }
   },
   {
-   "q": "Will the U.S. lift direct Cuba OFAC sanctions by June 30, 2027?",
-   "slug": "will-the-uptspt-lift-direct-cuba-ofac-sanctions-by-june-30-2027",
-   "rate": 40,
-   "mid": 0.315,
-   "earned": 0.21,
+   "q": "Will Google be the best AI lab at the end of January 2027?",
+   "slug": "will-google-be-the-best-ai-lab-at-the-end-of-january-2027",
+   "rate": 25,
+   "mid": 0.335,
+   "earned": 0.01,
    "yesPos": 0,
    "noPos": 0,
    "quotes": {
-    "bid": 0.28,
-    "ask": 0.35,
+    "bid": 0.3,
+    "ask": 0.37,
+    "n": 100
+   }
+  },
+  {
+   "q": "Houthis capture Taiz city by January 31, 2027?",
+   "slug": "houthis-capture-taiz-city-by-january-31-2027",
+   "rate": 60,
+   "mid": 0.505,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.48,
+    "ask": 0.53,
+    "n": 100
+   }
+  },
+  {
+   "q": "UN General Assembly condemns US strikes on Cuba by March 31, 2027?",
+   "slug": "un-general-assembly-condemns-us-strikes-on-cuba-by-march-31-2027",
+   "rate": 20,
+   "mid": 0.355,
+   "earned": 0.01,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.32,
+    "ask": 0.39,
+    "n": 100
+   }
+  },
+  {
+   "q": "Will no Politburo member be purged by June 30, 2027?",
+   "slug": "will-no-politburo-member-be-purged-by-june-30-2027",
+   "rate": 45,
+   "mid": 0.78,
+   "earned": 0.0,
+   "yesPos": 0,
+   "noPos": 0,
+   "quotes": {
+    "bid": 0.75,
+    "ask": 0.81,
     "n": 100
    }
   }
  ],
  "markout1h": {
-  "n": 300,
-  "avg": -0.0331
+  "n": 301,
+  "avg": -0.0332
  },
  "recentFills": [
-  {
-   "ts": 1798806851.3596716,
-   "cid": "0x0148bde2b272940c6b6c8713b080af6685000000000000000000000000000000",
-   "q": "US x Iran effective ceasefire continues through January 31, 2027?",
-   "side": "NO",
-   "price": 0.65,
-   "n": 100,
-   "why": "best bid 0.35 >= our ask",
-   "mid": 0.355,
-   "markout": -0.025
-  },
-  {
-   "ts": 1798807991.2602918,
-   "cid": "0x016ac0e8c6b82271432607f2b977c06d19000000000000000000000000000000",
-   "q": "US x Iran effective ceasefire continues through February 28, 2027?",
-   "side": "NO",
-   "price": 0.74,
-   "n": 100,
-   "why": "best bid 0.27 >= our ask",
-   "mid": 0.275,
-   "markout": -0.015
-  },
-  {
-   "ts": 1798808591.236227,
-   "cid": "0x01bd19edf1953216409895d572a3a10d8a000000000000000000000000000000",
-   "q": "Israel x Iran ceasefire continues through January 8, 2027?",
-   "side": "YES",
-   "price": 0.68,
-   "n": 100,
-   "why": "best ask 0.68 <= our bid",
-   "mid": 0.675,
-   "markout": -0.0
-  },
   {
    "ts": 1798810271.2823942,
    "cid": "0x01dd48418659397af9826e7fd47aaa8f63000000000000000000000000000000",
@@ -1842,7 +1830,8 @@
    "price": 0.62,
    "n": 100,
    "why": "best bid 0.38 >= our ask",
-   "mid": 0.415
+   "mid": 0.415,
+   "markout": -0.065
   },
   {
    "ts": 1798846514.3725302,
@@ -1883,6 +1872,36 @@
    "n": 100,
    "why": "best bid 0.83 >= our ask",
    "mid": 0.845
+  },
+  {
+   "ts": 1798848074.4094534,
+   "cid": "0x01574fb48af5cf79038a5f61e277cdf3ce000000000000000000000000000000",
+   "q": "Moscow air traffic suspended by January 15, 2027?",
+   "side": "YES",
+   "price": 0.56,
+   "n": 100,
+   "why": "best ask 0.48 <= our bid",
+   "mid": 0.45
+  },
+  {
+   "ts": 1798848314.2400298,
+   "cid": "0x01f9ad28d905ad5dcda412750e84fbd082000000000000000000000000000000",
+   "q": "Cuban airspace closed by January 31, 2027?",
+   "side": "YES",
+   "price": 0.13,
+   "n": 100,
+   "why": "best ask 0.13 <= our bid",
+   "mid": 0.125
+  },
+  {
+   "ts": 1798849334.2474163,
+   "cid": "0x1b2378126f9438e1fd6f87fa3a32583b9681b3b0bd396d3df34e88c6aca58603",
+   "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31",
+   "side": "NO",
+   "price": 0.54,
+   "n": 100,
+   "why": "best bid 0.48 >= our ask",
+   "mid": 0.495
   }
  ],
  "closed": [
@@ -2177,17 +2196,18 @@
   "dfrac": 0.5,
   "dfracB": 0.3,
   "since": 1798803909.9041314,
-  "rewards": 213.14,
-  "realised": -59.0,
-  "unrealised": -585.45,
-  "total": -431.31,
-  "fills": 49,
+  "rewards": 222.51,
+  "realised": -58.0,
+  "unrealised": -609.7,
+  "total": -445.19,
+  "fills": 52,
   "rewardsByDay": {
-   "2027-01-01": 213.14
+   "2027-01-01": 213.77,
+   "2027-01-02": 8.74
   },
   "A_since": {
-   "rewards": 229.11,
-   "fills": 36
+   "rewards": 233.01,
+   "fills": 39
   }
  },
  "classSplit": {
@@ -2199,10 +2219,10 @@
    "nmk": 2
   },
   "other": {
-   "earned": 1173.69,
-   "fills": 291,
-   "markout": -868.45,
-   "nmk": 261
+   "earned": 1177.59,
+   "fills": 294,
+   "markout": -874.95,
+   "nmk": 262
   }
  },
  "byMarket": [
@@ -2234,6 +2254,15 @@
    "inBasket": true
   },
   {
+   "q": "Will \"The Angry Birds Movie 3\" gross at least $8M on its 2nd weekend?",
+   "earned": 4.97,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -70.0,
+   "net": -65.03,
+   "inBasket": true
+  },
+  {
    "q": "Israel x Iran ceasefire continues through January 8, 2027?",
    "earned": 6.02,
    "fills": 3,
@@ -2249,15 +2278,6 @@
    "realised": 0.0,
    "unrealised": -65.85,
    "net": -61.29,
-   "inBasket": true
-  },
-  {
-   "q": "Will \"The Angry Birds Movie 3\" gross at least $8M on its 2nd weekend?",
-   "earned": 4.97,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -66.0,
-   "net": -61.03,
    "inBasket": true
   },
   {
@@ -2283,8 +2303,8 @@
    "earned": 2.01,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -60.5,
-   "net": -58.49,
+   "unrealised": -60.0,
+   "net": -57.99,
    "inBasket": true
   },
   {
@@ -2379,11 +2399,11 @@
   },
   {
    "q": "Gemini Krypton released by January 31, 2027?",
-   "earned": 6.71,
+   "earned": 6.75,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -33.5,
-   "net": -26.79,
+   "net": -26.75,
    "inBasket": true
   },
   {
@@ -2423,15 +2443,6 @@
    "inBasket": true
   },
   {
-   "q": "China birth rate up in 2026?",
-   "earned": 8.18,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -27.5,
-   "net": -19.32,
-   "inBasket": true
-  },
-  {
    "q": "Next Grok Model (4.8+) released by January 15, 2027?",
    "earned": 0.83,
    "fills": 1,
@@ -2441,12 +2452,30 @@
    "inBasket": true
   },
   {
+   "q": "China birth rate up in 2026?",
+   "earned": 8.32,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -27.0,
+   "net": -18.68,
+   "inBasket": true
+  },
+  {
    "q": "Cuban airspace closed by January 31, 2027?",
-   "earned": 6.92,
-   "fills": 2,
+   "earned": 6.94,
+   "fills": 3,
    "realised": -25.0,
-   "unrealised": 0.0,
-   "net": -18.08,
+   "unrealised": -0.5,
+   "net": -18.56,
+   "inBasket": true
+  },
+  {
+   "q": "Will Iran target Kuwait by January 15, 2027?",
+   "earned": 5.55,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -24.0,
+   "net": -18.45,
    "inBasket": true
   },
   {
@@ -2459,21 +2488,12 @@
    "inBasket": true
   },
   {
-   "q": "Will Iran target Kuwait by January 15, 2027?",
-   "earned": 5.55,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -23.0,
-   "net": -17.45,
-   "inBasket": true
-  },
-  {
    "q": "Will the next Grok model (4.8+) debut with an HLE-Diamond score of 25% or higher?",
    "earned": 1.25,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -17.55,
-   "net": -16.3,
+   "unrealised": -17.6,
+   "net": -16.35,
    "inBasket": true
   },
   {
@@ -2486,30 +2506,30 @@
    "inBasket": false
   },
   {
-   "q": "Will the next Grok model (4.8+) debut in the top 20 of the Text Arena leaderboard by June ",
-   "earned": 3.9,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -19.5,
-   "net": -15.6,
-   "inBasket": true
-  },
-  {
    "q": "Will Iran target a Gulf State by January 15, 2027?",
    "earned": 5.55,
    "fills": 3,
    "realised": -2.0,
-   "unrealised": -18.7,
-   "net": -15.15,
+   "unrealised": -19.5,
+   "net": -15.95,
+   "inBasket": true
+  },
+  {
+   "q": "Will the next Grok model (4.8+) debut in the top 20 of the Text Arena leaderboard by June ",
+   "earned": 3.94,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -19.0,
+   "net": -15.06,
    "inBasket": true
   },
   {
    "q": "Will Tesla release Optimus by March 31, 2027?",
-   "earned": 1.96,
+   "earned": 2.0,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -17.0,
-   "net": -15.04,
+   "net": -15.0,
    "inBasket": true
   },
   {
@@ -2559,11 +2579,11 @@
   },
   {
    "q": "US x Cuba diplomatic meeting by March 31, 2027?",
-   "earned": 3.43,
+   "earned": 3.44,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -17.0,
-   "net": -13.57,
+   "net": -13.56,
    "inBasket": true
   },
   {
@@ -2577,20 +2597,11 @@
   },
   {
    "q": "Will Marijanas win Eurovizija.LT 2027?",
-   "earned": 1.52,
+   "earned": 1.53,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -14.0,
-   "net": -12.48,
-   "inBasket": true
-  },
-  {
-   "q": "Next general-purpose Gemini model released by January 7, 2027?",
-   "earned": 2.69,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -15.0,
-   "net": -12.31,
+   "net": -12.47,
    "inBasket": true
   },
   {
@@ -2603,21 +2614,21 @@
    "inBasket": true
   },
   {
-   "q": "Will two people dissent the April Fed decision?",
-   "earned": 1.12,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -13.0,
-   "net": -11.88,
-   "inBasket": true
-  },
-  {
    "q": "Cuban regime falls by March 31, 2027?",
    "earned": 2.26,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -14.0,
    "net": -11.74,
+   "inBasket": true
+  },
+  {
+   "q": "US announces evacuation of Havana Embassy by January 31, 2027?",
+   "earned": 3.03,
+   "fills": 3,
+   "realised": 0.0,
+   "unrealised": -14.5,
+   "net": -11.47,
    "inBasket": true
   },
   {
@@ -2630,12 +2641,30 @@
    "inBasket": true
   },
   {
+   "q": "Will two people dissent the April Fed decision?",
+   "earned": 1.12,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -12.0,
+   "net": -10.88,
+   "inBasket": true
+  },
+  {
    "q": "US x Iran effective ceasefire continues through February 28, 2027?",
    "earned": 4.76,
    "fills": 3,
    "realised": 5.0,
    "unrealised": -20.6,
    "net": -10.84,
+   "inBasket": true
+  },
+  {
+   "q": "Next general-purpose Gemini model released by January 7, 2027?",
+   "earned": 2.69,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -13.5,
+   "net": -10.81,
    "inBasket": true
   },
   {
@@ -2688,26 +2717,26 @@
    "earned": 2.9,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -11.5,
-   "net": -8.6,
+   "unrealised": -11.0,
+   "net": -8.1,
    "inBasket": true
   },
   {
    "q": "Will Albert Bierstadt's \u201cYosemite Valley\u201d sell for less than $5m at auction?",
-   "earned": 2.97,
+   "earned": 3.2,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -11.0,
-   "net": -8.03,
+   "net": -7.8,
    "inBasket": true
   },
   {
    "q": "Will Elon Musk post 1400+ tweets in January 2027?",
-   "earned": 3.9,
+   "earned": 3.91,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -11.5,
-   "net": -7.6,
+   "net": -7.59,
    "inBasket": true
   },
   {
@@ -2738,6 +2767,15 @@
    "inBasket": false
   },
   {
+   "q": "US x Cuba effective ceasefire continues through February 28, 2027?",
+   "earned": 7.75,
+   "fills": 5,
+   "realised": -8.0,
+   "unrealised": -6.5,
+   "net": -6.75,
+   "inBasket": true
+  },
+  {
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" be the top global Netflix movie this week",
    "earned": 10.84,
    "fills": 1,
@@ -2747,21 +2785,12 @@
    "inBasket": true
   },
   {
-   "q": "US x Cuba effective ceasefire continues through February 28, 2027?",
-   "earned": 7.66,
-   "fills": 5,
-   "realised": -8.0,
-   "unrealised": -6.0,
-   "net": -6.34,
-   "inBasket": true
-  },
-  {
-   "q": "Will Layso Roy win Luxembourg Song Contest 2027?",
-   "earned": 6.43,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -12.5,
-   "net": -6.07,
+   "q": "Moscow air traffic suspended by January 15, 2027?",
+   "earned": 4.51,
+   "fills": 3,
+   "realised": -2.0,
+   "unrealised": -9.0,
+   "net": -6.49,
    "inBasket": true
   },
   {
@@ -2801,21 +2830,30 @@
    "inBasket": false
   },
   {
-   "q": "UN General Assembly condemns US strikes on Cuba by March 31, 2027?",
-   "earned": 0.93,
-   "fills": 2,
-   "realised": -6.0,
-   "unrealised": 0,
-   "net": -5.07,
-   "inBasket": false
-  },
-  {
    "q": "US x Iran effective ceasefire continues through March 31, 2027?",
    "earned": 2.93,
    "fills": 2,
    "realised": -8.0,
    "unrealised": 0.0,
    "net": -5.07,
+   "inBasket": true
+  },
+  {
+   "q": "UN General Assembly condemns US strikes on Cuba by March 31, 2027?",
+   "earned": 0.94,
+   "fills": 2,
+   "realised": -6.0,
+   "unrealised": 0.0,
+   "net": -5.06,
+   "inBasket": true
+  },
+  {
+   "q": "Will Layso Roy win Luxembourg Song Contest 2027?",
+   "earned": 6.44,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -11.5,
+   "net": -5.06,
    "inBasket": true
   },
   {
@@ -2829,20 +2867,29 @@
   },
   {
    "q": "Houthis capture Taiz city by January 31, 2027?",
-   "earned": 2.28,
+   "earned": 2.29,
    "fills": 2,
    "realised": -7.0,
-   "unrealised": 0,
-   "net": -4.72,
-   "inBasket": false
+   "unrealised": 0.0,
+   "net": -4.71,
+   "inBasket": true
+  },
+  {
+   "q": "Will OpenAI or Anthropic announce recursive self-improvement by December 31, 2027?",
+   "earned": 0.21,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -4.5,
+   "net": -4.29,
+   "inBasket": true
   },
   {
    "q": "Ex-Cuba leader Raul Castro in US custody by December 31, 2027?",
-   "earned": 3.06,
+   "earned": 3.07,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -7.0,
-   "net": -3.94,
+   "net": -3.93,
    "inBasket": true
   },
   {
@@ -2855,15 +2902,6 @@
    "inBasket": false
   },
   {
-   "q": "Will \"The Odyssey\" win Best Director at the 2027 BAFTA Awards?",
-   "earned": 8.62,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -12.5,
-   "net": -3.88,
-   "inBasket": true
-  },
-  {
    "q": "Next Grok Model (4.8+) released by January 10, 2027?",
    "earned": 3.37,
    "fills": 2,
@@ -2873,15 +2911,6 @@
    "inBasket": false
   },
   {
-   "q": "US announces evacuation of Havana Embassy by January 31, 2027?",
-   "earned": 3.03,
-   "fills": 3,
-   "realised": 0.0,
-   "unrealised": -6.5,
-   "net": -3.47,
-   "inBasket": true
-  },
-  {
    "q": "Will the 10-year Japanese government bond yield on the last reported day of 2026 be betwee",
    "earned": 1.35,
    "fills": 2,
@@ -2889,6 +2918,15 @@
    "unrealised": 0,
    "net": -3.45,
    "inBasket": false
+  },
+  {
+   "q": "Will \"The Odyssey\" win Best Director at the 2027 BAFTA Awards?",
+   "earned": 9.15,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -12.5,
+   "net": -3.35,
+   "inBasket": true
   },
   {
    "q": "US vetoes UN Security Council resolution on Cuba by January 31?",
@@ -2901,11 +2939,20 @@
   },
   {
    "q": "US imposes new sanctions on Cuba by January 31, 2027?",
-   "earned": 1.98,
+   "earned": 1.99,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -5.0,
-   "net": -3.02,
+   "net": -3.01,
+   "inBasket": true
+  },
+  {
+   "q": "Will Donald Trump publicly insult Thomas Massie by January 31, 2027?",
+   "earned": 1.03,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -4.0,
+   "net": -2.97,
    "inBasket": true
   },
   {
@@ -2927,6 +2974,15 @@
    "inBasket": false
   },
   {
+   "q": "Democratic 2028 presidential odds 68-70% on January 8?",
+   "earned": 0.87,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -3.5,
+   "net": -2.63,
+   "inBasket": true
+  },
+  {
    "q": "Will Ognjen Pribi\u0107evi\u0107 be the next Serbian Minister of Foreign Affairs?",
    "earned": 0.02,
    "fills": 1,
@@ -2945,21 +3001,12 @@
    "inBasket": false
   },
   {
-   "q": "Will OpenAI or Anthropic announce recursive self-improvement by December 31, 2027?",
-   "earned": 0.21,
+   "q": "Israel military action against Syria by January 31, 2027?",
+   "earned": 6.29,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -2.5,
-   "net": -2.29,
-   "inBasket": true
-  },
-  {
-   "q": "Democratic 2028 presidential odds 68-70% on January 8?",
-   "earned": 0.81,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -3.0,
-   "net": -2.19,
+   "unrealised": -8.0,
+   "net": -1.71,
    "inBasket": true
   },
   {
@@ -2972,30 +3019,12 @@
    "inBasket": true
   },
   {
-   "q": "Israel military action against Syria by January 31, 2027?",
-   "earned": 6.23,
+   "q": "Will the US federal government take a stake in Micron Technology, Inc. by December 31, 202",
+   "earned": 0.69,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": -7.5,
-   "net": -1.27,
-   "inBasket": true
-  },
-  {
-   "q": "Will Russia re-enter Dobropillia by February 28, 2027?",
-   "earned": 1.27,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -2.5,
-   "net": -1.23,
-   "inBasket": true
-  },
-  {
-   "q": "Will Mike Lawler be the next nominee for US Ambassador to the UN?",
-   "earned": 4.79,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -6.0,
-   "net": -1.21,
+   "unrealised": -2.0,
+   "net": -1.31,
    "inBasket": true
   },
   {
@@ -3017,6 +3046,15 @@
    "inBasket": false
   },
   {
+   "q": "Will Mike Lawler be the next nominee for US Ambassador to the UN?",
+   "earned": 5.06,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -6.0,
+   "net": -0.94,
+   "inBasket": true
+  },
+  {
    "q": "Israel x Iran ceasefire continues through March 31, 2027?",
    "earned": 5.17,
    "fills": 4,
@@ -3024,15 +3062,6 @@
    "unrealised": 0,
    "net": -0.83,
    "inBasket": false
-  },
-  {
-   "q": "Will the US federal government take a stake in Micron Technology, Inc. by December 31, 202",
-   "earned": 0.69,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -1.5,
-   "net": -0.81,
-   "inBasket": true
   },
   {
    "q": "Will the South African Reserve Bank make no change to the repo rate at the March meeting?",
@@ -3054,11 +3083,11 @@
   },
   {
    "q": "Democratic 2028 presidential odds up or down this week?",
-   "earned": 3.99,
+   "earned": 4.13,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -4.5,
-   "net": -0.51,
+   "net": -0.37,
    "inBasket": true
   },
   {
@@ -3078,6 +3107,15 @@
    "unrealised": 0,
    "net": 0.0,
    "inBasket": false
+  },
+  {
+   "q": "US announces end of Iranian blockade by March 31, 2027?",
+   "earned": 0.0,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.0,
+   "inBasket": true
   },
   {
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential e",
@@ -3126,6 +3164,51 @@
   },
   {
    "q": "Will the candidate from the Kuomintang (KMT) win the Changhua 4th District legislative by-",
+   "earned": 0.01,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0,
+   "net": 0.01,
+   "inBasket": false
+  },
+  {
+   "q": "Will the 7-day average ship traffic through the Strait of Hormuz reach 5+ by February 28?",
+   "earned": 0.01,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.01,
+   "inBasket": true
+  },
+  {
+   "q": "Will ISM Services PMI be between 54.0 and 54.9 in December?",
+   "earned": 0.01,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.01,
+   "inBasket": true
+  },
+  {
+   "q": "Will Partit dels Socialistes de Catalunya (PSC) win the Barcelona city council election?",
+   "earned": 0.01,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.01,
+   "inBasket": true
+  },
+  {
+   "q": "Will Trump's approval rating be between 37.5 and 37.9 on January 8, 2027?",
+   "earned": 0.01,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.01,
+   "inBasket": true
+  },
+  {
+   "q": "Will Google be the best AI lab at the end of January 2027?",
    "earned": 0.01,
    "fills": 0,
    "realised": 0.0,
@@ -3669,9 +3752,9 @@
    "earned": 0.07,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0,
+   "unrealised": 0.0,
    "net": 0.07,
-   "inBasket": false
+   "inBasket": true
   },
   {
    "q": "Will Tyran Stokes be the first pick in the 2027 NBA Draft?",
@@ -3863,15 +3946,6 @@
    "inBasket": false
   },
   {
-   "q": "Cho Jung-tai announced resignation or removal by March 31, 2027?",
-   "earned": 1.59,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -1.5,
-   "net": 0.09,
-   "inBasket": true
-  },
-  {
    "q": "Will the US federal government take a stake in Anduril Industries, Inc. by December 31, 20",
    "earned": 0.09,
    "fills": 0,
@@ -3953,15 +4027,6 @@
    "inBasket": false
   },
   {
-   "q": "Will Trump's approval rating be between 38.0 and 38.4 on January 8, 2027?",
-   "earned": 0.09,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.09,
-   "inBasket": true
-  },
-  {
    "q": "Next general-purpose Gemini model released by December 31, 2026?",
    "earned": 0.1,
    "fills": 0,
@@ -3969,6 +4034,15 @@
    "unrealised": 0,
    "net": 0.1,
    "inBasket": false
+  },
+  {
+   "q": "Cho Jung-tai announced resignation or removal by March 31, 2027?",
+   "earned": 1.6,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -1.5,
+   "net": 0.1,
+   "inBasket": true
   },
   {
    "q": "Will LYON win the LCS 2027 season?",
@@ -4014,15 +4088,6 @@
    "unrealised": 0,
    "net": 0.1,
    "inBasket": false
-  },
-  {
-   "q": "Iran leadership change by February 28, 2027?",
-   "earned": 0.1,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.1,
-   "inBasket": true
   },
   {
    "q": "Will Core PCE YoY be 3.5% in December?",
@@ -4107,6 +4172,24 @@
   },
   {
    "q": "Will Jared Kushner attend a US x Cuba diplomatic meeting by June 30, 2027?",
+   "earned": 0.11,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0,
+   "net": 0.11,
+   "inBasket": false
+  },
+  {
+   "q": "Iran leadership change by February 28, 2027?",
+   "earned": 0.11,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.11,
+   "inBasket": true
+  },
+  {
+   "q": "Will Trump's approval rating be between 38.0 and 38.4 on January 8, 2027?",
    "earned": 0.11,
    "fills": 0,
    "realised": 0.0,
@@ -5636,6 +5719,15 @@
    "inBasket": false
   },
   {
+   "q": "Will Russia re-enter Dobropillia by February 28, 2027?",
+   "earned": 1.32,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -1.0,
+   "net": 0.32,
+   "inBasket": true
+  },
+  {
    "q": "Will the median home value in NYC be between $445,000 and $458,000 on December 31?",
    "earned": 0.33,
    "fills": 0,
@@ -6356,15 +6448,6 @@
    "inBasket": false
   },
   {
-   "q": "Will the U.S. lift direct Cuba OFAC sanctions by June 30, 2027?",
-   "earned": 0.47,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.47,
-   "inBasket": true
-  },
-  {
    "q": "Will the 5-year Treasury yield dip below 3.75% in 2027?",
    "earned": 0.48,
    "fills": 0,
@@ -6563,6 +6646,15 @@
    "inBasket": false
   },
   {
+   "q": "Will the U.S. lift direct Cuba OFAC sanctions by June 30, 2027?",
+   "earned": 0.52,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0,
+   "net": 0.52,
+   "inBasket": false
+  },
+  {
    "q": "Will Rihanna appear at the 2027 Big Game halftime show?",
    "earned": 0.53,
    "fills": 0,
@@ -6711,9 +6803,9 @@
    "earned": 0.55,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0,
+   "unrealised": 0.0,
    "net": 0.55,
-   "inBasket": false
+   "inBasket": true
   },
   {
    "q": "Will the 30-year Treasury yield hit 5.70% in 2027?",
@@ -6995,15 +7087,6 @@
    "inBasket": false
   },
   {
-   "q": "Next Z.ai GLM (5.5+) released by January 8, 2027?",
-   "earned": 0.64,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0,
-   "net": 0.64,
-   "inBasket": false
-  },
-  {
    "q": "Will Epic Games' valuation hit (LOW) $5B by December 31, 2027?",
    "earned": 0.65,
    "fills": 0,
@@ -7056,6 +7139,15 @@
    "unrealised": 0,
    "net": 0.66,
    "inBasket": false
+  },
+  {
+   "q": "Next Z.ai GLM (5.5+) released by January 8, 2027?",
+   "earned": 0.66,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.66,
+   "inBasket": true
   },
   {
    "q": "Will UK annual inflation be between 3.2% and 3.4% in December?",
@@ -7152,9 +7244,9 @@
    "earned": 0.7,
    "fills": 0,
    "realised": 0.0,
-   "unrealised": 0.0,
+   "unrealised": 0,
    "net": 0.7,
-   "inBasket": true
+   "inBasket": false
   },
   {
    "q": "Will no one dissent the June Fed decision?",
@@ -7310,15 +7402,6 @@
    "inBasket": false
   },
   {
-   "q": "Cuban airspace closed by June 30, 2027?",
-   "earned": 0.77,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.77,
-   "inBasket": true
-  },
-  {
    "q": "Pakistan military action against Afghanistan by January 15, 2027?",
    "earned": 0.77,
    "fills": 0,
@@ -7344,15 +7427,6 @@
    "unrealised": 0,
    "net": 0.79,
    "inBasket": false
-  },
-  {
-   "q": "Will the candidate from the Democratic Progressive Party (DPP) win the Changhua 4th Distri",
-   "earned": 0.79,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.79,
-   "inBasket": true
   },
   {
    "q": "Next general-purpose Gemini model released by January 8, 2027?",
@@ -7436,6 +7510,15 @@
    "inBasket": false
   },
   {
+   "q": "Cuban airspace closed by June 30, 2027?",
+   "earned": 0.83,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0,
+   "net": 0.83,
+   "inBasket": false
+  },
+  {
    "q": "Paul Rudd as Ant-Man?",
    "earned": 0.83,
    "fills": 0,
@@ -7463,25 +7546,7 @@
    "inBasket": false
   },
   {
-   "q": "Will Sherritt be acquired by June 30, 2027?",
-   "earned": 0.84,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 0.84,
-   "inBasket": true
-  },
-  {
    "q": "Will Legzdina win Supernova 2027?",
-   "earned": 0.84,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0,
-   "net": 0.84,
-   "inBasket": false
-  },
-  {
-   "q": "Next Z.ai GLM (5.5+) released by January 13, 2027?",
    "earned": 0.84,
    "fills": 0,
    "realised": 0.0,
@@ -7497,6 +7562,15 @@
    "unrealised": 0,
    "net": 0.85,
    "inBasket": false
+  },
+  {
+   "q": "Next Z.ai GLM (5.5+) released by January 13, 2027?",
+   "earned": 0.86,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 0.86,
+   "inBasket": true
   },
   {
    "q": "Will there be 4 or more North Korea tests in December 2026?",
@@ -7670,6 +7744,15 @@
    "inBasket": false
   },
   {
+   "q": "Will the candidate from the Democratic Progressive Party (DPP) win the Changhua 4th Distri",
+   "earned": 0.96,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0,
+   "net": 0.96,
+   "inBasket": false
+  },
+  {
    "q": "Will Ra\u00fal Guillermo Rodr\u00edguez Castro attend a US x Cuba diplomatic meeting by June 30, 202",
    "earned": 0.97,
    "fills": 0,
@@ -7703,6 +7786,15 @@
    "realised": 0.0,
    "unrealised": 0,
    "net": 0.97,
+   "inBasket": false
+  },
+  {
+   "q": "Will Sherritt be acquired by June 30, 2027?",
+   "earned": 0.98,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0,
+   "net": 0.98,
    "inBasket": false
   },
   {
@@ -7976,15 +8068,6 @@
    "inBasket": false
   },
   {
-   "q": "Will Ilia Topuria fight Paddy Pimblett next?",
-   "earned": 1.42,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 1.42,
-   "inBasket": true
-  },
-  {
    "q": "Will Donald Trump visit Louisiana in 2027?",
    "earned": 1.43,
    "fills": 0,
@@ -7992,6 +8075,15 @@
    "unrealised": 0,
    "net": 1.43,
    "inBasket": false
+  },
+  {
+   "q": "Will Claude go down 5-7 times in January 2027?",
+   "earned": 1.46,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": 0.0,
+   "net": 1.46,
+   "inBasket": true
   },
   {
    "q": "Will OpenAI be the best AI lab on the Vals Science Index at the end of February 2027?",
@@ -8057,6 +8149,15 @@
    "inBasket": false
   },
   {
+   "q": "Will Ilia Topuria fight Paddy Pimblett next?",
+   "earned": 1.57,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0,
+   "net": 1.57,
+   "inBasket": false
+  },
+  {
    "q": "Will Donald Trump publicly insult Kaitlan Collins by January 31, 2027?",
    "earned": 1.57,
    "fills": 0,
@@ -8066,30 +8167,30 @@
    "inBasket": false
   },
   {
-   "q": "Will no one dissent the March Fed decision?",
-   "earned": 5.61,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -4.0,
-   "net": 1.61,
-   "inBasket": true
-  },
-  {
-   "q": "Cuba nationwide internet/power outage by January 31?",
-   "earned": 1.63,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 1.63,
-   "inBasket": true
-  },
-  {
    "q": "Will the Swiss National Bank make no change to the SNB policy rate at the September meetin",
    "earned": 1.65,
    "fills": 0,
    "realised": 0.0,
    "unrealised": 0,
    "net": 1.65,
+   "inBasket": false
+  },
+  {
+   "q": "Will no one dissent the March Fed decision?",
+   "earned": 5.66,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -4.0,
+   "net": 1.66,
+   "inBasket": true
+  },
+  {
+   "q": "Cuba nationwide internet/power outage by January 31?",
+   "earned": 1.7,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0,
+   "net": 1.7,
    "inBasket": false
   },
   {
@@ -8238,11 +8339,11 @@
   },
   {
    "q": "Next Fable Model (5.3+) released by January 31, 2027?",
-   "earned": 4.57,
+   "earned": 4.58,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -2.5,
-   "net": 2.07,
+   "net": 2.08,
    "inBasket": true
   },
   {
@@ -8292,11 +8393,11 @@
   },
   {
    "q": "Will Amazon acquire or acquihire an AI lab before 2028?",
-   "earned": 2.21,
+   "earned": 2.22,
    "fills": 1,
    "realised": 0.0,
    "unrealised": 0.0,
-   "net": 2.21,
+   "net": 2.22,
    "inBasket": true
   },
   {
@@ -8327,15 +8428,6 @@
    "inBasket": false
   },
   {
-   "q": "Ethereum quantum-resistant signature upgrade activated by June 30, 2027?",
-   "earned": 2.25,
-   "fills": 0,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 2.25,
-   "inBasket": true
-  },
-  {
    "q": "Will Aaron Rodgers not sign with a team by January 11, 2027?",
    "earned": 2.31,
    "fills": 0,
@@ -8352,6 +8444,24 @@
    "unrealised": 0,
    "net": 2.36,
    "inBasket": false
+  },
+  {
+   "q": "Ethereum quantum-resistant signature upgrade activated by June 30, 2027?",
+   "earned": 2.4,
+   "fills": 0,
+   "realised": 0.0,
+   "unrealised": 0,
+   "net": 2.4,
+   "inBasket": false
+  },
+  {
+   "q": "Will ByteDance's valuation hit (HIGH) $575B by June 30, 2027?",
+   "earned": 0.91,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": 1.5,
+   "net": 2.41,
+   "inBasket": true
   },
   {
    "q": "Will OpenAI\u2019s market cap be $1.5T or greater at market close on IPO day by December 31, 20",
@@ -8399,15 +8509,6 @@
    "inBasket": false
   },
   {
-   "q": "Moscow air traffic suspended by January 15, 2027?",
-   "earned": 4.49,
-   "fills": 2,
-   "realised": -2.0,
-   "unrealised": 0.0,
-   "net": 2.49,
-   "inBasket": true
-  },
-  {
    "q": "Will the 10-year Treasury yield hit 5.30% in 2027?",
    "earned": 2.66,
    "fills": 0,
@@ -8435,30 +8536,21 @@
    "inBasket": false
   },
   {
-   "q": "Will ByteDance's valuation hit (HIGH) $575B by June 30, 2027?",
-   "earned": 0.91,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 2.0,
-   "net": 2.91,
-   "inBasket": true
-  },
-  {
-   "q": "Will Claude go down 5-7 times in January 2027?",
-   "earned": 1.46,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 1.5,
-   "net": 2.96,
-   "inBasket": true
-  },
-  {
    "q": "Will no one dissent the April Fed decision?",
-   "earned": 8.47,
+   "earned": 8.58,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -5.5,
-   "net": 2.97,
+   "net": 3.08,
+   "inBasket": true
+  },
+  {
+   "q": "Will USD be at least 3.2M Iranian rials on January 31?",
+   "earned": 2.18,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": 1.0,
+   "net": 3.18,
    "inBasket": true
   },
   {
@@ -8507,6 +8599,15 @@
    "inBasket": false
   },
   {
+   "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31",
+   "earned": 6.07,
+   "fills": 5,
+   "realised": 0.0,
+   "unrealised": -2.5,
+   "net": 3.57,
+   "inBasket": true
+  },
+  {
    "q": "Will Russia and Ukraine hold any diplomatic meeting by December 31, 2026?",
    "earned": 3.77,
    "fills": 0,
@@ -8553,11 +8654,11 @@
   },
   {
    "q": "Will Donald Trump visit Turkey in 2027?",
-   "earned": 2.16,
+   "earned": 2.17,
    "fills": 1,
    "realised": 0.0,
    "unrealised": 2.0,
-   "net": 4.16,
+   "net": 4.17,
    "inBasket": true
   },
   {
@@ -8589,11 +8690,11 @@
   },
   {
    "q": "260+ House votes for Cuba War Powers Resolution by January 31?",
-   "earned": 8.58,
+   "earned": 8.6,
    "fills": 1,
    "realised": 0.0,
    "unrealised": -4.0,
-   "net": 4.58,
+   "net": 4.6,
    "inBasket": true
   },
   {
@@ -8606,12 +8707,12 @@
    "inBasket": false
   },
   {
-   "q": "Will USD be at least 3.2M Iranian rials on January 31?",
-   "earned": 2.13,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 3.0,
-   "net": 5.13,
+   "q": "US x Cuba effective ceasefire continues through January 22, 2027?",
+   "earned": 9.66,
+   "fills": 3,
+   "realised": 1.0,
+   "unrealised": -6.0,
+   "net": 4.66,
    "inBasket": true
   },
   {
@@ -8642,21 +8743,12 @@
    "inBasket": false
   },
   {
-   "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31",
-   "earned": 6.05,
-   "fills": 4,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 6.05,
-   "inBasket": true
-  },
-  {
    "q": "Congress passes Cuba War Powers Resolution by January 31, 2027?",
-   "earned": 11.09,
+   "earned": 11.13,
    "fills": 2,
    "realised": -5.0,
    "unrealised": 0.0,
-   "net": 6.09,
+   "net": 6.13,
    "inBasket": true
   },
   {
@@ -8685,15 +8777,6 @@
    "unrealised": 0,
    "net": 6.95,
    "inBasket": false
-  },
-  {
-   "q": "US x Cuba effective ceasefire continues through January 22, 2027?",
-   "earned": 9.64,
-   "fills": 3,
-   "realised": 1.0,
-   "unrealised": -3.5,
-   "net": 7.14,
-   "inBasket": true
   },
   {
    "q": "US imposes new sanctions on Cuba by March 31, 2027?",
@@ -8741,21 +8824,21 @@
    "inBasket": true
   },
   {
-   "q": "Will Donald Trump publicly insult Thomas Massie by January 31, 2027?",
-   "earned": 1.03,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 7.5,
-   "net": 8.53,
+   "q": "Miguel D\u00edaz-Canel out as leader of Cuba by January 31, 2027?",
+   "earned": 6.18,
+   "fills": 3,
+   "realised": 2.0,
+   "unrealised": 0.5,
+   "net": 8.68,
    "inBasket": true
   },
   {
    "q": "Will Donald Trump visit Ireland in 2027?",
-   "earned": 2.67,
+   "earned": 2.68,
    "fills": 1,
    "realised": 0.0,
    "unrealised": 6.0,
-   "net": 8.67,
+   "net": 8.68,
    "inBasket": true
   },
   {
@@ -8769,12 +8852,12 @@
   },
   {
    "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31",
-   "earned": 4.64,
+   "earned": 4.71,
    "fills": 4,
    "realised": 5.0,
-   "unrealised": 0.0,
-   "net": 9.64,
-   "inBasket": true
+   "unrealised": 0,
+   "net": 9.71,
+   "inBasket": false
   },
   {
    "q": "U.S. aircraft carrier enters SOUTHCOM by March 31, 2027?",
@@ -8795,15 +8878,6 @@
    "inBasket": true
   },
   {
-   "q": "Will Core PCE MoM be 0.3% in December?",
-   "earned": 19.6,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": -9.5,
-   "net": 10.1,
-   "inBasket": true
-  },
-  {
    "q": "Israel x Iran ceasefire continues through January 22, 2027?",
    "earned": 10.32,
    "fills": 0,
@@ -8811,6 +8885,15 @@
    "unrealised": 0,
    "net": 10.32,
    "inBasket": false
+  },
+  {
+   "q": "Will UMich Consumer Sentiment be between 55.0 and 57.9 in January?",
+   "earned": 11.59,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -1.0,
+   "net": 10.59,
+   "inBasket": true
   },
   {
    "q": "US x Iran effective ceasefire continues through January 31, 2027?",
@@ -8829,24 +8912,6 @@
    "unrealised": 0,
    "net": 10.94,
    "inBasket": false
-  },
-  {
-   "q": "Miguel D\u00edaz-Canel out as leader of Cuba by January 31, 2027?",
-   "earned": 6.16,
-   "fills": 3,
-   "realised": 2.0,
-   "unrealised": 3.0,
-   "net": 11.16,
-   "inBasket": true
-  },
-  {
-   "q": "Will UMich Consumer Sentiment be between 55.0 and 57.9 in January?",
-   "earned": 11.57,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 0.0,
-   "net": 11.57,
-   "inBasket": true
   },
   {
    "q": "Will Joe Burrow finish the 2026-27 NFL regular season with the most passing touchdowns?",
@@ -8876,12 +8941,21 @@
    "inBasket": false
   },
   {
+   "q": "Will Core PCE MoM be 0.3% in December?",
+   "earned": 19.84,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": -7.5,
+   "net": 12.34,
+   "inBasket": true
+  },
+  {
    "q": "Will Google acquire or acquihire an AI lab before 2028?",
-   "earned": 5.86,
+   "earned": 5.87,
    "fills": 7,
    "realised": 8.0,
    "unrealised": -1.5,
-   "net": 12.36,
+   "net": 12.37,
    "inBasket": true
   },
   {
@@ -8895,11 +8969,11 @@
   },
   {
    "q": "Will GPT-6.3 Astra (Max) be the best AI model on January 11, 2027?",
-   "earned": 9.4,
+   "earned": 9.5,
    "fills": 1,
    "realised": 0.0,
    "unrealised": 4.5,
-   "net": 13.9,
+   "net": 14.0,
    "inBasket": true
   },
   {
@@ -8930,15 +9004,6 @@
    "inBasket": false
   },
   {
-   "q": "US x Cuba effective ceasefire continues through January 8, 2027?",
-   "earned": 5.95,
-   "fills": 2,
-   "realised": 10.0,
-   "unrealised": 0.0,
-   "net": 15.95,
-   "inBasket": true
-  },
-  {
    "q": "Will 36+ ships transit the Bab el-Mandeb Strait on any day week of December 28?",
    "earned": 15.97,
    "fills": 0,
@@ -8946,6 +9011,15 @@
    "unrealised": 0,
    "net": 15.97,
    "inBasket": false
+  },
+  {
+   "q": "US x Cuba effective ceasefire continues through January 8, 2027?",
+   "earned": 5.97,
+   "fills": 2,
+   "realised": 10.0,
+   "unrealised": 0.0,
+   "net": 15.97,
+   "inBasket": true
   },
   {
    "q": "Will Kraken's valuation hit (LOW) $5B by December 31, 2027?",
@@ -8975,6 +9049,15 @@
    "inBasket": true
   },
   {
+   "q": "Next general-purpose Gemini model released by January 5, 2027?",
+   "earned": 1.45,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": 16.5,
+   "net": 17.95,
+   "inBasket": true
+  },
+  {
    "q": "Will ByteDance's valuation hit (LOW) $475B by December 31, 2027?",
    "earned": 1.76,
    "fills": 1,
@@ -8984,30 +9067,21 @@
    "inBasket": true
   },
   {
-   "q": "Next general-purpose Gemini model released by January 5, 2027?",
-   "earned": 1.38,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 17.0,
-   "net": 18.38,
-   "inBasket": true
-  },
-  {
    "q": "Will Glean's valuation hit (HIGH) $6B by June 30, 2027?",
    "earned": 13.57,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 6.0,
-   "net": 19.57,
+   "unrealised": 6.5,
+   "net": 20.07,
    "inBasket": true
   },
   {
    "q": "US x Cuba effective ceasefire continues through January 31, 2027?",
-   "earned": 9.24,
+   "earned": 9.26,
    "fills": 5,
    "realised": 8.0,
-   "unrealised": 2.5,
-   "net": 19.74,
+   "unrealised": 3.5,
+   "net": 20.76,
    "inBasket": true
   },
   {
@@ -9039,11 +9113,11 @@
   },
   {
    "q": "US x Cuba effective ceasefire continues through January 15, 2027?",
-   "earned": 9.77,
+   "earned": 9.84,
    "fills": 6,
    "realised": 15.0,
    "unrealised": 0.0,
-   "net": 24.77,
+   "net": 24.84,
    "inBasket": true
   },
   {
@@ -9053,6 +9127,15 @@
    "realised": 0.0,
    "unrealised": 12.5,
    "net": 24.93,
+   "inBasket": true
+  },
+  {
+   "q": "Next Kimi K Pro model (3.2+) released by January 31, 2027?",
+   "earned": 0.65,
+   "fills": 1,
+   "realised": 0.0,
+   "unrealised": 24.5,
+   "net": 25.15,
    "inBasket": true
   },
   {
@@ -9066,12 +9149,12 @@
   },
   {
    "q": "Cuban airspace closed by March 31, 2027?",
-   "earned": 6.91,
+   "earned": 7.04,
    "fills": 2,
    "realised": 21.0,
-   "unrealised": 0.0,
-   "net": 27.91,
-   "inBasket": true
+   "unrealised": 0,
+   "net": 28.04,
+   "inBasket": false
   },
   {
    "q": "Will Trump sign the chip export bill from December 29 to 31?",
@@ -9084,11 +9167,11 @@
   },
   {
    "q": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
-   "earned": 18.25,
+   "earned": 18.31,
    "fills": 3,
    "realised": 5.0,
    "unrealised": 5.5,
-   "net": 28.75,
+   "net": 28.81,
    "inBasket": true
   },
   {
@@ -9099,15 +9182,6 @@
    "unrealised": 0,
    "net": 29.02,
    "inBasket": false
-  },
-  {
-   "q": "Next Kimi K Pro model (3.2+) released by January 31, 2027?",
-   "earned": 0.65,
-   "fills": 1,
-   "realised": 0.0,
-   "unrealised": 28.5,
-   "net": 29.15,
-   "inBasket": true
   },
   {
    "q": "Will PPI YoY be 5.2% or less in December?",
@@ -9123,8 +9197,8 @@
    "earned": 23.32,
    "fills": 1,
    "realised": 0.0,
-   "unrealised": 12.7,
-   "net": 36.02,
+   "unrealised": 12.25,
+   "net": 35.57,
    "inBasket": true
   },
   {
