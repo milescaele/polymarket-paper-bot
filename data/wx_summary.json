@@ -1,5 +1,5 @@
 {
- "generated": 1798894201.4877846,
+ "generated": 1798896138.3653855,
  "started": 1798283506.728453,
  "cfg": {
   "stake": 20.0,
@@ -44,29 +44,6 @@
  },
  "shadowNote": "late-shadow = bets the old late rule would have made; not counted in pnl",
  "recent": [
-  {
-   "ts": 1798715140.0530493,
-   "cid": "0x0234339ae2cff06c5d99f77e5c4e135d2b000b00000000000000000000000600",
-   "slug": "highest-temperature-in-jeddah-on-december-31-2026",
-   "icao": "OEJN",
-   "bucket": "28\u00b0C",
-   "rule": "late2",
-   "maxSoFar": 27,
-   "maxRaw": 27,
-   "cur": 27,
-   "fcRest": 26.8,
-   "localHour": 14.08,
-   "price": 0.887,
-   "shares": 22.548,
-   "shadow": false,
-   "cooled": false,
-   "stake": 20.0,
-   "fee": 0.0226,
-   "askSize": 28.84,
-   "status": "won",
-   "settledAt": 1798752356.093965,
-   "pnl": 2.5254
-  },
   {
    "ts": 1798717425.6249359,
    "cid": "0x02c08f5b0ca8bbb06a3027cb9c5d866845000b00000000000000000000000600",
@@ -942,6 +919,27 @@
    "stake": 20.0,
    "fee": 0.01,
    "askSize": 39.0,
+   "status": "open"
+  },
+  {
+   "ts": 1798895714.6786387,
+   "cid": "0x02aaf62613d910b99f6fee623a8efa8316000b00000000000000000000000800",
+   "slug": "highest-temperature-in-paris-on-january-2-2027",
+   "icao": "LFPB",
+   "bucket": "8\u00b0C",
+   "rule": "late-shadow",
+   "maxSoFar": 7,
+   "maxRaw": 7,
+   "cur": 7,
+   "fcRest": null,
+   "localHour": 14.25,
+   "price": 0.92,
+   "shares": 21.739,
+   "shadow": true,
+   "cooled": false,
+   "stake": 20.0,
+   "fee": 0.016,
+   "askSize": 25.0,
    "status": "open"
   }
  ],
