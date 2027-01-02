@@ -1,0 +1,76 @@
+{
+ "generated": 1798873828.1465454,
+ "started": 1798873826.2731535,
+ "cfg": {
+  "edge": 0.1,
+  "persist": 55,
+  "askLo": 0.05,
+  "askHi": 0.7,
+  "maxDist": 0.03,
+  "minLeft": 1800,
+  "maxLeft": 172800,
+  "cap": 50.0,
+  "maxOpen": 500.0,
+  "hedgeCost": 0.0005,
+  "fee": 0.01
+ },
+ "total": {
+  "n": 0,
+  "won": 0,
+  "cost": 0,
+  "pnl": 0,
+  "hedge": 0,
+  "hedged": 0,
+  "roiUnhedged": null,
+  "roiHedged": null
+ },
+ "last2h": {
+  "n": 0,
+  "won": 0,
+  "cost": 0,
+  "pnl": 0,
+  "hedge": 0,
+  "hedged": 0,
+  "roiUnhedged": null,
+  "roiHedged": null
+ },
+ "earlier": {
+  "n": 0,
+  "won": 0,
+  "cost": 0,
+  "pnl": 0,
+  "hedge": 0,
+  "hedged": 0,
+  "roiUnhedged": null,
+  "roiHedged": null
+ },
+ "byCoin": {
+  "bitcoin": {
+   "n": 0,
+   "won": 0,
+   "cost": 0,
+   "pnl": 0,
+   "hedge": 0,
+   "hedged": 0,
+   "roiUnhedged": null,
+   "roiHedged": null
+  },
+  "ethereum": {
+   "n": 0,
+   "won": 0,
+   "cost": 0,
+   "pnl": 0,
+   "hedge": 0,
+   "hedged": 0,
+   "roiUnhedged": null,
+   "roiHedged": null
+  }
+ },
+ "hedgedByDay": {},
+ "tHedgedByDay": null,
+ "open": [],
+ "openCost": 0,
+ "stopRule": "after 6 weeks or 300 fills: keep only if hedged ROI > +5% with t > 2 and not concentrated in the last 2 hours",
+ "recent": [],
+ "log": []
+}
